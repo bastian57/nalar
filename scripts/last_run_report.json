@@ -1,0 +1,28 @@
+{
+ "run_utc": "2026-12-07 16:12 UTC",
+ "run_wib": "2026-12-07 23:12 WIB",
+ "mode": "normal",
+ "target": 2,
+ "made": 2,
+ "attempts": [
+  {
+   "category": "politik",
+   "made": 1,
+   "note": "ok"
+  },
+  {
+   "category": "ekonomi",
+   "made": 1,
+   "note": "ok"
+  }
+ ],
+ "fresh_items_total": 848,
+ "rotation_idx_next": 2,
+ "fresh_by_category": {
+  "ekonomi": 246,
+  "global": 121,
+  "olahraga": 225,
+  "politik": 154,
+  "teknologi": 102
+ }
+}
