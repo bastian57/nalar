@@ -55,7 +55,10 @@ GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_MODELS = [os.environ.get("GROQ_LLM_MODEL", "openai/gpt-oss-120b"),
                "openai/gpt-oss-20b"]
 
-MAX_ARTICLES_PER_RUN = 1    # v5: 1 artikel per run (cron jalan tiap jam)
+MAX_ARTICLES_PER_RUN = 3    # v5.5: catch-up, maks 3/run (cron GitHub
+                            # TIDAK jalan per jam: median jeda ~9 jam,
+                            # 2-3 run/hari — satu run harus mengejar)
+CATCHUP_HOURS_PER_ARTICLE = 6  # v5.5: tiap 6 jam sejak artikel terakhir = +1 target
 MAX_PER_CATEGORY = 2
 RECENCY_HOURS = 48          # hanya berita < 48 jam (lebih longgar)
 SIMILARITY_THRESHOLD = 0.80  # judul mirip -> skip (0.55 terlalu agresif)
@@ -74,6 +77,9 @@ BREAKING_CATEGORIES = {"politik", "ekonomi", "global", "teknologi"}
 # --- v5: state antar-run (git sebagai database) + antrean evergreen
 STATE_FILE = Path(__file__).resolve().parent / "state.json"
 EVERGREEN_FILE = Path(__file__).resolve().parent / "evergreen_queue.json"
+# --- v5.5: laporan tiap run (termasuk run kosong) agar diagnosis tidak
+# butuh login GitHub — file ini ikut ter-commit ke repo.
+REPORT_FILE = Path(__file__).resolve().parent / "last_run_report.json"
 
 # --- v5: sumber konspirasi/misteri (PullPush = arsip Reddit, tanpa auth)
 PULLPUSH_SUBS = ["conspiracy", "HighStrangeness", "UnresolvedMysteries", "UFOs"]
@@ -960,11 +966,50 @@ def save_article(title, body, category, n_sources, model, deep_dive=False,
         log.warning("Gagal antre Telegram: %s", e)
     return slug
 
+# ------------------------------------------------------- v5.5: catch-up
+
+def catchup_target(hours_since_last):
+    """Target artikel run ini dari jeda sejak artikel terakhir.
+    Cron GitHub tidak jalan per jam (median jeda ~9 jam, 2-3 run/hari),
+    jadi satu run yang jarang jalan harus mengejar ketinggalan:
+    0-5 jam -> 1, 6-11 jam -> 2, 12 jam+ -> 3. Tidak pernah di atas
+    MAX_ARTICLES_PER_RUN."""
+    if hours_since_last is None:
+        return 2  # state lama tanpa penanda -> asumsi ketinggalan sedang
+    return min(MAX_ARTICLES_PER_RUN,
+               max(1, 1 + int(hours_since_last // CATCHUP_HOURS_PER_ARTICLE)))
+
+
+def run_one_category(category, sources, existing, existing_hashes, state,
+                     args):
+    """Satu percobaan kategori. Return 1 bila artikel jadi, 0 bila tidak."""
+    if category in BREAKING_CATEGORIES:
+        return run_breaking(category, sources, existing, existing_hashes,
+                            state, args)
+    if category == "sejarah":
+        return run_sejarah(existing, existing_hashes, state, args)
+    if category == "konspirasi":
+        return run_konspirasi(existing, existing_hashes, state, args)
+    return 0
+
+
+def write_run_report(report):
+    """Tulis laporan run (selalu, termasuk run kosong) agar diagnosis tidak
+    butuh login GitHub — laporan ikut ter-commit ke repo."""
+    try:
+        REPORT_FILE.write_text(
+            json.dumps(report, ensure_ascii=False, indent=1),
+            encoding="utf-8")
+    except Exception as e:
+        log.warning("Gagal tulis laporan run: %s", e)
+
+
 # ------------------------------------------------------------------ main
 
 def main():
     ap = argparse.ArgumentParser(
-        description="Nalar news pipeline v5 (1 artikel/jam, rotasi 6 kategori)")
+        description="Nalar news pipeline v5.5 (catch-up: 1-3 artikel/run, "
+                    "rotasi 6 kategori via pointer state)")
     ap.add_argument("--dry-run", action="store_true",
                     help="coba alur tanpa panggil Groq/menyimpan")
     ap.add_argument("--deep-dive", action="store_true",
@@ -974,17 +1019,10 @@ def main():
                     help="paksa kategori: " + "|".join(CATEGORY_ROTATION))
     args = ap.parse_args()
 
-    hour = datetime.now(WIB).hour
-    if args.category in CATEGORY_ROTATION:
-        category = args.category
-    else:
-        if args.category:
-            log.warning("Kategori '%s' tidak dikenal — pakai rotasi.",
-                        args.category)
-        category = CATEGORY_ROTATION[hour % len(CATEGORY_ROTATION)]
-
-    log.info("=== Nalar v5 mulai (%s) | kategori: %s%s ===",
-             datetime.now(WIB).strftime("%Y-%m-%d %H:%M WIB"), category,
+    now_utc = datetime.now(timezone.utc)
+    now_wib = datetime.now(WIB)
+    log.info("=== Nalar v5.5 mulai (%s)%s ===",
+             now_wib.strftime("%Y-%m-%d %H:%M WIB"),
              " [MODE DEEP DIVE]" if args.deep_dive else "")
 
     state = load_state()
@@ -998,25 +1036,94 @@ def main():
         except (TypeError, ValueError):
             pass
 
+    report = {
+        "run_utc": now_utc.strftime("%Y-%m-%d %H:%M UTC"),
+        "run_wib": now_wib.strftime("%Y-%m-%d %H:%M WIB"),
+        "mode": "deep-dive" if args.deep_dive else "normal",
+        "target": 1,
+        "made": 0,
+        "attempts": [],
+        "fresh_items_total": None,
+        "rotation_idx_next": state.get("rotation_idx", 0),
+    }
+
     if args.deep_dive:
         globals()["RECENCY_HOURS"] = DEEP_DIVE_RECENCY_HOURS
         items = collect_items(sources)
         if not items:
             log.warning("Tidak ada item RSS segar — selesai tanpa artikel.")
-            return 0
-        made = run_deep_dive(items, existing, args)
-    elif category in BREAKING_CATEGORIES:
-        made = run_breaking(category, sources, existing, existing_hashes,
-                            state, args)
-    elif category == "sejarah":
-        made = run_sejarah(existing, existing_hashes, state, args)
-    elif category == "konspirasi":
-        made = run_konspirasi(existing, existing_hashes, state, args)
-    else:  # pragma: no cover
-        made = 0
+            report["attempts"].append({"category": "deep-dive", "made": 0,
+                                      "note": "tidak ada item RSS segar"})
+        else:
+            made = run_deep_dive(items, existing, args)
+            report["made"] = made
+            report["attempts"].append(
+                {"category": "deep-dive", "made": made,
+                 "note": "ok" if made else "gagal"})
+            if made:
+                state["last_article_utc"] = int(now_utc.timestamp())
+    elif args.category in CATEGORY_ROTATION:
+        # Run manual dengan kategori paksa: 1 percobaan, seperti dulu.
+        made = run_one_category(args.category, sources, existing,
+                                existing_hashes, state, args)
+        report["made"] = made
+        report["attempts"].append({"category": args.category, "made": made,
+                                  "note": "manual"})
+        if made:
+            state["last_article_utc"] = int(now_utc.timestamp())
+    else:
+        if args.category:
+            log.warning("Kategori '%s' tidak dikenal — pakai rotasi.",
+                        args.category)
+        # v5.5 catch-up: cron GitHub jalan 2-3x/hari (bukan per jam), jadi
+        # satu run membuat 1-3 artikel sesuai ketinggalan. Rotasi pakai
+        # pointer di state (bukan jam WIB) agar kategori tidak timpang
+        # saat jam run-nya acak.
+        last_ts = state.get("last_article_utc")
+        hours_since = None
+        if isinstance(last_ts, (int, float)) and last_ts > 0:
+            hours_since = (now_utc.timestamp() - last_ts) / 3600.0
+        target = catchup_target(hours_since)
+        report["target"] = target
+        # Diagnostik: hitung item segar per kategori (1x fetch ekstra,
+        # tanpa Groq) agar run kosong bisa didiagnosis dari laporan.
+        diag = collect_items(sources)
+        fresh_by_cat = {}
+        for it in diag:
+            fresh_by_cat[it["category"]] = fresh_by_cat.get(it["category"],
+                                                            0) + 1
+        report["fresh_items_total"] = len(diag)
+        report["fresh_by_category"] = fresh_by_cat
+        idx = int(state.get("rotation_idx", 0)) % len(CATEGORY_ROTATION)
+        made_total = 0
+        attempts = 0
+        max_attempts = 1 if args.dry_run else len(CATEGORY_ROTATION)
+        while made_total < target and attempts < max_attempts:
+            category = CATEGORY_ROTATION[idx]
+            idx = (idx + 1) % len(CATEGORY_ROTATION)
+            attempts += 1
+            made = run_one_category(category, sources, existing,
+                                    existing_hashes, state, args)
+            made_total += made
+            if args.dry_run:
+                note = "dry-run (tulis dilewati)"
+            else:
+                note = "ok" if made else "tidak ada topik segar/fallback gagal"
+            report["attempts"].append({"category": category, "made": made,
+                                      "note": note})
+            if made:
+                state["last_article_utc"] = int(now_utc.timestamp())
+        state["rotation_idx"] = idx
+        report["made"] = made_total
+        report["rotation_idx_next"] = idx
 
-    save_state(state)
-    log.info("=== Selesai: %d artikel baru (kategori %s) ===", made, category)
+    # Dry-run: jangan simpan state (pointer rotasi + antrean evergreen
+    # tidak boleh berubah hanya karena tes lokal). Laporan tetap ditulis.
+    if not args.dry_run:
+        save_state(state)
+    write_run_report(report)
+    log.info("=== Selesai: %d artikel baru (target %d, mode %s) ===",
+             report["made"], report["target"], report["mode"])
 
     # Generate RSS + sitemap (selalu, walau 0 artikel baru)
     for gen in ("generate_rss.py", "generate_sitemap.py"):

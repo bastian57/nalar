@@ -1,15 +1,20 @@
-# Nalar — content pipeline otonom v5.2
-# 1 artikel/jam, rotasi 6 kategori (politik, ekonomi, global, teknologi,
-# sejarah, konspirasi). Deploy OTOMATIS max tiap 3 jam (~8x/hari = 240/bln,
-# hemat jatah build Cloudflare Pages 500/bln): commit tanpa "[skip ci]"
-# memicu Pages build. Telegram diposting SETELAH build selesai (tunggu 5 mnt)
-# -> link artikel tidak pernah mati. Di antara deploy, commit pakai "[skip ci]".
-# Run MANUAL selalu deploy langsung.
+# Nalar — content pipeline otonom v5.5
+# Catch-up 1-3 artikel/run, rotasi 6 kategori via pointer state (politik,
+# ekonomi, global, teknologi, sejarah, konspirasi). Cron GitHub TIDAK jalan
+# per jam (median jeda ~9 jam, 2-3 run/hari — terverifikasi via API Actions
+# 7 Des 2026), jadi satu run mengejar ketinggalan. Deploy OTOMATIS max tiap
+# 3 jam (~8x/hari = 240/bln, hemat jatah build Cloudflare Pages 500/bln):
+# commit tanpa "[skip ci]" memicu Pages build. Telegram diposting SETELAH
+# build selesai (tunggu 5 mnt) -> link artikel tidak pernah mati. Di antara
+# deploy, commit pakai "[skip ci]". Run MANUAL selalu deploy langsung.
+# v5.5: tiap run menulis scripts/last_run_report.json (termasuk run kosong)
+# agar diagnosis tidak butuh login GitHub.
 name: Nalar News Pipeline
 
 on:
   schedule:
     - cron: '17 * * * *'   # tiap jam, menit 17 (hindari antrian tepat :00)
+                           # + pemicu eksternal (cron-job.org) bila sudah diset
   workflow_dispatch:
     inputs:
       category:
@@ -61,11 +66,21 @@ jobs:
           # File state deploy & antrean Telegram (v5.2)
           [ -f scripts/last_deploy.txt ] || echo 0 > scripts/last_deploy.txt
           [ -f scripts/pending_posts.json ] || echo "[]" > scripts/pending_posts.json
+          [ -f scripts/last_run_report.json ] || echo '{}' > scripts/last_run_report.json
           git add src/content/articles/ public/rss.xml public/sitemap.xml \
             scripts/state.json scripts/evergreen_queue.json \
-            scripts/pending_posts.json scripts/last_deploy.txt
+            scripts/pending_posts.json scripts/last_deploy.txt \
+            scripts/last_run_report.json
+          ARTICLE_COUNT=$(git diff --cached --name-only -- 'src/content/articles/*.md' | wc -l)
           if git diff --cached --quiet; then
-            echo "Tidak ada artikel baru — skip commit."
+            echo "Tidak ada perubahan — skip commit."
+            echo "has_new=false" >> $GITHUB_OUTPUT
+            echo "deployed=false" >> $GITHUB_OUTPUT
+          elif [ "$ARTICLE_COUNT" -eq 0 ]; then
+            # v5.5: run kosong tetap commit laporannya (heartbeat + diagnosis
+            # tanpa login GitHub), tapi [skip ci] agar tidak buang build Pages.
+            git commit -m "📋 Laporan run pipeline (0 artikel) [skip ci]"
+            git push
             echo "has_new=false" >> $GITHUB_OUTPUT
             echo "deployed=false" >> $GITHUB_OUTPUT
           else
@@ -81,7 +96,7 @@ jobs:
             if [ "${{ github.event_name }}" != "schedule" ]; then
               SHOULD_DEPLOY=true  # run manual = deploy langsung
             fi
-            COUNT=$(git diff --cached --name-only -- 'src/content/articles/*.md' | wc -l)
+            COUNT=$ARTICLE_COUNT
             if [ "$SHOULD_DEPLOY" = true ]; then
               SKIP=""
               echo "$NOW" > scripts/last_deploy.txt
@@ -91,7 +106,7 @@ jobs:
               SKIP=" [skip ci]"
               echo "deployed=false" >> $GITHUB_OUTPUT
             fi
-            git commit -m "📰 Nalar auto v5: $COUNT artikel baru ($(date -u +%Y-%m-%d_%H:%M_UTC))$SKIP"
+            git commit -m "📰 Nalar auto v5.5: $COUNT artikel baru ($(date -u +%Y-%m-%d_%H:%M_UTC))$SKIP"
             git push
             echo "has_new=true" >> $GITHUB_OUTPUT
           fi
