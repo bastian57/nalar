@@ -1,23 +1,28 @@
 {
- "run_utc": "2026-12-07 21:51 UTC",
- "run_wib": "2026-12-08 04:51 WIB",
+ "run_utc": "2026-12-08 07:41 UTC",
+ "run_wib": "2026-12-08 14:41 WIB",
  "mode": "normal",
- "target": 1,
- "made": 1,
+ "target": 2,
+ "made": 2,
  "attempts": [
   {
-   "category": "global",
+   "category": "teknologi",
+   "made": 1,
+   "note": "ok"
+  },
+  {
+   "category": "sejarah",
    "made": 1,
    "note": "ok"
   }
  ],
- "fresh_items_total": 1042,
- "rotation_idx_next": 3,
+ "fresh_items_total": 980,
+ "rotation_idx_next": 5,
  "fresh_by_category": {
-  "ekonomi": 238,
-  "global": 123,
-  "olahraga": 247,
-  "politik": 279,
-  "teknologi": 155
+  "ekonomi": 257,
+  "global": 124,
+  "olahraga": 221,
+  "politik": 274,
+  "teknologi": 104
  }
 }
