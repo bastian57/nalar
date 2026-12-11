@@ -1,38 +1,33 @@
 {
- "run_utc": "2026-12-10 09:34 UTC",
- "run_wib": "2026-12-10 16:34 WIB",
+ "run_utc": "2026-12-11 03:25 UTC",
+ "run_wib": "2026-12-11 10:25 WIB",
  "mode": "normal",
  "target": 3,
  "made": 3,
  "attempts": [
   {
+   "category": "ekonomi",
+   "made": 1,
+   "note": "ok"
+  },
+  {
+   "category": "global",
+   "made": 1,
+   "note": "ok"
+  },
+  {
    "category": "teknologi",
-   "made": 1,
-   "note": "ok"
-  },
-  {
-   "category": "sejarah",
-   "made": 1,
-   "note": "ok"
-  },
-  {
-   "category": "konspirasi",
-   "made": 0,
-   "note": "tidak ada topik segar/fallback gagal"
-  },
-  {
-   "category": "politik",
    "made": 1,
    "note": "ok"
   }
  ],
- "fresh_items_total": 932,
- "rotation_idx_next": 1,
+ "fresh_items_total": 1155,
+ "rotation_idx_next": 4,
  "fresh_by_category": {
-  "ekonomi": 289,
-  "global": 154,
-  "olahraga": 125,
-  "politik": 172,
-  "teknologi": 192
+  "ekonomi": 285,
+  "global": 150,
+  "olahraga": 233,
+  "politik": 297,
+  "teknologi": 190
  }
 }
