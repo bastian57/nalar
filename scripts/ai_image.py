@@ -11,8 +11,12 @@ artikel itu sendiri, jadi relevansinya melekat sejak lahir.
 Alur per artikel (di save_article):
   1. Bangun prompt dari deskripsi visual Groq (GAMBAR:) / judul + excerpt.
   2. Buat URL Pollinations (Flux, 1280x720, seed deterministik dari slug).
-  3. Warming: GET URL sekali (maks 90 dtk) untuk memastikan Pollinations
-     hidup sekaligus menghangatkan cache CDN-nya. Sukses -> pakai URL ini.
+  3. Warming v6.1: GET URL sampai 3 percobaan (timeout 40 dtk/percobaan,
+     backoff 4+8 dtk, total terikat <150 dtk) untuk memastikan
+     Pollinations hidup sekaligus menghangatkan cache CDN-nya. Percobaan
+     terakhir memakai model turbo (lebih ringan) bila flux terus gagal.
+     Audit 17 Des 2026: warming 1x tembak gagal ±50% (15/30 artikel
+     terbaru jatuh ke stok) — retry menutup kegagalan sesaat itu.
   4. Gagal -> fallback foto stok (fetch_smart_image).
   5. Stok juga gagal -> URL Pollinations tanpa warming (usaha terakhir).
 
@@ -22,6 +26,7 @@ gambar AI, dan gaya prompt adalah ILUSTRASI editorial — bukan foto palsu.
 """
 import logging
 import re
+import time
 import zlib
 from urllib.parse import quote
 
@@ -78,20 +83,53 @@ def pollinations_url(prompt, slug):
     )
 
 
-def warm_pollinations(url, timeout=90):
-    """GET sekali untuk memastikan Pollinations hidup + menghangatkan cache.
+WARM_ATTEMPTS = 3        # v6.1: 1x tembak gagal ±50% -> retry
+WARM_TIMEOUT = 40        # detik per percobaan (total <150 dtk terikat)
+WARM_BACKOFF = (4, 8)    # jeda antar-percobaan (detik)
+FALLBACK_MODEL = "turbo"  # model ringan untuk percobaan terakhir
 
-    Return True bila respons 200 dengan Content-Type image/*.
-    Gagal/timeout -> False (pemanggil pakai fallback), bukan error fatal.
+
+def _with_model(url, model):
+    """Ganti parameter model= pada URL Pollinations (seed tetap sama,
+    jadi gambar tetap deterministik per slug)."""
+    return re.sub(r"([?&]model=)[^&]*", r"\g<1>" + model, url, count=1)
+
+
+def warm_pollinations_ex(url, attempts=WARM_ATTEMPTS, timeout=WARM_TIMEOUT):
+    """Warming dengan retry. Return (True, url_yang_berhasil) atau
+    (False, url_asli).
+
+    Percobaan 1..n-1 memakai URL apa adanya (flux); percobaan terakhir
+    memakai model turbo — bila itu yang berhasil, pemanggil HARUS memakai
+    URL turbo tersebut sebagai thumbnail (cache yang hangat adalah URL
+    itu, bukan URL flux-nya). Sukses = respons 200 + Content-Type
+    image/*. Semua gagal -> (False, url) dan pemanggil pakai fallback
+    stok; tidak pernah raise.
     """
-    try:
-        r = requests.get(url, timeout=timeout)
-        ct = r.headers.get("Content-Type", "")
-        if r.status_code == 200 and ct.startswith("image/"):
-            log.info("Pollinations OK (%d bytes)", len(r.content))
-            return True
-        log.warning("Pollinations respons tak valid: %s %s",
-                    r.status_code, ct)
-    except Exception as e:  # noqa: BLE001 — semua gagal = fallback
-        log.warning("Pollinations gagal: %s", e)
-    return False
+    for i in range(1, attempts + 1):
+        try_url = url
+        if i == attempts and attempts > 1 and "model=" in url:
+            try_url = _with_model(url, FALLBACK_MODEL)
+        try:
+            r = requests.get(try_url, timeout=timeout)
+            ct = r.headers.get("Content-Type", "")
+            if r.status_code == 200 and ct.startswith("image/"):
+                log.info("Pollinations OK percobaan %d/%d (%d bytes)",
+                         i, attempts, len(r.content))
+                return True, try_url
+            log.warning("Pollinations percobaan %d/%d respons tak valid: "
+                        "%s %s", i, attempts, r.status_code, ct)
+        except Exception as e:  # noqa: BLE001 — semua gagal = fallback
+            log.warning("Pollinations percobaan %d/%d gagal: %s",
+                        i, attempts, e)
+        if i < attempts:
+            time.sleep(WARM_BACKOFF[min(i - 1, len(WARM_BACKOFF) - 1)])
+    return False, url
+
+
+def warm_pollinations(url, timeout=WARM_TIMEOUT):
+    """Kompatibilitas pemanggil lama (backfill): True bila warming sukses
+    dalam WARM_ATTEMPTS percobaan. Pemanggil yang menyimpan URL sebaiknya
+    memakai warm_pollinations_ex agar URL model fallback ikut tersimpan."""
+    ok, _used_url = warm_pollinations_ex(url, timeout=timeout)
+    return ok

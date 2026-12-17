@@ -122,16 +122,37 @@ def build_caption(info):
 
 
 def post_one(token, chat_id, info):
-    """Kirim 1 artikel ke Telegram. Return True bila sukses."""
+    """Kirim 1 artikel ke Telegram. Return True bila sukses.
+
+    v6.1: bila sendPhoto gagal (thumbnail ditolak Telegram — kasus artikel
+    gempa China yang nyangkut di antrean sejak ±14 Des 2026), fallback ke
+    sendMessage berisi caption yang sama + tautan artikel. Caption sudah
+    dibatasi <=1000 karakter oleh send_photo/build_caption, jauh di bawah
+    batas pesan Telegram 4096, jadi aman dikirim sebagai teks. Artikel
+    hanya tetap di antrean bila foto DAN teks sama-sama gagal.
+    """
     try:
         caption = build_caption(info)
-        thumbnail = info.get("thumbnail", "")
-        if thumbnail and thumbnail.startswith("http"):
+    except Exception as e:
+        log.error("Error proses %s: %s", info.get("slug", "?"), e)
+        return False
+    thumbnail = info.get("thumbnail", "")
+    if thumbnail and thumbnail.startswith("http"):
+        try:
             r = send_photo(token, chat_id, thumbnail, caption)
-        else:
-            r = send_message(token, chat_id, caption)
+            if r.status_code == 200:
+                log.info("Terkirim: %s", info.get("title", "")[:50])
+                return True
+            log.warning("sendPhoto gagal %s: %s %s — fallback teks",
+                        info.get("title", "")[:40],
+                        r.status_code, r.text[:200])
+        except Exception as e:
+            log.warning("sendPhoto error %s: %s — fallback teks",
+                        info.get("slug", "?"), e)
+    try:
+        r = send_message(token, chat_id, caption)
         if r.status_code == 200:
-            log.info("Terkirim: %s", info.get("title", "")[:50])
+            log.info("Terkirim (teks): %s", info.get("title", "")[:50])
             return True
         log.warning("Gagal kirim %s: %s %s", info.get("title", "")[:40],
                     r.status_code, r.text[:200])

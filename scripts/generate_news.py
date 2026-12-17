@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """
-Nalar — content pipeline otonom v5.
+Nalar — content pipeline otonom v6.1.
 
 1 artikel/jam, rotasi 6 kategori: politik, ekonomi, isu global, teknologi,
 sejarah, konspirasi/misteri.
 - Breaking (politik/ekonomi/global/teknologi): RSS multi-sumber.
 - Sejarah: Wikipedia "on this day" + archive.org (evergreen).
-- Konspirasi: PullPush (Reddit) + antrean evergreen archive.org.
+- Konspirasi v6.1: PullPush (Reddit) -> Wikipedia misteri terkurasi
+  -> antrean evergreen (bank seed diisi ulang; v5 mati sejak 3 Nov 2026
+  karena PullPush 429 + seed 20/20 habis).
+- v6.1: claim-check gate untuk kategori berita (angka tak terdukung
+  sumber = flag ringan/berat, berat ditahan ke review_queue.json);
+  warming gambar Pollinations retry 3x (model turbo percobaan terakhir).
 -> Groq AI tulis ulang (kritis-analitis, sudut pandang sendiri)
 -> simpan markdown + frontmatter ke src/content/articles/
 
@@ -31,7 +36,8 @@ import feedparser
 import requests
 
 from ai_image import (AI_CREDIT, build_illustration_prompt, pollinations_url,
-                      warm_pollinations)
+                      warm_pollinations, warm_pollinations_ex)
+from claim_check import append_review, check_claims
 from smart_image import fetch_smart_image
 
 try:
@@ -269,7 +275,8 @@ def load_state():
 def save_state(state):
     """Simpan state; batasi ukuran list agar file tidak membengkak."""
     try:
-        for k in ("seen_urls", "seen_hashes", "used_evergreen"):
+        for k in ("seen_urls", "seen_hashes", "used_evergreen",
+                  "used_pullpush", "used_onthisday", "used_wiki"):
             if isinstance(state.get(k), list) and len(state[k]) > 3000:
                 state[k] = state[k][-3000:]
         with open(STATE_FILE, "w", encoding="utf-8") as f:
@@ -414,6 +421,53 @@ def fetch_pullpush(state, days=7):
                     "subreddit": sub, "score": p.get("score", 0)}
     return None
 
+
+def fetch_wiki_mystery(state):
+    """Sumber cadangan konspirasi v6.1: ringkasan Wikipedia REST (tanpa
+    auth) dari daftar judul misteri terkurasi di evergreen_queue.json
+    kunci "wiki_mystery". Dedup via state["used_wiki"] (kunci = judul
+    Wikipedia, stabil walau daftar diurut ulang).
+
+    Latar: PullPush kena 429 berulang dan bank seed evergreen konspirasi
+    habis (20/20 terpakai, kategori mati sejak 3 Nov 2026). Kegagalan
+    per judul = log + coba judul berikutnya; semua gagal -> None dan
+    pemanggil lanjut ke seed evergreen. Tidak pernah raise.
+    """
+    try:
+        with open(EVERGREEN_FILE, encoding="utf-8") as f:
+            bank = json.load(f)
+    except Exception as e:
+        log.warning("Bank wiki_mystery tidak bisa dibaca: %s", e)
+        return None
+    used = set(state.get("used_wiki", []))
+    for item in bank.get("wiki_mystery", []):
+        wiki_title = (item.get("wiki_title") or "").strip()
+        if not wiki_title or wiki_title in used:
+            continue
+        try:
+            url = ("https://en.wikipedia.org/api/rest_v1/page/summary/"
+                   + quote(wiki_title.replace(" ", "_"), safe=""))
+            r = requests.get(url, headers=UA, timeout=20)
+            r.raise_for_status()
+            data = r.json()
+            extract = (data.get("extract") or "").strip()
+            if len(extract) < 200:
+                log.warning("Wikipedia '%s' ringkasan terlalu pendek "
+                            "(%d char) — lewati", wiki_title, len(extract))
+                continue
+            used.add(wiki_title)
+            state["used_wiki"] = sorted(used)[-500:]
+            log.info("Wikipedia misteri: %s", wiki_title)
+            return {"wiki_title": wiki_title,
+                    "topic": item.get("topic") or wiki_title,
+                    "angle": item.get("angle", ""),
+                    "extract": extract[:1500]}
+        except Exception as e:
+            log.warning("Wikipedia '%s' gagal: %s", wiki_title, e)
+            continue
+    log.warning("Wikipedia misteri kosong/habis — lanjut seed evergreen.")
+    return None
+
 # ------------------------------------------------------- dedup & related
 
 def load_existing():
@@ -536,6 +590,13 @@ def run_deep_dive(items, existing, args):
         if len(body.split()) < 200:
             log.warning("Deep dive terlalu pendek, dibuang: %s", title[:50])
             return 0
+        # v6.1: deep dive juga berbasis RSS -> claim-check gate berlaku.
+        bahan = "\n".join(
+            "- [%s] %s\n  Ringkasan: %s"
+            % (b["source"], b["title"], b["summary"][:350])
+            for b in [topic] + related)
+        if not claim_gate(title, body, topic["category"], bahan, model):
+            return 0
         save_article(title, body, topic["category"], 1 + len(related), model,
                      deep_dive=True, image_keywords=image_keywords,
                      image_desc=image_desc)
@@ -561,9 +622,83 @@ OUTPUT_FORMAT_TAIL = (
 )
 
 
+# v6.1: catatan per percobaan kategori (claim-check dll) untuk
+# last_run_report.json attempts — diisi write_article/run_deep_dive,
+# dikuras main() setelah tiap percobaan.
+_ATTEMPT_NOTES = []
+
+
+def _note_attempt(msg):
+    _ATTEMPT_NOTES.append(msg)
+
+
+def _drain_notes():
+    """Ambil + kosongkan catatan percobaan terakhir (untuk report)."""
+    notes = list(_ATTEMPT_NOTES)
+    del _ATTEMPT_NOTES[:]
+    return "; ".join(notes)
+
+
+def claim_gate(title, body, category, source_text, model):
+    """Claim-check gate v6.1. Return True bila artikel boleh tayang.
+
+    - source_text kosong/None (sejarah/konspirasi evergreen): gate
+      dilewati, dicatat di report, boleh tayang.
+    - Flag berat: draf lengkap + alasan disimpan ke review_queue.json
+      (status held), artikel DITAHAN (return False).
+    - Flag ringan: entri review_queue status published, boleh tayang.
+    - Error internal gate: fail-open (log + boleh tayang) — pemeriksa
+      tidak boleh mematikan pipeline.
+    """
+    if not source_text:
+        _note_attempt("claim-check dilewati (tanpa teks sumber)")
+        return True
+    try:
+        result = check_claims(title, body, source_text)
+    except Exception as e:  # noqa: BLE001 — fail-open
+        log.warning("Claim-check error (fail-open, tetap tayang): %s", e)
+        _note_attempt("claim-check error, fail-open")
+        return True
+    verdict = result["verdict"]
+    if verdict == "ok":
+        _note_attempt("claim-check ok (%d/%d klaim terdukung)"
+                      % (result["supported"], result["total"]))
+        return True
+    entry = {
+        "status": "held" if verdict == "berat" else "published",
+        "category": category,
+        "title": title,
+        "slug_draft": slugify(title),
+        "model": model,
+        "verdict": verdict,
+        "reasons": result["reasons"],
+        "unsupported_claims": result["unsupported"],
+        "title_unsupported": result["title_unsupported"],
+        "claims_total": result["total"],
+        "claims_supported": result["supported"],
+    }
+    if verdict == "berat":
+        entry["body"] = body  # draf lengkap untuk ditinjau manusia
+        append_review(entry)
+        log.warning("Claim-check BERAT — artikel ditahan: %s | %s",
+                    title[:60], "; ".join(result["reasons"]))
+        _note_attempt("ditahan claim-check: "
+                      + "; ".join(result["reasons"]))
+        return False
+    entry["excerpt"] = excerpt_of(body)
+    append_review(entry)
+    log.info("Claim-check ringan — tetap tayang: %s | %s",
+             title[:60], "; ".join(result["reasons"]))
+    _note_attempt("claim-check ringan: " + "; ".join(result["reasons"]))
+    return True
+
+
 def write_article(user_prompt, category, n_sources, system_prompt,
-                  existing, existing_hashes, state, args, min_wc=300):
-    """Satu alur tulis: Groq -> parse -> dedup judul -> simpan. Return 1/0."""
+                  existing, existing_hashes, state, args, min_wc=300,
+                  source_text=None):
+    """Satu alur tulis: Groq -> parse -> dedup judul -> claim-check ->
+    simpan. Return 1/0. source_text = teks sumber RSS untuk gate v6.1
+    (None = kategori tanpa teks sumber, gate dilewati)."""
     if args.dry_run:
         log.info("[dry-run] tulis artikel %s dilewati.", category)
         return 0
@@ -578,6 +713,14 @@ def write_article(user_prompt, category, n_sources, system_prompt,
             return 0
         if is_near_duplicate(title, existing_hashes):
             log.warning("Judul near-duplikat (simhash), dibuang: %s", title[:50])
+            return 0
+        if not claim_gate(title, body, category, source_text, model):
+            # Ditahan gate: tandai judul sebagai terlihat agar topik yang
+            # sama tidak digenerate ulang run berikutnya (karantina).
+            h = simhash(title)
+            existing.append((slugify(title), title))
+            existing_hashes.append(h)
+            state.setdefault("seen_hashes", []).append(str(h))
             return 0
         save_article(title, body, category, n_sources, model,
                      image_keywords=image_keywords, image_desc=image_desc)
@@ -623,7 +766,8 @@ def run_breaking(category, sources, existing, existing_hashes, state, args):
         + OUTPUT_FORMAT_TAIL
     )
     return write_article(task, category, 1 + len(related), SYSTEM_PROMPT,
-                         existing, existing_hashes, state, args)
+                         existing, existing_hashes, state, args,
+                         source_text=bahan)
 
 
 def run_sejarah(existing, existing_hashes, state, args):
@@ -655,34 +799,64 @@ def run_sejarah(existing, existing_hashes, state, args):
 
 
 def run_konspirasi(existing, existing_hashes, state, args):
-    """Konspirasi/misteri: thread terpanas PullPush -> bedah bukti.
-    Gagal -> antrean evergreen."""
+    """Konspirasi/misteri v6.1 — urutan sumber: PullPush (thread Reddit
+    terpanas) -> Wikipedia misteri terkurasi -> seed evergreen.
+    Kegagalan tiap sumber = log + lanjut sumber berikutnya, bukan crash.
+    (v5: PullPush -> evergreen; kategori mati sejak 3 Nov 2026 karena
+    PullPush 429 + bank seed 20/20 habis.)"""
+    # 1) PullPush
     p = fetch_pullpush(state)
-    if not p:
-        log.warning("PullPush kosong — fallback evergreen konspirasi.")
-        return run_evergreen("konspirasi", existing, existing_hashes,
-                             state, args)
-    bahan = (f"Thread r/{p['subreddit']} (skor {p['score']}): {p['title']}\n"
-             f"Isi diskusi: {p['selftext'][:800]}")
-    extra = archive_enrichment(p["title"][:60])
-    if extra:
-        bahan += f"\n\nKonteks tambahan dari arsip digital:\n{extra}"
-    task = (
-        f"Bahan misteri:\n\n{bahan}\n\n"
-        "Tugas: bedah klaim misteri di atas dengan pisau analisis kritis. "
-        "Sajikan klaimnya, bukti pendukung, penjelasan ilmiah/skeptis, dan beri "
-        "label [TERBUKTI]/[BELUM TERBUKTI]/[TIDAK TERVERIFIKASI] pada tiap klaim "
-        "kunci. Jangan menuduh tanpa bukti. 400-500 kata."
-        + OUTPUT_FORMAT_TAIL
-    )
-    made = write_article(task, "konspirasi", 2, KONSPIRASI_SYSTEM_PROMPT,
-                         existing, existing_hashes, state, args)
-    if args.dry_run:
-        return 0  # dry-run: skip bukan kegagalan, jangan fallback
-    if not made:
-        return run_evergreen("konspirasi", existing, existing_hashes,
-                             state, args)
-    return made
+    if p:
+        bahan = (f"Thread r/{p['subreddit']} (skor {p['score']}): "
+                 f"{p['title']}\nIsi diskusi: {p['selftext'][:800]}")
+        extra = archive_enrichment(p["title"][:60])
+        if extra:
+            bahan += f"\n\nKonteks tambahan dari arsip digital:\n{extra}"
+        task = (
+            f"Bahan misteri:\n\n{bahan}\n\n"
+            "Tugas: bedah klaim misteri di atas dengan pisau analisis kritis. "
+            "Sajikan klaimnya, bukti pendukung, penjelasan ilmiah/skeptis, dan beri "
+            "label [TERBUKTI]/[BELUM TERBUKTI]/[TIDAK TERVERIFIKASI] pada tiap klaim "
+            "kunci. Jangan menuduh tanpa bukti. 400-500 kata."
+            + OUTPUT_FORMAT_TAIL
+        )
+        made = write_article(task, "konspirasi", 2, KONSPIRASI_SYSTEM_PROMPT,
+                             existing, existing_hashes, state, args)
+        if args.dry_run:
+            return 0  # dry-run: skip bukan kegagalan, jangan fallback
+        if made:
+            return made
+        log.warning("PullPush ada tapi artikel gagal — lanjut Wikipedia.")
+    else:
+        log.warning("PullPush kosong — lanjut Wikipedia misteri.")
+        if args.dry_run:
+            return 0
+    # 2) Wikipedia misteri terkurasi
+    w = fetch_wiki_mystery(state)
+    if w:
+        bahan = (f"Topik: {w['topic']}\n"
+                 f"Sudut pandang yang diminta: {w['angle']}\n"
+                 f"Ringkasan Wikipedia ({w['wiki_title']}): {w['extract']}")
+        extra = archive_enrichment(w["topic"])
+        if extra:
+            bahan += f"\n\nKonteks tambahan dari arsip digital:\n{extra}"
+        task = (
+            f"Bahan misteri:\n\n{bahan}\n\n"
+            "Tugas: bedah topik misteri di atas dengan analisis kritis, ikuti "
+            "sudut pandang yang diminta. Ringkasan Wikipedia adalah bahan "
+            "fakta awal — tulis ulang dengan bahasamu sendiri, jangan salin. "
+            "Labeli tiap klaim kunci "
+            "[TERBUKTI]/[BELUM TERBUKTI]/[TIDAK TERVERIFIKASI]. 400-500 kata."
+            + OUTPUT_FORMAT_TAIL
+        )
+        made = write_article(task, "konspirasi", 2, KONSPIRASI_SYSTEM_PROMPT,
+                             existing, existing_hashes, state, args)
+        if made:
+            return made
+        log.warning("Wikipedia ada tapi artikel gagal — lanjut evergreen.")
+    # 3) Seed evergreen
+    return run_evergreen("konspirasi", existing, existing_hashes,
+                         state, args)
 
 
 def run_evergreen(category, existing, existing_hashes, state, args):
@@ -932,8 +1106,11 @@ def save_article(title, body, category, n_sources, model, deep_dive=False,
     ai_url = pollinations_url(ai_prompt, slug)
     thumbnail = photo_credit = photo_source = None
     try:
-        if warm_pollinations(ai_url):
-            thumbnail, photo_credit, photo_source = ai_url, AI_CREDIT, "ai"
+        # v6.1: warming retry 3x; URL yang berhasil (bisa model turbo di
+        # percobaan terakhir) yang disimpan sebagai thumbnail.
+        warmed, used_url = warm_pollinations_ex(ai_url)
+        if warmed:
+            thumbnail, photo_credit, photo_source = used_url, AI_CREDIT, "ai"
     except Exception as e:  # noqa: BLE001 — warming gagal = fallback
         log.warning("Warming ilustrasi gagal: %s", e)
     if thumbnail is None:
@@ -1037,7 +1214,7 @@ def write_run_report(report):
 
 def main():
     ap = argparse.ArgumentParser(
-        description="Nalar news pipeline v5.5 (catch-up: 1-3 artikel/run, "
+        description="Nalar news pipeline v6.1 (catch-up: 1-3 artikel/run, "
                     "rotasi 6 kategori via pointer state)")
     ap.add_argument("--dry-run", action="store_true",
                     help="coba alur tanpa panggil Groq/menyimpan")
@@ -1050,7 +1227,7 @@ def main():
 
     now_utc = datetime.now(timezone.utc)
     now_wib = datetime.now(WIB)
-    log.info("=== Nalar v5.5 mulai (%s)%s ===",
+    log.info("=== Nalar v6.1 mulai (%s)%s ===",
              now_wib.strftime("%Y-%m-%d %H:%M WIB"),
              " [MODE DEEP DIVE]" if args.deep_dive else "")
 
@@ -1086,9 +1263,12 @@ def main():
         else:
             made = run_deep_dive(items, existing, args)
             report["made"] = made
+            note = "ok" if made else "gagal"
+            extra = _drain_notes()
+            if extra:
+                note = note + " | " + extra
             report["attempts"].append(
-                {"category": "deep-dive", "made": made,
-                 "note": "ok" if made else "gagal"})
+                {"category": "deep-dive", "made": made, "note": note})
             if made:
                 state["last_article_utc"] = int(now_utc.timestamp())
     elif args.category in CATEGORY_ROTATION:
@@ -1096,8 +1276,12 @@ def main():
         made = run_one_category(args.category, sources, existing,
                                 existing_hashes, state, args)
         report["made"] = made
+        note = "manual"
+        extra = _drain_notes()
+        if extra:
+            note = note + " | " + extra
         report["attempts"].append({"category": args.category, "made": made,
-                                  "note": "manual"})
+                                  "note": note})
         if made:
             state["last_article_utc"] = int(now_utc.timestamp())
     else:
@@ -1138,6 +1322,9 @@ def main():
                 note = "dry-run (tulis dilewati)"
             else:
                 note = "ok" if made else "tidak ada topik segar/fallback gagal"
+            extra = _drain_notes()
+            if extra:
+                note = note + " | " + extra
             report["attempts"].append({"category": category, "made": made,
                                       "note": note})
             if made:
