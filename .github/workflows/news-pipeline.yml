@@ -51,6 +51,8 @@ jobs:
       - name: Generate artikel
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          # v6: fallback bila Groq gagal total (kosong = fallback nonaktif, pipeline tetap jalan)
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           ARGS=""
           if [ -n "${{ inputs.category }}" ]; then
@@ -68,6 +70,7 @@ jobs:
           [ -f scripts/pending_posts.json ] || echo "[]" > scripts/pending_posts.json
           [ -f scripts/last_run_report.json ] || echo '{}' > scripts/last_run_report.json
           git add src/content/articles/ public/rss.xml public/sitemap.xml \
+            public/news-sitemap.xml \
             scripts/state.json scripts/evergreen_queue.json \
             scripts/pending_posts.json scripts/last_deploy.txt \
             scripts/last_run_report.json

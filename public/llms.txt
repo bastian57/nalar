@@ -1,0 +1,33 @@
+# Nalar
+
+> Portal berita kritis, independen, dan mencerdaskan. Nalar merangkum peristiwa
+> dari berbagai media nasional dan internasional, lalu menulis ulang dengan
+> analisis tajam — agar pembaca tidak sekadar tahu, tapi paham.
+
+Nalar dikelola secara independen dengan bantuan kecerdasan buatan untuk
+perangkuman dan penulisan. Keputusan editorial mengikuti standar yang
+ditetapkan manusia. Gambar artikel adalah ilustrasi AI (berlabel "Ilustrasi AI")
+atau foto stok berlisensi — bukan foto jurnalistik peristiwa.
+
+## Halaman utama
+
+- [Beranda](https://nalar-news.pages.dev/)
+- [Tentang Nalar](https://nalar-news.pages.dev/tentang)
+- [Metodologi](https://nalar-news.pages.dev/metodologi)
+- [Koreksi & Kontak](https://nalar-news.pages.dev/koreksi)
+- [RSS](https://nalar-news.pages.dev/rss.xml)
+- [Sitemap](https://nalar-news.pages.dev/sitemap.xml)
+- [News Sitemap (48 jam)](https://nalar-news.pages.dev/news-sitemap.xml)
+
+## Kategori
+
+- [Politik](https://nalar-news.pages.dev/kategori/politik)
+- [Ekonomi](https://nalar-news.pages.dev/kategori/ekonomi)
+- [Global](https://nalar-news.pages.dev/kategori/global)
+- [Teknologi](https://nalar-news.pages.dev/kategori/teknologi)
+- [Sejarah](https://nalar-news.pages.dev/kategori/sejarah)
+- [Konspirasi](https://nalar-news.pages.dev/kategori/konspirasi)
+
+## Opsional
+
+- [Telegram](https://t.me/Nalar_News_bot)

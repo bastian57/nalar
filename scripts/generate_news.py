@@ -46,6 +46,8 @@ ARTICLES_DIR = ROOT / "src" / "content" / "articles"
 SOURCES_FILE = Path(__file__).resolve().parent / "rss_sources.json"
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
+# v6: fallback bila Groq mati total (key via secret GEMINI_API_KEY).
+GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 # Model utama + fallback (coba berurutan bila 429/gagal).
 # v5: "openai/gpt-oss-120b" primer. CATATAN: "qwen/qwen3-32b" PENSIUN dari
 # katalog Groq 2026-07-17 (404), dan "qwen/qwen3.8-27b" statusnya preview-only —
@@ -768,6 +770,33 @@ def groq_call(system_prompt, user_prompt, max_tokens=1600, min_wc=300):
             last_err = e
             log.warning("Groq gagal (%s): %s", model, e)
             time.sleep(2)
+    # v6: fallback Gemini 3 Flash bila semua model Groq gagal (429/5xx).
+    # Butuh secret GEMINI_API_KEY; bila tidak diset, lewati dan naikkan
+    # error seperti sebelumnya (pipeline tetap jalan apa adanya).
+    gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    gemini_model = os.environ.get("GEMINI_LLM_MODEL", "gemini-3-flash")
+    if gemini_key:
+        try:
+            log.info("Groq gagal semua — fallback Gemini: %s ...", gemini_model)
+            r = requests.post(
+                f"{GEMINI_API_BASE}/{gemini_model}:generateContent",
+                params={"key": gemini_key},
+                headers={"Content-Type": "application/json"},
+                json={
+                    "contents": [{"parts": [{"text": system_prompt + "\n\n" + user_prompt}]}],
+                    "generationConfig": {"temperature": 0.7, "maxOutputTokens": max_tokens},
+                },
+                timeout=120,
+            )
+            r.raise_for_status()
+            text = r.json()["candidates"][0]["content"]["parts"][0]["text"].strip()
+            wc = len(text.split())
+            log.info("Gemini OK (%s): %d kata", gemini_model, wc)
+            if wc < min_wc:
+                log.warning("Artikel terlalu pendek (%d kata), tetap disimpan", wc)
+            return text, "gemini/" + gemini_model
+        except Exception as e:
+            log.warning("Gemini gagal juga: %s", e)
     raise RuntimeError(f"Semua model Groq gagal. Terakhir: {last_err}")
 
 
@@ -1126,7 +1155,7 @@ def main():
              report["made"], report["target"], report["mode"])
 
     # Generate RSS + sitemap (selalu, walau 0 artikel baru)
-    for gen in ("generate_rss.py", "generate_sitemap.py"):
+    for gen in ("generate_rss.py", "generate_sitemap.py", "generate_news_sitemap.py"):
         try:
             import subprocess
             r = subprocess.run(

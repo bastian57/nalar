@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Bot AI pencari & penjawab (GEO): diizinkan membaca Nalar agar artikel
+# bisa dikutip dalam jawaban AI. Tidak ada jalur yang diblokir.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://nalar-news.pages.dev/sitemap.xml
+Sitemap: https://nalar-news.pages.dev/news-sitemap.xml

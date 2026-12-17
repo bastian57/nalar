@@ -9,7 +9,7 @@ ARTICLES_DIR = ROOT / "src" / "content" / "articles"
 OUT = ROOT / "public" / "sitemap.xml"
 SITE = "https://nalar-news.pages.dev"
 
-STATIC = ["", "/metodologi", "/tentang", "/cari",
+STATIC = ["", "/metodologi", "/tentang", "/koreksi", "/cari",
           "/kategori/politik", "/kategori/teknologi",
           "/kategori/ekonomi", "/kategori/olahraga", "/kategori/global"]
 

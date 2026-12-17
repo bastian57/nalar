@@ -86,6 +86,12 @@ export default function Article() {
           >
             {categoryName(article.category)}
           </Link>
+          <span className="text-neutral-500 dark:text-neutral-400">
+            Oleh{' '}
+            <Link className="font-semibold text-neutral-700 underline dark:text-neutral-300" to="/tentang">
+              Redaksi Nalar
+            </Link>
+          </span>
           <span className="text-neutral-500 dark:text-neutral-400">{formatDate(article.date)}</span>
           <span className="text-neutral-400">· {article.readingMinutes} menit baca</span>
         </div>

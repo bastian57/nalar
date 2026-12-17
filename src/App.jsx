@@ -6,6 +6,7 @@ import Home from './pages/Home.jsx'
 import Article from './pages/Article.jsx'
 import Category from './pages/Category.jsx'
 import Metodologi from './pages/Metodologi.jsx'
+import Koreksi from './pages/Koreksi.jsx'
 import Tentang from './pages/Tentang.jsx'
 import Search from './pages/Search.jsx'
 
@@ -43,6 +44,7 @@ export default function App() {
           <Route path="/artikel/:slug" element={<Article />} />
           <Route path="/kategori/:cat" element={<Category />} />
           <Route path="/metodologi" element={<Metodologi />} />
+          <Route path="/koreksi" element={<Koreksi />} />
           <Route path="/tentang" element={<Tentang />} />
           <Route path="/cari" element={<Search />} />
           <Route path="*" element={<NotFound />} />
