@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "status": "published",
+  "category": "global",
+  "title": "Kebakaran Pabrik Kimia LyondellBasell di Houston: Ancaman Lingkungan yang Disamarkan",
+  "slug_draft": "kebakaran-pabrik-kimia-lyondellbasell-di-houston-ancaman-lin",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "100 negara"
+  ],
+  "title_unsupported": [],
+  "claims_total": 3,
+  "claims_supported": 2,
+  "excerpt": "Ledakan Api di Tanah Raksasa Kimia Pada Rabu, 16 Desember 2023, sebuah kebakaran melanda kompleks pabrik kimia seluas 4.000 hektar milik LyondellBasell di Chann…",
+  "ts_wib": "2026-12-17 23:34 WIB"
+ }
+]
