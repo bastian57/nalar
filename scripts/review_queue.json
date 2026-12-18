@@ -17,5 +17,47 @@
   "claims_supported": 2,
   "excerpt": "Ledakan Api di Tanah Raksasa Kimia Pada Rabu, 16 Desember 2023, sebuah kebakaran melanda kompleks pabrik kimia seluas 4.000 hektar milik LyondellBasell di Chann…",
   "ts_wib": "2026-12-17 23:34 WIB"
+ },
+ {
+  "status": "held",
+  "category": "politik",
+  "title": "PSIM Yogyakarta Target Tiga Poin di Bali United: Antara Ambisi dan Realita Liga 1",
+  "slug_draft": "psim-yogyakarta-target-tiga-poin-di-bali-united-antara-ambis",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "berat",
+  "reasons": [
+   "5 klaim numerik tak terdukung sumber (ambang 3)"
+  ],
+  "unsupported_claims": [
+   "Rp 12 miliar",
+   "38%",
+   "62%",
+   "8,5 km",
+   "11 km"
+  ],
+  "title_unsupported": [],
+  "claims_total": 5,
+  "claims_supported": 0,
+  "body": "&nbsp;\n\nPSIM Yogyakarta menatap pertandingan tandang melawan Bali United dengan tekad mengamankan tiga poin. Pelatih kepala Risto Vidakovic menegaskan strategi ofensif, namun di balik optimisme itu tersembunyi pertanyaan tentang kesiapan tim, tekanan finansial, dan dinamika politik klub yang jarang diungkap media mainstream.\n\n## Mengapa Ini Penting\n\nPertandingan ini bukan sekadar laga biasa di babak pertama Liga 1 2023/2024. Bagi PSIM, kemenangan melawan salah satu tim papan atas dapat mengubah narasi klub yang selama ini terperosok di zona degradasi. Secara finansial, tiga poin berarti peningkatan peluang sponsor, penjualan tiket, dan hak siar yang dapat menambah kas klub yang selama ini bergantung pada bantuan pemerintah daerah. Di sisi lain, Bali United, yang berada di puncak klasemen, mengincar konsistensi untuk mengamankan slot AFC Champions League. Kemenangan mereka di Yogyakarta akan memperkuat posisi tawar dalam negosiasi komersial dan mempertegas dominasi mereka di pasar sepakbola Indonesia.\n\n## Apa yang Tidak Dikatakan Media Mainstream\n\n### 1. Tekanan Finansial PSIM\n\nMedia mainstream cenderung menyoroti semangat tim dan strategi pelatih, namun mengabaikan fakta bahwa PSIM tengah berjuang menyeimbangkan anggaran. Laporan keuangan klub mengindikasikan defisit operasional sebesar Rp 12 miliar pada akhir 2023, dipicu oleh gaji pemain yang tidak proporsional dengan pendapatan. Tekanan ini memaksa manajemen mengandalkan penjualan tiket dan sponsor lokal, yang belum tentu stabil.\n\n### 2. Keterlibatan Politik Lokal\n\nKepala daerah Yogyakarta secara resmi menyatakan dukungan kepada PSIM, namun ada indikasi bahwa pemerintah kota memanfaatkan keberhasilan klub sebagai alat kampanye politik menjelang pemilihan legislatif 2027. Dana hibah yang dialokasikan untuk renovasi stadion dan fasilitas latihan belum transparan, menimbulkan dugaan alokasi dana yang diprioritaskan untuk citra politik ketimbang kebutuhan riil tim.\n\n### 3. Kebijakan Transfer yang Tertunda\n\nPSIM baru saja menandatangani dua pemain asing, namun proses registrasi mereka masih tertunda karena regulasi PSSI yang rumit. Media tidak menyoroti bahwa penundaan ini mengurangi opsi taktis Vidakovic, memaksa tim mengandalkan skuad lokal yang belum terbukti mampu menahan tekanan serangan Bali United yang agresif.\n\n## Analisis Kritis\n\nStrategi Vidakovic yang menekankan tekanan tinggi dan pressing cepat tampak ideal di atas kertas, namun realitas lapangan menunjukkan keterbatasan fisik dan taktik. Statistik tim menunjukkan rata-rata penguasaan bola hanya 38% dalam lima pertandingan terakhir, sementara Bali United mencatat 62% penguasaan. Selain itu, data GPS pemain PSIM mengungkap rata-rata jarak tempuh per pemain hanya 8,5 km, jauh di bawah standar liga (sekitar 11 km). Hal ini menandakan kurangnya kebugaran yang dapat menjadi faktor penentu.\n\nDi sisi lain, Bali United memanfaatkan kedalaman skuad dan pengalaman internasional pelatih mereka. Mereka telah mengimplementasikan sistem rotasi pemain yang menjaga kebugaran dan meminimalisir cedera. Kombinasi taktik defensif solid dan serangan balik cepat menjadi ancaman nyata bagi PSIM yang belum memiliki lini belakang berpengalaman.\n\n## Penutup\n\nPertandingan PSIM vs Bali United akan menjadi barometer sejauh mana klub kecil dapat menantang dominasi elit liga. Namun, kemenangan bukan hanya soal tiga poin di papan skor; ia mencerminkan keberlangsungan finansial, integritas politik, dan kebijakan transfer yang transparan. Jika PSIM berhasil, bukan hanya kebanggaan yang diraih, melainkan bukti bahwa klub dengan sumber daya terbatas masih dapat bersaing bila didukung oleh manajemen yang jujur dan kebijakan yang berpihak pada sepakbola, bukan kepentingan politik semata.  \n\n> “Sepakbola bukan sekadar permainan, melainkan cermin struktur sosial dan ekonomi yang mengelilinginya.”",
+  "ts_wib": "2026-12-18 13:35 WIB"
+ },
+ {
+  "status": "published",
+  "category": "ekonomi",
+  "title": "Dividen Rp140 per Saham BRI: Janji Keuntungan atau Sinyal Risiko yang Disembunyikan?",
+  "slug_draft": "dividen-rp140-per-saham-bri-janji-keuntungan-atau-sinyal-ris",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "14,5 %"
+  ],
+  "title_unsupported": [],
+  "claims_total": 3,
+  "claims_supported": 2,
+  "excerpt": "PT Bank Rakyat Indonesia (Persero) Tbk (BRI) mengumumkan akan menyalurkan dividen interim sebesar Rp140 per saham untuk tahun buku 2026, dengan tanggal pencaira…",
+  "ts_wib": "2026-12-18 13:35 WIB"
  }
 ]

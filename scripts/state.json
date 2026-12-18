@@ -266,7 +266,10 @@
   "527645311513482285",
   "6016493397696252955",
   "16090226596256012398",
-  "7375878692738020107"
+  "7375878692738020107",
+  "1198751017593538051",
+  "4643717497442259532",
+  "16077662298510538828"
  ],
  "used_onthisday": [
   "2009:Space Shuttle program: Space Shuttle Atlantis is launched on",
@@ -311,9 +314,10 @@
   "2025:The Wang Fuk Court fire, a catastrophic fire in Tai Po, Hong",
   "2025:UPS Airlines Flight 2976, a McDonnell Douglas MD-11F crashes"
  ],
- "last_article_utc": 1797554001,
- "rotation_idx": 5,
+ "last_article_utc": 1797575616,
+ "rotation_idx": 2,
  "used_wiki": [
-  "Bloop"
+  "Bloop",
+  "Hessdalen lights"
  ]
 }
