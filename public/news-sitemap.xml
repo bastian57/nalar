@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nalar-news.pages.dev/artikel/misteri-segel-steatit-indus-apakah-itu-bahasa-yang-terselubu</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-19T00:00:00+07:00</news:publication_date>
+<news:title>Misteri Segel Steatit Indus: Apakah Itu Bahasa yang Terselubung?</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/tragedi-cessna-di-statesville-2025-dari-lintasan-balap-ke-la</loc>
 <news:news>
 <news:publication>
@@ -142,61 +153,6 @@
 </news:publication>
 <news:publication_date>2026-12-17T00:00:00+07:00</news:publication_date>
 <news:title>Israel Gali Makam Mamila 1 000 Tahun, Apa Sebenarnya yang Tersembunyi di Balik Penggalian Ini?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/penembakan-di-the-abundant-life-christian-school-tragedi-yan</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-16T00:00:00+07:00</news:publication_date>
-<news:title>Penembakan di The Abundant Life Christian School: Tragedi yang Mengguncang Madison 2024</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/trump-pamer-f35-ke-turki-ancaman-baru-bagi-israel-dan-kepent</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-16T00:00:00+07:00</news:publication_date>
-<news:title>Trump Pamer F‑35 ke Turki: Ancaman Baru bagi Israel dan Kepentingan Politik Amerika</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/data-center-masa-depan-dari-sel-otak-manusia-hingga-tembok-r</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-16T00:00:00+07:00</news:publication_date>
-<news:title>Data Center Masa Depan: Dari Sel Otak Manusia Hingga Tembok Raksasa, Apa Harga Nyata Inovasi Ini?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/lula-tuding-trump-tak-mengakui-kemenangan-menguak-dinamika-k</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-16T00:00:00+07:00</news:publication_date>
-<news:title>Lula Tuding Trump Tak Mengakui Kemenangan, Menguak Dinamika Kuasa Global</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/prabowo-jual-janji-investasi-di-tengah-data-ekonomi-2026-yan</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-16T00:00:00+07:00</news:publication_date>
-<news:title>Prabowo Jual Janji Investasi di Tengah Data Ekonomi 2026 yang Menjanjikan, Tapi Apa yang Disembunyikan?</news:title>
 </news:news>
 </url>
 </urlset>
