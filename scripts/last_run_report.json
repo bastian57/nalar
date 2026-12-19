@@ -1,23 +1,23 @@
 {
- "run_utc": "2026-12-19 02:08 UTC",
- "run_wib": "2026-12-19 09:08 WIB",
+ "run_utc": "2026-12-19 07:52 UTC",
+ "run_wib": "2026-12-19 14:52 WIB",
  "mode": "normal",
  "target": 1,
  "made": 1,
  "attempts": [
   {
-   "category": "ekonomi",
+   "category": "global",
    "made": 1,
-   "note": "ok | claim-check ringan: 1 klaim numerik tak terdukung sumber"
+   "note": "ok | claim-check ok (0/0 klaim terdukung)"
   }
  ],
- "fresh_items_total": 761,
- "rotation_idx_next": 2,
+ "fresh_items_total": 866,
+ "rotation_idx_next": 3,
  "fresh_by_category": {
-  "ekonomi": 160,
-  "global": 122,
-  "olahraga": 132,
-  "politik": 158,
-  "teknologi": 189
+  "ekonomi": 252,
+  "global": 117,
+  "olahraga": 236,
+  "politik": 156,
+  "teknologi": 105
  }
 }
