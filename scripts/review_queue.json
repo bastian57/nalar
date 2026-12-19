@@ -59,5 +59,24 @@
   "claims_supported": 2,
   "excerpt": "PT Bank Rakyat Indonesia (Persero) Tbk (BRI) mengumumkan akan menyalurkan dividen interim sebesar Rp140 per saham untuk tahun buku 2026, dengan tanggal pencaira…",
   "ts_wib": "2026-12-18 13:35 WIB"
+ },
+ {
+  "status": "published",
+  "category": "ekonomi",
+  "title": "Emas Perhiasan vs Batangan: Ilusi Keuntungan yang Disembunyikan Investor Indonesia",
+  "slug_draft": "emas-perhiasan-vs-batangan-ilusi-keuntungan-yang-disembunyik",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "30 %"
+  ],
+  "title_unsupported": [],
+  "claims_total": 1,
+  "claims_supported": 0,
+  "excerpt": "&nbsp; Emas tetap menjadi magnet bagi masyarakat Indonesia yang menganggapnya sebagai “asuransi” melawan inflasi. Namun, di balik gemerlap perhiasan dan kilau b…",
+  "ts_wib": "2026-12-19 09:09 WIB"
  }
 ]
