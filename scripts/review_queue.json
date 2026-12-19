@@ -97,5 +97,25 @@
   "claims_supported": 0,
   "excerpt": "&nbsp; Usman Husin, tokoh senior di lingkup pertanian Indonesia, barubaru ini menekan Menteri Pertanian yang baru dilantik untuk segera menguasai teknologi pert…",
   "ts_wib": "2026-12-19 21:09 WIB"
+ },
+ {
+  "status": "published",
+  "category": "politik",
+  "title": "Posko Nataru 2026/27: Antisipasi Bencana atau Panggung Politik?",
+  "slug_draft": "posko-nataru-202627-antisipasi-bencana-atau-panggung-politik",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "2 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "Rp 1,2 triliun",
+   "30 juta orang"
+  ],
+  "title_unsupported": [],
+  "claims_total": 3,
+  "claims_supported": 1,
+  "excerpt": "Posko Pusat Pantau Angkutan Natal 2026 dan Tahun Baru 2027 (Nataru) resmi dibuka di kantor Kementerian Perhubungan pada Sabtu (19/12). Di samping posko pusat, K…",
+  "ts_wib": "2026-12-20 05:08 WIB"
  }
 ]
