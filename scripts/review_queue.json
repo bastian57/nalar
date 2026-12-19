@@ -78,5 +78,24 @@
   "claims_supported": 0,
   "excerpt": "&nbsp; Emas tetap menjadi magnet bagi masyarakat Indonesia yang menganggapnya sebagai “asuransi” melawan inflasi. Namun, di balik gemerlap perhiasan dan kilau b…",
   "ts_wib": "2026-12-19 09:09 WIB"
+ },
+ {
+  "status": "published",
+  "category": "teknologi",
+  "title": "Menteri Pertanian Baru Didorong Kuasai Teknologi Tropis, Timor & Sumba Jadi Fokus Utama",
+  "slug_draft": "menteri-pertanian-baru-didorong-kuasai-teknologi-tropis-timo",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "30 %"
+  ],
+  "title_unsupported": [],
+  "claims_total": 1,
+  "claims_supported": 0,
+  "excerpt": "&nbsp; Usman Husin, tokoh senior di lingkup pertanian Indonesia, barubaru ini menekan Menteri Pertanian yang baru dilantik untuk segera menguasai teknologi pert…",
+  "ts_wib": "2026-12-19 21:09 WIB"
  }
 ]
