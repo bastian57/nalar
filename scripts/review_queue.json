@@ -117,5 +117,24 @@
   "claims_supported": 1,
   "excerpt": "Posko Pusat Pantau Angkutan Natal 2026 dan Tahun Baru 2027 (Nataru) resmi dibuka di kantor Kementerian Perhubungan pada Sabtu (19/12). Di samping posko pusat, K…",
   "ts_wib": "2026-12-20 05:08 WIB"
+ },
+ {
+  "status": "published",
+  "category": "global",
+  "title": "Keluarga Menjadi “Penjara” Alternatif: Mengapa Penempatan Remaja Pelaku di Rumah Keluarga Lebih Berat Daripada Penjara",
+  "slug_draft": "keluarga-menjadi-penjara-alternatif-mengapa-penempatan-remaj",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "50 %"
+  ],
+  "title_unsupported": [],
+  "claims_total": 1,
+  "claims_supported": 0,
+  "excerpt": "Remaja yang dijatuhi hukuman penjara di Inggris kini ditempatkan di rumah keluarga sukarelawan yang menampung mereka bersama anakanak lain. Program ini menantan…",
+  "ts_wib": "2026-12-20 07:56 WIB"
  }
 ]
