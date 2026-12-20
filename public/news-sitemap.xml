@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nalar-news.pages.dev/artikel/super-league-pekan-16-di-balik-jadwal-apa-yang-sebenarnya-di</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-21T00:00:00+07:00</news:publication_date>
+<news:title>Super League Pekan 16: Di Balik Jadwal, Apa yang Sebenarnya Dipertaruhkan?</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/siapa-benarbenar-membangun-stonehenge-dna-bluestone-dan-mist</loc>
 <news:news>
 <news:publication>
@@ -142,72 +153,6 @@
 </news:publication>
 <news:publication_date>2026-12-19T00:00:00+07:00</news:publication_date>
 <news:title>Misteri Segel Steatit Indus: Apakah Itu Bahasa yang Terselubung?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/tragedi-cessna-di-statesville-2025-dari-lintasan-balap-ke-la</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-18T00:00:00+07:00</news:publication_date>
-<news:title>Tragedi Cessna di Statesville 2025: Dari Lintasan Balap ke Langit Kelam</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/dividen-rp140-per-saham-bri-janji-keuntungan-atau-sinyal-ris</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-18T00:00:00+07:00</news:publication_date>
-<news:title>Dividen Rp140 per Saham BRI: Janji Keuntungan atau Sinyal Risiko yang Disembunyikan?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/argentina-mengguncang-dunia-dari-kegagalan-2022-ke-kebangkit</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-18T00:00:00+07:00</news:publication_date>
-<news:title>Argentina Mengguncang Dunia: Dari Kegagalan 2022 ke Kebangkitan Sepakbola Nasional</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/samsung-manfaatkan-bts-arirang-untuk-menjual-galaxy-s26-ultr</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-18T00:00:00+07:00</news:publication_date>
-<news:title>Samsung Manfaatkan BTS ARIRANG untuk Menjual Galaxy S26 Ultra lewat “Pengalaman Interaktif”</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/cahaya-hessdalen-misteri-langit-norwegia-yang-diselidiki-ilm</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-18T00:00:00+07:00</news:publication_date>
-<news:title>Cahaya Hessdalen: Misteri Langit Norwegia yang Diselidiki Ilmuwan</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/kementerian-ekraf-gandeng-startup-solusi-bencana-sumatera-ja</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-18T00:00:00+07:00</news:publication_date>
-<news:title>Kementerian Ekraf Gandeng Startup, Solusi Bencana Sumatera: Janji atau Selubung Politik?</news:title>
 </news:news>
 </url>
 </urlset>
