@@ -136,5 +136,24 @@
   "claims_supported": 0,
   "excerpt": "Remaja yang dijatuhi hukuman penjara di Inggris kini ditempatkan di rumah keluarga sukarelawan yang menampung mereka bersama anakanak lain. Program ini menantan…",
   "ts_wib": "2026-12-20 07:56 WIB"
+ },
+ {
+  "status": "published",
+  "category": "global",
+  "title": "Blokade Truk di Gilimanuk: Gejolak Logistik yang Disamarkan Pemerintah",
+  "slug_draft": "blokade-truk-di-gilimanuk-gejolak-logistik-yang-disamarkan-p",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "200 unit"
+  ],
+  "title_unsupported": [],
+  "claims_total": 1,
+  "claims_supported": 0,
+  "excerpt": "&nbsp; Sopir truk yang menutup jalur pelabuhan Ketapang‑Gilimanuk pada akhir pekan lalu akhirnya membuka blokade, memecah antrean panjang kendaraan yang mengham…",
+  "ts_wib": "2026-12-21 09:02 WIB"
  }
 ]
