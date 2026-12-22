@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nalar-news.pages.dev/artikel/serangan-jembatan-menjelang-gencatan-natal-simbol-perang-ata</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
+<news:title>Serangan Jembatan Menjelang Gencatan Natal: Simbol Perang atau Panggung Propaganda?</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/tsunami-anak-krakatau-2018-bencana-yang-mengguncang-nusantar</loc>
 <news:news>
 <news:publication>
@@ -142,83 +153,6 @@
 </news:publication>
 <news:publication_date>2026-12-21T00:00:00+07:00</news:publication_date>
 <news:title>Blokade Truk di Gilimanuk: Gejolak Logistik yang Disamarkan Pemerintah</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/siapa-benarbenar-membangun-stonehenge-dna-bluestone-dan-mist</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-20T00:00:00+07:00</news:publication_date>
-<news:title>Siapa Benar‑Benar Membangun Stonehenge? DNA, Bluestone, dan Misteri Kalender</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/gunung-padang-piramida-tertua-dunia-atau-bukit-alam-biasa</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-20T00:00:00+07:00</news:publication_date>
-<news:title>Gunung Padang: Piramida Tertua Dunia atau Bukit Alam Biasa?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/tragedi-natal-di-magdeburg-2024-kecelakaan-yang-mengguncang</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-20T00:00:00+07:00</news:publication_date>
-<news:title>Tragedi Natal di Magdeburg 2024: Kecelakaan yang Mengguncang Toleransi Eropa</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/posko-nataru-202627-antisipasi-bencana-atau-panggung-politik</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-20T00:00:00+07:00</news:publication_date>
-<news:title>Posko Nataru 2026/27: Antisipasi Bencana atau Panggung Politik?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/keluarga-menjadi-penjara-alternatif-mengapa-penempatan-remaj</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-20T00:00:00+07:00</news:publication_date>
-<news:title>Keluarga Menjadi “Penjara” Alternatif: Mengapa Penempatan Remaja Pelaku di Rumah Keluarga Lebih Berat Daripada Penjara</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/bhabinkamtibmas-bawa-teknologi-screen-house-ke-desa-blongko</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-20T00:00:00+07:00</news:publication_date>
-<news:title>Bhabinkamtibmas Bawa Teknologi Screen House ke Desa Blongko: Antara Janji Produktivitas dan Politik Kebijakan</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/reformasi-ekonomi-g20-antara-janji-deregulasi-investasi-rp62</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-20T00:00:00+07:00</news:publication_date>
-<news:title>Reformasi Ekonomi G20: Antara Janji Deregulasi, Investasi Rp62 Triliun, dan Politik Dalam Selimut</news:title>
 </news:news>
 </url>
 </urlset>
