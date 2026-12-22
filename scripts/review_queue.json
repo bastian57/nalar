@@ -175,5 +175,45 @@
   "claims_supported": 1,
   "excerpt": "Supermoon yang akan menyinari langit pada malam Natal 24 Desember 2026 menjadi sorotan media sebagai fenomena langka yang “mempercantik” perayaan. Di balik kila…",
   "ts_wib": "2026-12-22 15:52 WIB"
+ },
+ {
+  "status": "held",
+  "category": "politik",
+  "title": "Perempuan di Panggung Politik: Antara Retorika “Perjuangan Bangsa” dan Realitas Kekuasaan",
+  "slug_draft": "perempuan-di-panggung-politik-antara-retorika-perjuangan-ban",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "berat",
+  "reasons": [
+   "3 klaim numerik tak terdukung sumber (ambang 3)"
+  ],
+  "unsupported_claims": [
+   "30%",
+   "20,7%",
+   "16,5%"
+  ],
+  "title_unsupported": [],
+  "claims_total": 3,
+  "claims_supported": 0,
+  "body": "---\n\nPerjuangan perempuan di Indonesia kini kerap dibungkus dalam slogan-slogan mulia, seperti yang diucapkan Wakil Ketua MPR RI Lestari Moerdijat: “Perjuangan perempuan bukan agenda terpisah, melainkan bagian dari perjuangan bangsa.” Namun di balik retorika tersebut, masih ada kesenjangan signifikan antara simbolik dan substansi kebijakan yang mengangkat perempuan ke ruang publik.  \n\n## Mengapa ini penting  \n\nIndonesia berada pada titik krusial dalam demokrasi: partisipasi politik perempuan masih jauh di bawah target 30% kursi legislatif yang ditetapkan oleh Komisi Nasional Pemilih. Pada Pemilu 2024, hanya 20,7% kursi DPR terisi perempuan, sementara di tingkat daerah angka itu menurun menjadi 16,5%. Keterwakilan yang rendah bukan sekadar statistik; ia memengaruhi pembuatan kebijakan di bidang kesehatan, pendidikan, dan perlindungan hak perempuan. Tanpa suara yang memadai di parlemen, isu‑isu kritis seperti kekerasan berbasis gender, akses layanan kesehatan reproduksi, dan perlindungan pekerja informal tetap terpinggirkan.  \n\n## Apa yang tidak dikatakan media mainstream  \n\nMedia arus utama sering menyoroti “kisah inspiratif” tokoh perempuan atau mengangkat agenda perayaan Hari Perempuan Internasional tanpa menggali akar struktural ketidaksetaraan. Beberapa hal yang sengaja atau tidak sengaja diabaikan antara lain:  \n\n1. **Pengaruh kepentingan politik partai** – Banyak perempuan yang terpilih berasal dari partai dengan agenda patriarki yang kuat, menjadikan mereka “tokoh simbolik” tanpa kebebasan legislasi.  \n\n2. **Keterbatasan anggaran** – Program pemberdayaan perempuan sering kali terhambat oleh alokasi anggaran yang minim, namun media jarang menelusuri sumber dana atau alokasi prioritas pemerintah.  \n\n3. **Keterlibatan elit ekonomi** – Beberapa organisasi perempuan yang mendapat sorotan media ternyata didanai oleh konglomerat yang memiliki kepentingan bisnis, sehingga agenda mereka cenderung selaras dengan kepentingan kapital.  \n\n4. **Pengabaian suara perempuan di luar kota besar** – Fokus liputan tetap pada tokoh‑tokoh di Jakarta atau Surabaya, sementara perempuan di daerah terpencil masih berjuang melawan norma patriarki tanpa platform politik.  \n\n## Analisis kritis  \n\nRetorika Lestari Moerdijat mencerminkan upaya MPR menegaskan komitmen konstitusional terhadap gender equality. Namun, tanpa perubahan struktural, pernyataan tersebut berisiko menjadi “political theater”. Strategi “Ibu Bangsa” yang dipublikasikan oleh Kaidah.ID menekankan pentingnya memasuki ruang publik, namun tidak menjelaskan mekanisme konkret untuk mengatasi hambatan struktural.  \n\nKita harus menanyakan: siapa yang diuntungkan dari narasi ini? Pemerintah dan partai politik memperoleh citra progresif tanpa harus mengorbankan basis kekuasaan mereka. Sementara itu, organisasi perempuan independen yang menolak kolaborasi dengan elite politik sering kali terpinggirkan dari alokasi dana publik.  \n\nData menunjukkan bahwa perempuan yang terpilih sering kali tidak mendapatkan posisi strategis di komisi penting, seperti Komisi IX (Kesehatan) atau Komisi XI (Kekayaan Nasional). Hal ini mengindikasikan adanya “glass ceiling” yang masih kuat di dalam institusi legislatif.  \n\n## Penutup yang mencerdaskan  \n\nJika perjuangan perempuan ingin benar‑benar menjadi bagian integral dari perjuangan bangsa, maka Indonesia harus melampaui slogan‑slogan retoris. Diperlukan reformasi kuota yang lebih ketat, transparansi alokasi anggaran, serta pengawasan independen terhadap kepentingan ekonomi yang mempengaruhi agenda gender. Media, sebagai pengawas, harus berani mengungkap fakta yang tersembunyi, bukan sekadar menyoroti cerita inspiratif yang mengaburkan realitas. Hanya dengan menuntut akuntabilitas nyata, perempuan dapat mengubah ruang publik menjadi arena kebijakan yang adil dan inklusif.",
+  "ts_wib": "2026-12-22 23:46 WIB"
+ },
+ {
+  "status": "published",
+  "category": "ekonomi",
+  "title": "Data Jadi “Emas” Baru: Bagaimana Pemerintah Menggandakan Nilai Ekonomi Indonesia lewat Statistik",
+  "slug_draft": "data-jadi-emas-baru-bagaimana-pemerintah-menggandakan-nilai",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "3 %"
+  ],
+  "title_unsupported": [],
+  "claims_total": 1,
+  "claims_supported": 0,
+  "excerpt": "Indonesia tengah mengumumkan kebijakan ambisius mengubah data menjadi aset ekonomi utama. Di balik jargon “data as capital”, terdapat rangkaian program yang men…",
+  "ts_wib": "2026-12-22 23:46 WIB"
  }
 ]
