@@ -155,5 +155,25 @@
   "claims_supported": 0,
   "excerpt": "&nbsp; Sopir truk yang menutup jalur pelabuhan Ketapang‑Gilimanuk pada akhir pekan lalu akhirnya membuka blokade, memecah antrean panjang kendaraan yang mengham…",
   "ts_wib": "2026-12-21 09:02 WIB"
+ },
+ {
+  "status": "published",
+  "category": "teknologi",
+  "title": "Supermoon Natal 2026: Romantisme Astronomi atau Ancaman Banjir Rob bagi Warga Pesisir?",
+  "slug_draft": "supermoon-natal-2026-romantisme-astronomi-atau-ancaman-banji",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "2 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "14%",
+   "1,5 meter"
+  ],
+  "title_unsupported": [],
+  "claims_total": 3,
+  "claims_supported": 1,
+  "excerpt": "Supermoon yang akan menyinari langit pada malam Natal 24 Desember 2026 menjadi sorotan media sebagai fenomena langka yang “mempercantik” perayaan. Di balik kila…",
+  "ts_wib": "2026-12-22 15:52 WIB"
  }
 ]
