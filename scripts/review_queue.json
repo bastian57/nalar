@@ -255,5 +255,44 @@
   "claims_supported": 1,
   "excerpt": "Direktorat Jenderal Pajak (DJP) wilayah Sulawesi Selatan, Barat, dan Tenggara (Sulselbartra) melaporkan penerimaan sebesar Rp24,6 miliar dari program Pengawasan…",
   "ts_wib": "2026-12-23 16:58 WIB"
+ },
+ {
+  "status": "published",
+  "category": "ekonomi",
+  "title": "**GP Ansor Gores “Emas 2045”: Janji Ekonomi Tumbuh, SDM Unggul, atau Sekadar Retorika Politik?**",
+  "slug_draft": "gp-ansor-gores-emas-2045-janji-ekonomi-tumbuh-sdm-unggul-ata",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "2 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "30 September 2023",
+   "6 %"
+  ],
+  "title_unsupported": [],
+  "claims_total": 2,
+  "claims_supported": 0,
+  "excerpt": "Indonesia menatap 2045 sebagai tonggak “Emas” yang dijanjikan, namun apa arti sebenarnya bagi rakyat? Pada 30 September 2023, Gerakan Persaudaraan (GP) Ansor me…",
+  "ts_wib": "2026-12-24 00:17 WIB"
+ },
+ {
+  "status": "published",
+  "category": "global",
+  "title": "Demonstrasi Anti-Disarmament Guncang Bandara Beirut, Menyingkap Kepentingan Politik Regional",
+  "slug_draft": "demonstrasi-anti-disarmament-guncang-bandara-beirut-menyingk",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "200%"
+  ],
+  "title_unsupported": [],
+  "claims_total": 1,
+  "claims_supported": 0,
+  "excerpt": "&nbsp; Protes massal yang dipimpin pendukung Hizbullah menutup akses jalan utama ke Bandara Internasional Rafic Hariri, Beirut, menandai eskalasi ketegangan pol…",
+  "ts_wib": "2026-12-24 00:17 WIB"
  }
 ]
