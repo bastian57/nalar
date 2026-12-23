@@ -294,5 +294,24 @@
   "claims_supported": 0,
   "excerpt": "&nbsp; Protes massal yang dipimpin pendukung Hizbullah menutup akses jalan utama ke Bandara Internasional Rafic Hariri, Beirut, menandai eskalasi ketegangan pol…",
   "ts_wib": "2026-12-24 00:17 WIB"
+ },
+ {
+  "status": "published",
+  "category": "teknologi",
+  "title": "**Teknologi Hemat Energi UNEJ: Solusi Pangan Desa atau Sekadar Panggung Politik?**",
+  "slug_draft": "teknologi-hemat-energi-unej-solusi-pangan-desa-atau-sekadar",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "30%"
+  ],
+  "title_unsupported": [],
+  "claims_total": 1,
+  "claims_supported": 0,
+  "excerpt": "Teknologi hemat energi yang dikembangkan Universitas Negeri Jakarta (UNEJ) kini diklaim mampu memperkuat ketahanan pangan di desadesa Indonesia. Dari sudut pand…",
+  "ts_wib": "2026-12-24 04:58 WIB"
  }
 ]
