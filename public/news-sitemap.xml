@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
-<loc>https://nalar-news.pages.dev/artikel/tragedi-penerbangan-azerbaijan-8243-dari-langit-aktau-ke-bay</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
-<news:title>Tragedi Penerbangan Azerbaijan 8243: Dari Langit Aktau ke Bayang‑bayang Keamanan Udara</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nalar-news.pages.dev/artikel/rohonc-codex-misteri-manuskrip-ajaib-atau-tipuan-abad-18</loc>
 <news:news>
 <news:publication>
@@ -24,25 +13,25 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/kabin-pelita-air-berkobar-refund-dijanjikan-tapi-apa-harga-s</loc>
+<loc>https://nalar-news.pages.dev/artikel/nikita-willy-dari-gengsi-kerapian-ke-realita-ibu-dua-anak-ap</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>Kabin Pelita Air Berkobar, Refund Dijanjikan, Tapi Apa Harga Sebenarnya untuk Penumpang?</news:title>
+<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
+<news:title>Nikita Willy: Dari Gengsi Kerapian ke Realita Ibu Dua Anak, Apa Harga Kebebasan Itu?</news:title>
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/gp-ansor-gores-emas-2045-janji-ekonomi-tumbuh-sdm-unggul-ata</loc>
+<loc>https://nalar-news.pages.dev/artikel/tragedi-penerbangan-azerbaijan-8243-dari-langit-aktau-ke-bay</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>**GP Ansor Gores “Emas 2045”: Janji Ekonomi Tumbuh, SDM Unggul, atau Sekadar Retorika Politik?**</news:title>
+<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
+<news:title>Tragedi Penerbangan Azerbaijan 8243: Dari Langit Aktau ke Bayang‑bayang Keamanan Udara</news:title>
 </news:news>
 </url>
 <url>
@@ -57,14 +46,36 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/kasur-jatuh-di-tol-layang-mbz-simbol-kelalaian-atau-kesengaj</loc>
+<loc>https://nalar-news.pages.dev/artikel/kabin-pelita-air-berkobar-refund-dijanjikan-tapi-apa-harga-s</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>Kasur Jatuh di Tol Layang MBZ: Simbol Kelalaian atau Kesengajaan?</news:title>
+<news:title>Kabin Pelita Air Berkobar, Refund Dijanjikan, Tapi Apa Harga Sebenarnya untuk Penumpang?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/malam-makhluk-kecil-di-kentucky-bedah-kasus-kellyhopkinsvill</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
+<news:title>**Malam “Makhluk Kecil” di Kentucky: Bedah Kasus Kelly‑Hopkinsville 1955**</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/gp-ansor-gores-emas-2045-janji-ekonomi-tumbuh-sdm-unggul-ata</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
+<news:title>**GP Ansor Gores “Emas 2045”: Janji Ekonomi Tumbuh, SDM Unggul, atau Sekadar Retorika Politik?**</news:title>
 </news:news>
 </url>
 <url>
@@ -79,14 +90,36 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/malam-makhluk-kecil-di-kentucky-bedah-kasus-kellyhopkinsvill</loc>
+<loc>https://nalar-news.pages.dev/artikel/kasur-jatuh-di-tol-layang-mbz-simbol-kelalaian-atau-kesengaj</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>**Malam “Makhluk Kecil” di Kentucky: Bedah Kasus Kelly‑Hopkinsville 1955**</news:title>
+<news:title>Kasur Jatuh di Tol Layang MBZ: Simbol Kelalaian atau Kesengajaan?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/misteri-moai-jalanjalan-batu-atau-jalan-alien</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
+<news:title>**Misteri Moai: Jalan‑Jalan Batu atau Jalan Alien?**</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/tragedi-harmoni-di-langit-ankara-kecelakaan-flight-185-yang</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
+<news:title>Tragedi Harmoni di Langit Ankara: Kecelakaan Flight 185 yang Mengguncang Dunia</news:title>
 </news:news>
 </url>
 <url>
@@ -109,28 +142,6 @@
 </news:publication>
 <news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
 <news:title>**Rp24,6 Miliar Dari PSA: Angka Menggiurkan atau Cermin Ketidakefisienan Pajak?**</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/tragedi-harmoni-di-langit-ankara-kecelakaan-flight-185-yang</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
-<news:title>Tragedi Harmoni di Langit Ankara: Kecelakaan Flight 185 yang Mengguncang Dunia</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/misteri-moai-jalanjalan-batu-atau-jalan-alien</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
-<news:title>**Misteri Moai: Jalan‑Jalan Batu atau Jalan Alien?**</news:title>
 </news:news>
 </url>
 </urlset>
