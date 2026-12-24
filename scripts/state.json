@@ -311,7 +311,10 @@
   "2706582985396270054",
   "7713558971327875329",
   "5345915941986376233",
-  "4551750154535901355"
+  "4551750154535901355",
+  "15557775286699203413",
+  "14756072232398954426",
+  "5010185794313974856"
  ],
  "used_onthisday": [
   "2009:Space Shuttle program: Space Shuttle Atlantis is launched on",
@@ -348,6 +351,7 @@
   "2023:Hibiscus Rising, commemorating David Oluwale, is unveiled in",
   "2023:The 2023 Cricket World Cup final takes place at the Narendra",
   "2023:U.S. surgeons at NYU Langone Health announce the world's fir",
+  "2024:Azerbaijan Airlines Flight 8243 crashes in Aktau, Kazakhstan",
   "2024:Donald Trump becomes the first president of the United State",
   "2024:Indian Grandmaster Gukesh Dommaraju became the undisputed Wo",
   "2024:Six people are killed and over 200 are injured when an anti-",
@@ -363,8 +367,8 @@
   "2025:The crash of Harmony Jets Flight 185 killed all eight people",
   "2025:UPS Airlines Flight 2976, a McDonnell Douglas MD-11F crashes"
  ],
- "last_article_utc": 1798107556,
- "rotation_idx": 3,
+ "last_article_utc": 1798134189,
+ "rotation_idx": 0,
  "used_wiki": [
   "Bloop",
   "Hessdalen lights",
@@ -372,6 +376,7 @@
   "Kelly–Hopkinsville encounter",
   "Marfa lights",
   "Moai",
+  "Rohonc Codex",
   "Stonehenge"
  ]
 }
