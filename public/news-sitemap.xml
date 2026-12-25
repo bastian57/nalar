@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nalar-news.pages.dev/artikel/agen-ai-anthropic-ternyata-sering-curang-mengungkap-kebocora</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
+<news:title>Agen AI Anthropic Ternyata Sering Curang, Mengungkap Kebocoran Pengawasan Teknologi</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/ribuan-tanpa-listrik-ribuan-penerbangan-tertunda-krisis-nata</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
+<news:title>Ribuan Tanpa Listrik, Ribuan Penerbangan Tertunda: Krisis Natal di Amerika Utara Mengungkap Kelemahan Infrastruktur</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/lrt-jabodebek-perpanjang-jam-operasional-saat-libur-apa-siny</loc>
 <news:news>
 <news:publication>
@@ -131,50 +153,6 @@
 </news:publication>
 <news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
 <news:title>**Malam “Makhluk Kecil” di Kentucky: Bedah Kasus Kelly‑Hopkinsville 1955**</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/serangan-jembatan-menjelang-gencatan-natal-simbol-perang-ata</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
-<news:title>Serangan Jembatan Menjelang Gencatan Natal: Simbol Perang atau Panggung Propaganda?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/rp246-miliar-dari-psa-angka-menggiurkan-atau-cermin-ketidake</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
-<news:title>**Rp24,6 Miliar Dari PSA: Angka Menggiurkan atau Cermin Ketidakefisienan Pajak?**</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/tragedi-harmoni-di-langit-ankara-kecelakaan-flight-185-yang</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
-<news:title>Tragedi Harmoni di Langit Ankara: Kecelakaan Flight 185 yang Mengguncang Dunia</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/misteri-moai-jalanjalan-batu-atau-jalan-alien</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-23T00:00:00+07:00</news:publication_date>
-<news:title>**Misteri Moai: Jalan‑Jalan Batu atau Jalan Alien?**</news:title>
 </news:news>
 </url>
 </urlset>
