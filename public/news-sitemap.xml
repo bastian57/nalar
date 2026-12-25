@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nalar-news.pages.dev/artikel/lrt-jabodebek-perpanjang-jam-operasional-saat-libur-apa-siny</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
+<news:title>LRT Jabodebek Perpanjang Jam Operasional Saat Libur: Apa Sinyal di Balik Keputusan Itu?</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/serangan-musim-dingin-rusia-2024-kharkiv-membeku-kyiv-gelap</loc>
 <news:news>
 <news:publication>
@@ -32,6 +43,17 @@
 </news:publication>
 <news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
 <news:title>Tragedi Penerbangan Azerbaijan 8243: Dari Langit Aktau ke Bayang‑bayang Keamanan Udara</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/kampung-tak-kasatmata-sumatra-antropologi-di-balik-cerita-or</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
+<news:title>Kampung Tak Kasatmata Sumatra: Antropologi di Balik Cerita Orang Bunian</news:title>
 </news:news>
 </url>
 <url>
