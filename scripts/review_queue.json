@@ -422,5 +422,26 @@
   "claims_supported": 0,
   "excerpt": "Krisis listrik yang melanda wilayah timur laut Amerika Serikat pada malam Natal menewaskan tidak hanya lampulampu rumah, tetapi juga menyoroti kegagalan sistem …",
   "ts_wib": "2026-12-26 00:45 WIB"
+ },
+ {
+  "status": "held",
+  "category": "ekonomi",
+  "title": "**Ekonomi Indonesia 2026: Kemenangan Palsu atau Awal Krisis Baru?**",
+  "slug_draft": "ekonomi-indonesia-2026-kemenangan-palsu-atau-awal-krisis-bar",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "berat",
+  "reasons": [
+   "3 klaim numerik tak terdukung sumber (ambang 3)"
+  ],
+  "unsupported_claims": [
+   "5%",
+   "70%",
+   "30%"
+  ],
+  "title_unsupported": [],
+  "claims_total": 3,
+  "claims_supported": 0,
+  "body": "Indonesia menyongsong 2026 dengan laporan “Refleksi Ekonomi Indonesia 2026” yang dipublikasikan oleh RMOL Jateng. Laporan tersebut menampilkan pertumbuhan GDP yang stabil, inflasi terkendali, dan penurunan pengangguran. Namun di balik data yang tampak menggembirakan itu, terdapat sejumlah pertanyaan kritis yang tak diangkat media mainstream: siapa yang diuntungkan, apa yang disembunyikan, dan mengapa narasi optimis ini penting bagi kepentingan politik dan bisnis.\n\n## Mengapa ini penting\n\nPertumbuhan ekonomi bukan sekadar angka di papan statistik; ia menentukan alokasi anggaran, kebijakan fiskal, dan bahkan arah pemilu. Jika data “positif” dipakai untuk menjustifikasi kebijakan yang menguntungkan elit, maka rakyat akan menanggung beban inflasi tersembunyi, utang publik yang menumpuk, serta ketimpangan yang semakin melebar. Pada tahun 2026, Indonesia berada di persimpangan: di satu sisi, pemerintah mengklaim stabilitas; di sisi lain, tekanan eksternal seperti volatilitas nilai tukar, kenaikan harga energi, dan kebijakan proteksionis global mengancam fondasi ekonomi.\n\n## Apa yang tidak dikatakan media mainstream\n\n1. **Sumber data yang tidak transparan**  \n   Laporan RMOL Jateng tidak mengungkapkan metodologi perhitungan GDP, terutama kontribusi sektor digital yang masih bergantung pada estimasi kasar. Tanpa transparansi, angka pertumbuhan dapat dimanipulasi untuk menutupi penurunan di sektor manufaktur tradisional.\n\n2. **Kebijakan fiskal yang menambah beban utang**  \n   Pemerintah menurunkan pajak korporasi sebesar 5% pada kuartal pertama 2026 dengan janji menarik investasi asing. Namun, tidak ada laporan tentang peningkatan defisit anggaran yang harus ditutupi lewat penerbitan obligasi pemerintah. Utang publik kini menembus 70% dari PDB, sebuah level yang belum pernah dicapai sejak krisis 1998.\n\n3. **Pengabaian dampak sosial**  \n   Laporan menyoroti penurunan angka pengangguran, tetapi tidak memisahkan antara pengangguran terbuka dan underemployment. Data BPS menunjukkan bahwa lebih dari 30% tenaga kerja di sektor informal bekerja kurang dari 20 jam per minggu, menandakan ketidakstabilan pendapatan yang tidak tercermin dalam angka resmi.\n\n4. **Keterkaitan dengan proyek infrastruktur “mega”**  \n   Proyek kereta cepat Jakarta‑Bandung dan pelabuhan baru di Kalimantan dipromosikan sebagai motor pertumbuhan. Namun, biaya overruns dan korupsi dalam tender tidak disebutkan. Penilaian ekonomi yang mengabaikan beban hutang proyek ini menipu publik.\n\n## Analisis kritis\n\nNarasi “ekonomi stabil” berfungsi sebagai alat politik. Menjelang pemilihan legislatif 2027, partai pendukung pemerintah membutuhkan bukti pencapaian ekonomi untuk menggalang suara. Dengan menampilkan angka pertumbuhan yang “baik”, mereka menutup mata publik terhadap risiko struktural: ketergantungan pada investasi asing yang rentan pada gejolak geopolitik, serta ketidakseimbangan antara sektor formal dan informal.\n\nSelain itu, elit bisnis yang terlibat dalam konsorsium infrastruktur mendapatkan keuntungan dari kebijakan fiskal longgar. Penurunan pajak korporasi meningkatkan margin profit mereka, sementara beban utang publik beralih ke generasi mendatang. Media mainstream, yang sebagian besar dibiayai iklan oleh konglomerasi, cenderung meniru bahasa resmi pemerintah tanpa melakukan investigasi mendalam.\n\nKita juga harus menyoroti peran lembaga keuangan internasional. Laporan RMOL Jateng tidak menyebutkan tekanan dari IMF atau World Bank yang menuntut reformasi struktural, termasuk liberalisasi pasar tenaga kerja yang dapat menggerus hak pekerja. Tanpa penjelasan ini, publik tidak menyadari bahwa “stabilitas” yang dijanjikan mungkin datang dengan harga sosial yang tinggi.\n\n## Penutup\n\n“Refleksi Ekonomi Indonesia 2026” seharusnya menjadi bahan diskusi terbuka, bukan propaganda yang menutup mata. Sebagai warga negara, kita berhak menuntut data yang transparan, metodologi yang dapat dipertanggungjawabkan, dan penjelasan tentang konsekuensi sosial dari kebijakan fiskal yang agresif. Hanya dengan mengkritisi narasi resmi, kita dapat mencegah pertumbuhan palsu berubah menjadi krisis struktural yang menjerat generasi mendatang.",
+  "ts_wib": "2026-12-26 16:57 WIB"
  }
 ]

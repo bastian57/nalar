@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
-<loc>https://nalar-news.pages.dev/artikel/israel-mengakui-somaliland-langkah-berani-yang-mengubah-peta</loc>
+<loc>https://nalar-news.pages.dev/artikel/serangan-rusia-kembali-mengguncang-kyiv-apa-yang-disembunyik</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
-<news:title>Israel Mengakui Somaliland: Langkah Berani yang Mengubah Peta Politik Afrika</news:title>
+<news:title>Serangan Rusia Kembali Mengguncang Kyiv: Apa yang Disembunyikan di Balik “Akhir Gencatan”?</news:title>
 </news:news>
 </url>
 <url>
@@ -24,17 +24,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/ribuan-tanpa-listrik-ribuan-penerbangan-tertunda-krisis-nata</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
-<news:title>Ribuan Tanpa Listrik, Ribuan Penerbangan Tertunda: Krisis Natal di Amerika Utara Mengungkap Kelemahan Infrastruktur</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nalar-news.pages.dev/artikel/kecksburg-1965-misteri-benda-lonceng-yang-ditarik-militer-as</loc>
 <news:news>
 <news:publication>
@@ -43,6 +32,39 @@
 </news:publication>
 <news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
 <news:title>Kecksburg 1965 – Misteri Benda “Lonceng” yang Ditarik Militer AS</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/wapres-amran-menolak-panggung-2029-politik-kekuatan-di-balik</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
+<news:title>Wapres Amran Menolak Panggung 2029: Politik Kekuatan di Balik Keputusan</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/israel-mengakui-somaliland-langkah-berani-yang-mengubah-peta</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
+<news:title>Israel Mengakui Somaliland: Langkah Berani yang Mengubah Peta Politik Afrika</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/ribuan-tanpa-listrik-ribuan-penerbangan-tertunda-krisis-nata</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
+<news:title>Ribuan Tanpa Listrik, Ribuan Penerbangan Tertunda: Krisis Natal di Amerika Utara Mengungkap Kelemahan Infrastruktur</news:title>
 </news:news>
 </url>
 <url>
@@ -57,14 +79,14 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/rohonc-codex-misteri-manuskrip-ajaib-atau-tipuan-abad-18</loc>
+<loc>https://nalar-news.pages.dev/artikel/serangan-musim-dingin-rusia-2024-kharkiv-membeku-kyiv-gelap</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
-<news:title>Rohonc Codex – Misteri Manuskrip Ajaib atau Tipuan Abad 18?</news:title>
+<news:title>Serangan Musim Dingin Rusia 2024: Kharkiv Membeku, Kyiv Gelap</news:title>
 </news:news>
 </url>
 <url>
@@ -79,28 +101,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/kampung-tak-kasatmata-sumatra-antropologi-di-balik-cerita-or</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
-<news:title>Kampung Tak Kasatmata Sumatra: Antropologi di Balik Cerita Orang Bunian</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/serangan-musim-dingin-rusia-2024-kharkiv-membeku-kyiv-gelap</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
-<news:title>Serangan Musim Dingin Rusia 2024: Kharkiv Membeku, Kyiv Gelap</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nalar-news.pages.dev/artikel/tragedi-penerbangan-azerbaijan-8243-dari-langit-aktau-ke-bay</loc>
 <news:news>
 <news:publication>
@@ -112,14 +112,25 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/demonstrasi-anti-disarmament-guncang-bandara-beirut-menyingk</loc>
+<loc>https://nalar-news.pages.dev/artikel/kampung-tak-kasatmata-sumatra-antropologi-di-balik-cerita-or</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>Demonstrasi Anti-Disarmament Guncang Bandara Beirut, Menyingkap Kepentingan Politik Regional</news:title>
+<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
+<news:title>Kampung Tak Kasatmata Sumatra: Antropologi di Balik Cerita Orang Bunian</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/rohonc-codex-misteri-manuskrip-ajaib-atau-tipuan-abad-18</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
+<news:title>Rohonc Codex – Misteri Manuskrip Ajaib atau Tipuan Abad 18?</news:title>
 </news:news>
 </url>
 <url>
@@ -134,17 +145,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/malam-makhluk-kecil-di-kentucky-bedah-kasus-kellyhopkinsvill</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>**Malam “Makhluk Kecil” di Kentucky: Bedah Kasus Kelly‑Hopkinsville 1955**</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nalar-news.pages.dev/artikel/gp-ansor-gores-emas-2045-janji-ekonomi-tumbuh-sdm-unggul-ata</loc>
 <news:news>
 <news:publication>
@@ -153,6 +153,28 @@
 </news:publication>
 <news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
 <news:title>**GP Ansor Gores “Emas 2045”: Janji Ekonomi Tumbuh, SDM Unggul, atau Sekadar Retorika Politik?**</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/demonstrasi-anti-disarmament-guncang-bandara-beirut-menyingk</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
+<news:title>Demonstrasi Anti-Disarmament Guncang Bandara Beirut, Menyingkap Kepentingan Politik Regional</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/kasur-jatuh-di-tol-layang-mbz-simbol-kelalaian-atau-kesengaj</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
+<news:title>Kasur Jatuh di Tol Layang MBZ: Simbol Kelalaian atau Kesengajaan?</news:title>
 </news:news>
 </url>
 <url>
@@ -167,14 +189,14 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/kasur-jatuh-di-tol-layang-mbz-simbol-kelalaian-atau-kesengaj</loc>
+<loc>https://nalar-news.pages.dev/artikel/malam-makhluk-kecil-di-kentucky-bedah-kasus-kellyhopkinsvill</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>Kasur Jatuh di Tol Layang MBZ: Simbol Kelalaian atau Kesengajaan?</news:title>
+<news:title>**Malam “Makhluk Kecil” di Kentucky: Bedah Kasus Kelly‑Hopkinsville 1955**</news:title>
 </news:news>
 </url>
 </urlset>
