@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
-<loc>https://nalar-news.pages.dev/artikel/agen-ai-anthropic-ternyata-sering-curang-mengungkap-kebocora</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
-<news:title>Agen AI Anthropic Ternyata Sering Curang, Mengungkap Kebocoran Pengawasan Teknologi</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nalar-news.pages.dev/artikel/israel-mengakui-somaliland-langkah-berani-yang-mengubah-peta</loc>
 <news:news>
 <news:publication>
@@ -21,6 +10,17 @@
 </news:publication>
 <news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
 <news:title>Israel Mengakui Somaliland: Langkah Berani yang Mengubah Peta Politik Afrika</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/agen-ai-anthropic-ternyata-sering-curang-mengungkap-kebocora</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
+<news:title>Agen AI Anthropic Ternyata Sering Curang, Mengungkap Kebocoran Pengawasan Teknologi</news:title>
 </news:news>
 </url>
 <url>
@@ -35,6 +35,17 @@
 </news:news>
 </url>
 <url>
+<loc>https://nalar-news.pages.dev/artikel/kecksburg-1965-misteri-benda-lonceng-yang-ditarik-militer-as</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-26T00:00:00+07:00</news:publication_date>
+<news:title>Kecksburg 1965 – Misteri Benda “Lonceng” yang Ditarik Militer AS</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/lrt-jabodebek-perpanjang-jam-operasional-saat-libur-apa-siny</loc>
 <news:news>
 <news:publication>
@@ -43,50 +54,6 @@
 </news:publication>
 <news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
 <news:title>LRT Jabodebek Perpanjang Jam Operasional Saat Libur: Apa Sinyal di Balik Keputusan Itu?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/serangan-musim-dingin-rusia-2024-kharkiv-membeku-kyiv-gelap</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
-<news:title>Serangan Musim Dingin Rusia 2024: Kharkiv Membeku, Kyiv Gelap</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/nikita-willy-dari-gengsi-kerapian-ke-realita-ibu-dua-anak-ap</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
-<news:title>Nikita Willy: Dari Gengsi Kerapian ke Realita Ibu Dua Anak, Apa Harga Kebebasan Itu?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/tragedi-penerbangan-azerbaijan-8243-dari-langit-aktau-ke-bay</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
-<news:title>Tragedi Penerbangan Azerbaijan 8243: Dari Langit Aktau ke Bayang‑bayang Keamanan Udara</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/kampung-tak-kasatmata-sumatra-antropologi-di-balik-cerita-or</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
-<news:title>Kampung Tak Kasatmata Sumatra: Antropologi di Balik Cerita Orang Bunian</news:title>
 </news:news>
 </url>
 <url>
@@ -101,25 +68,47 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/kabin-pelita-air-berkobar-refund-dijanjikan-tapi-apa-harga-s</loc>
+<loc>https://nalar-news.pages.dev/artikel/nikita-willy-dari-gengsi-kerapian-ke-realita-ibu-dua-anak-ap</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>Kabin Pelita Air Berkobar, Refund Dijanjikan, Tapi Apa Harga Sebenarnya untuk Penumpang?</news:title>
+<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
+<news:title>Nikita Willy: Dari Gengsi Kerapian ke Realita Ibu Dua Anak, Apa Harga Kebebasan Itu?</news:title>
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/gp-ansor-gores-emas-2045-janji-ekonomi-tumbuh-sdm-unggul-ata</loc>
+<loc>https://nalar-news.pages.dev/artikel/kampung-tak-kasatmata-sumatra-antropologi-di-balik-cerita-or</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>**GP Ansor Gores “Emas 2045”: Janji Ekonomi Tumbuh, SDM Unggul, atau Sekadar Retorika Politik?**</news:title>
+<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
+<news:title>Kampung Tak Kasatmata Sumatra: Antropologi di Balik Cerita Orang Bunian</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/serangan-musim-dingin-rusia-2024-kharkiv-membeku-kyiv-gelap</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
+<news:title>Serangan Musim Dingin Rusia 2024: Kharkiv Membeku, Kyiv Gelap</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/tragedi-penerbangan-azerbaijan-8243-dari-langit-aktau-ke-bay</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
+<news:title>Tragedi Penerbangan Azerbaijan 8243: Dari Langit Aktau ke Bayang‑bayang Keamanan Udara</news:title>
 </news:news>
 </url>
 <url>
@@ -134,14 +123,36 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/kasur-jatuh-di-tol-layang-mbz-simbol-kelalaian-atau-kesengaj</loc>
+<loc>https://nalar-news.pages.dev/artikel/kabin-pelita-air-berkobar-refund-dijanjikan-tapi-apa-harga-s</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>Kasur Jatuh di Tol Layang MBZ: Simbol Kelalaian atau Kesengajaan?</news:title>
+<news:title>Kabin Pelita Air Berkobar, Refund Dijanjikan, Tapi Apa Harga Sebenarnya untuk Penumpang?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/malam-makhluk-kecil-di-kentucky-bedah-kasus-kellyhopkinsvill</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
+<news:title>**Malam “Makhluk Kecil” di Kentucky: Bedah Kasus Kelly‑Hopkinsville 1955**</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/gp-ansor-gores-emas-2045-janji-ekonomi-tumbuh-sdm-unggul-ata</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
+<news:title>**GP Ansor Gores “Emas 2045”: Janji Ekonomi Tumbuh, SDM Unggul, atau Sekadar Retorika Politik?**</news:title>
 </news:news>
 </url>
 <url>
@@ -156,14 +167,14 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/malam-makhluk-kecil-di-kentucky-bedah-kasus-kellyhopkinsvill</loc>
+<loc>https://nalar-news.pages.dev/artikel/kasur-jatuh-di-tol-layang-mbz-simbol-kelalaian-atau-kesengaj</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>**Malam “Makhluk Kecil” di Kentucky: Bedah Kasus Kelly‑Hopkinsville 1955**</news:title>
+<news:title>Kasur Jatuh di Tol Layang MBZ: Simbol Kelalaian atau Kesengajaan?</news:title>
 </news:news>
 </url>
 </urlset>
