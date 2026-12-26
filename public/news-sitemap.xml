@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nalar-news.pages.dev/artikel/buaya-menyerang-lansia-di-polman-simbol-bahaya-lingkungan-at</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-27T00:00:00+07:00</news:publication_date>
+<news:title>Buaya Menyerang Lansia di Polman: Simbol Bahaya Lingkungan atau Kelalaian Pemerintah?</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/serangan-rusia-kembali-mengguncang-kyiv-apa-yang-disembunyik</loc>
 <news:news>
 <news:publication>
@@ -153,72 +164,6 @@
 </news:publication>
 <news:publication_date>2026-12-25T00:00:00+07:00</news:publication_date>
 <news:title>Rohonc Codex – Misteri Manuskrip Ajaib atau Tipuan Abad 18?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/kabin-pelita-air-berkobar-refund-dijanjikan-tapi-apa-harga-s</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>Kabin Pelita Air Berkobar, Refund Dijanjikan, Tapi Apa Harga Sebenarnya untuk Penumpang?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/gp-ansor-gores-emas-2045-janji-ekonomi-tumbuh-sdm-unggul-ata</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>**GP Ansor Gores “Emas 2045”: Janji Ekonomi Tumbuh, SDM Unggul, atau Sekadar Retorika Politik?**</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/demonstrasi-anti-disarmament-guncang-bandara-beirut-menyingk</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>Demonstrasi Anti-Disarmament Guncang Bandara Beirut, Menyingkap Kepentingan Politik Regional</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/kasur-jatuh-di-tol-layang-mbz-simbol-kelalaian-atau-kesengaj</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>Kasur Jatuh di Tol Layang MBZ: Simbol Kelalaian atau Kesengajaan?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/teknologi-hemat-energi-unej-solusi-pangan-desa-atau-sekadar</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>**Teknologi Hemat Energi UNEJ: Solusi Pangan Desa atau Sekadar Panggung Politik?**</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/malam-makhluk-kecil-di-kentucky-bedah-kasus-kellyhopkinsvill</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-24T00:00:00+07:00</news:publication_date>
-<news:title>**Malam “Makhluk Kecil” di Kentucky: Bedah Kasus Kelly‑Hopkinsville 1955**</news:title>
 </news:news>
 </url>
 </urlset>
