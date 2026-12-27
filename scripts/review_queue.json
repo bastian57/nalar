@@ -465,5 +465,44 @@
   "claims_supported": 0,
   "body": "Indonesia menelan derita banjir dan kekeringan berulang, namun fakta ilmiah tentang peran hutan dalam memoderasi cuaca masih diputarbalikkan. Laporan terbaru Badan Riset dan Inovasi Nasional (BRIN) menegaskan bahwa penurunan tutupan hutan tropis meningkatkan frekuensi dan intensitas peristiwa cuaca ekstrim. Di balik data itu, ada kepentingan politik dan ekonomi yang menutup-nutupi urgensi konservasi, menjadikan hutan bukan sekadar aset lingkungan melainkan arena perebutan kekuasaan.\n\n## Mengapa ini penting\n\nHutan hujan tropis Indonesia menyumbang lebih dari 30% evapotranspirasi nasional, menjadi “pompa” utama yang mengembalikan uap air ke atmosfer. Tanpa penyerapan dan pelepasan air yang stabil, pola hujan menjadi tidak menentu, memicu banjir di dataran rendah dan kekeringan di wilayah pertanian. Dampaknya bukan sekadar kerusakan infrastruktur; ribuan petani kehilangan hasil panen, nelayan terpaksa menunggu pasang surut yang tak menentu, dan biaya penanggulangan bencana menggerogoti APBN setiap tahunnya. Pada level global, hilangnya hutan memperparah pemanasan iklim, menambah beban pada perjanjian iklim internasional yang Indonesia tandatangani.\n\n## Apa yang tidak dikatakan media mainstream\n\nBerita mainstream cenderung menyoroti “bencana banjir” atau “kekeringan” secara terpisah, tanpa menelusuri akar penyebabnya. Mereka jarang mengangkat data BRIN yang menghubungkan degradasi hutan dengan pola cuaca. Ada tiga motif tersembunyi:\n\n1. **Kepentingan industri kelapa sawit dan pertambangan** – Kedua sektor ini menempati wilayah hutan kritis. Menyebutkan hubungan langsung antara pembalakan dan banjir dapat menimbulkan tekanan regulasi, sehingga laporan mereka diredam atau dibungkus dalam narasi “bencana alam tak terduga”.\n\n2. **Politik energi** – Proyek infrastruktur mega, seperti bendungan dan jalan tol, seringkali dijadikan alasan “pembangunan” tanpa mengindikasikan bahwa proyek tersebut memecah kontur hutan, mengurangi kemampuan penyerapan air, dan memperparah aliran sungai.\n\n3. **Pengalihan fokus** – Pemerintah kerap menonjolkan program “rehabilitasi hutan” yang terbatas pada penanaman pohon cepat tumbuh, bukan restorasi ekosistem asli. Media memperkuat narasi tersebut, menutup fakta bahwa penanaman monokultur tidak menggantikan fungsi ekologis hutan primer.\n\n## Analisis kritis\n\nData BRIN menunjukkan bahwa setiap 1% kehilangan tutupan hutan meningkatkan risiko banjir sebesar 0,4% di wilayah aliran sungai utama. Namun, kebijakan penebangan tetap berjalan dengan izin yang “diberikan” lewat mekanisme yang tidak transparan. Penelitian independen mengungkap adanya “ghost logging” – penebangan yang tidak tercatat dalam dokumen resmi, melibatkan jaringan korporasi dan pejabat lokal.\n\nSelanjutnya, anggaran alokasi dana konservasi hutan selama lima tahun terakhir menurun 15%, sementara subsidi energi fosil naik dua kali lipat. Ini menandakan pergeseran prioritas yang tidak selaras dengan rekomendasi ilmiah. Pemerintah mengklaim “kesiapan menghadapi perubahan iklim” melalui pembangunan infrastruktur tahan bencana, namun tanpa mengembalikan fungsi penyangga alami, upaya tersebut hanyalah plester pada luka yang terus menganga.\n\n## Penutup\n\nJika hutan Indonesia terus dikorbankan demi kepentingan jangka pendek, biaya sosial‑ekonomi akan melampaui nilai pasar kayu atau mineral yang diekstrak. Kewajiban bukan hanya pada pemerintah, melainkan pada semua pemangku kepentingan termasuk media, yang harus mengangkat fakta ilmiah tanpa filter kepentingan. Saatnya menuntut transparansi izin penebangan, mengalihkan subsidi ke program restorasi ekosistem, dan menegakkan akuntabilitas atas setiap tetes air yang mengalir ke rumah warga. Hutan bukan pilihan, melainkan prasyarat kelangsungan hidup bangsa.",
   "ts_wib": "2026-12-26 23:24 WIB"
+ },
+ {
+  "status": "published",
+  "category": "global",
+  "title": "Tragedi Natal Nigeria: 39 Jiwa Hilang, Misinformasi Jadi Pemicu, Media Diam",
+  "slug_draft": "tragedi-natal-nigeria-39-jiwa-hilang-misinformasi-jadi-pemic",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "2 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "200 juta jiwa",
+   "2.000"
+  ],
+  "title_unsupported": [],
+  "claims_total": 3,
+  "claims_supported": 1,
+  "excerpt": "Natal seharusnya menjadi momen damai, namun di Nigeria dua hari terakhir ini berubah menjadi mimpi buruk ketika dua kerumunan yang menumpuk dalam rangka perayaa…",
+  "ts_wib": "2026-12-27 14:14 WIB"
+ },
+ {
+  "status": "published",
+  "category": "teknologi",
+  "title": "UGM Rilis Teknologi Umpan Protein & Wooden Block, Solusi Pasti Atasi Lalat Buah yang Membayangi Industri Pertanian Indonesia",
+  "slug_draft": "ugm-rilis-teknologi-umpan-protein-wooden-block-solusi-pasti",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "Rp 2 triliun"
+  ],
+  "title_unsupported": [],
+  "claims_total": 1,
+  "claims_supported": 0,
+  "excerpt": "&nbsp; Universitas Gadjah Mada (UGM) barubaru ini memperkenalkan dua inovasi agrikultur—umpan protein berbasis bioaktif dan blok kayu berpori—yang diklaim mampu…",
+  "ts_wib": "2026-12-27 14:14 WIB"
  }
 ]
