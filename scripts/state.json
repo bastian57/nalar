@@ -17,6 +17,7 @@
   "konspirasi:22:Orang Bunian: kampung tak kasatmata di h",
   "konspirasi:23:Segitiga Masalembo: perairan paling dita",
   "konspirasi:24:Arca Domas: makam leluhur Baduy yang ter",
+  "konspirasi:25:Situs Liyangan: kota kuno yang terkubur ",
   "konspirasi:2:Manuskrip Voynich: buku paling misterius",
   "konspirasi:3:Hilangnya MH370: misteri penerbangan ter",
   "konspirasi:4:Pembunuhan JFK 1963: benarkah hanya Lee ",
@@ -349,7 +350,9 @@
   "10910739406435607397",
   "4304358655685296335",
   "407489995572558879",
-  "8702156456826417184"
+  "8702156456826417184",
+  "487961777270692725",
+  "15288265943187604269"
  ],
  "used_onthisday": [
   "2009:Space Shuttle program: Space Shuttle Atlantis is launched on",
@@ -390,6 +393,7 @@
   "2024:Azerbaijan Airlines Flight 8243 crashes in Aktau, Kazakhstan",
   "2024:Donald Trump becomes the first president of the United State",
   "2024:Indian Grandmaster Gukesh Dommaraju became the undisputed Wo",
+  "2024:Jeju Air Flight 2216 crashes into a wall in Muan, South Kore",
   "2024:Mass Russian attack on Ukraine, leaving half a million peopl",
   "2024:Six people are killed and over 200 are injured when an anti-",
   "2024:The Abundant Life Christian School shooting in Madison, Wisc",
@@ -407,8 +411,8 @@
   "2025:UPS Airlines Flight 2976, a McDonnell Douglas MD-11F crashes",
   "2025:Unrest in the form of mass protests erupt across Iran, the l"
  ],
- "last_article_utc": 1798509164,
- "rotation_idx": 4,
+ "last_article_utc": 1798536758,
+ "rotation_idx": 0,
  "used_wiki": [
   "Bloop",
   "Hessdalen lights",

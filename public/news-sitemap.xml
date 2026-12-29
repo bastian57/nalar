@@ -2,25 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
-<loc>https://nalar-news.pages.dev/artikel/ansible-galaxy-diretas-lubang-zeroday-mengancam-rantai-pasok</loc>
+<loc>https://nalar-news.pages.dev/artikel/liyangan-kota-hilang-yang-diduga-terkubur-oleh-letusan-merap</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-<news:title>Ansible Galaxy Diretas: Lubang Zero‑Day Mengancam Rantai Pasok IT Global</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/kuba-menolak-dialog-dengan-as-ancaman-baru-di-tengah-ketegan</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-<news:title>Kuba Menolak Dialog dengan AS: Ancaman Baru di Tengah Ketegangan Militer</news:title>
+<news:title>Liyangan, Kota Hilang yang Diduga Terkubur oleh Letusan Merapi</news:title>
 </news:news>
 </url>
 <url>
@@ -35,6 +24,28 @@
 </news:news>
 </url>
 <url>
+<loc>https://nalar-news.pages.dev/artikel/ansible-galaxy-diretas-lubang-zeroday-mengancam-rantai-pasok</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
+<news:title>Ansible Galaxy Diretas: Lubang Zero‑Day Mengancam Rantai Pasok IT Global</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/tragedi-jeju-air-2216-dari-debu-pendaratan-ke-renungan-kesel</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
+<news:title>Tragedi Jeju Air 2216: Dari Debu Pendaratan ke Renungan Keselamatan Global</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/menteri-pu-percepat-penanganan-banjir-limapuluh-kota-janji-p</loc>
 <news:news>
 <news:publication>
@@ -43,6 +54,39 @@
 </news:publication>
 <news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
 <news:title>Menteri PU Percepat Penanganan Banjir Limapuluh Kota: Janji Politik atau Solusi Nyata?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/kuba-menolak-dialog-dengan-as-ancaman-baru-di-tengah-ketegan</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
+<news:title>Kuba Menolak Dialog dengan AS: Ancaman Baru di Tengah Ketegangan Militer</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/vietnam-melaju-indonesia-tersendat-mengapa-investasi-kita-ka</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
+<news:title>Vietnam Melaju, Indonesia Tersendat: Mengapa Investasi Kita Kandas di Era Global?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/gelombang-protes-2025-di-iran-dari-jalanan-tehran-ke-panggun</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
+<news:title>Gelombang Protes 2025 di Iran: Dari Jalanan Tehran ke Panggung Dunia</news:title>
 </news:news>
 </url>
 <url>
@@ -68,39 +112,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/gelombang-protes-2025-di-iran-dari-jalanan-tehran-ke-panggun</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
-<news:title>Gelombang Protes 2025 di Iran: Dari Jalanan Tehran ke Panggung Dunia</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/vietnam-melaju-indonesia-tersendat-mengapa-investasi-kita-ka</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
-<news:title>Vietnam Melaju, Indonesia Tersendat: Mengapa Investasi Kita Kandas di Era Global?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/tragedi-natal-nigeria-39-jiwa-hilang-misinformasi-jadi-pemic</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-27T00:00:00+07:00</news:publication_date>
-<news:title>Tragedi Natal Nigeria: 39 Jiwa Hilang, Misinformasi Jadi Pemicu, Media Diam</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nalar-news.pages.dev/artikel/prabowo-dan-20-akademisi-ekonomi-di-balik-diskusi-natal-yang</loc>
 <news:news>
 <news:publication>
@@ -112,14 +123,36 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/diskon-besar-di-transmart-saat-presiden-bahas-ekonomi-apa-hu</loc>
+<loc>https://nalar-news.pages.dev/artikel/batu-runik-kensington-jejak-viking-atau-tipuan-petani-swedia</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-27T00:00:00+07:00</news:publication_date>
-<news:title>Diskon Besar di Transmart Saat Presiden Bahas Ekonomi: Apa Hubungannya dengan Rakyat?</news:title>
+<news:title>Batu Runik Kensington: Jejak Viking atau Tipuan Petani Swedia?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/buaya-menyerang-lansia-di-polman-simbol-bahaya-lingkungan-at</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-27T00:00:00+07:00</news:publication_date>
+<news:title>Buaya Menyerang Lansia di Polman: Simbol Bahaya Lingkungan atau Kelalaian Pemerintah?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/tragedi-natal-nigeria-39-jiwa-hilang-misinformasi-jadi-pemic</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-27T00:00:00+07:00</news:publication_date>
+<news:title>Tragedi Natal Nigeria: 39 Jiwa Hilang, Misinformasi Jadi Pemicu, Media Diam</news:title>
 </news:news>
 </url>
 <url>
@@ -145,25 +178,14 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/batu-runik-kensington-jejak-viking-atau-tipuan-petani-swedia</loc>
+<loc>https://nalar-news.pages.dev/artikel/diskon-besar-di-transmart-saat-presiden-bahas-ekonomi-apa-hu</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-27T00:00:00+07:00</news:publication_date>
-<news:title>Batu Runik Kensington: Jejak Viking atau Tipuan Petani Swedia?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/buaya-menyerang-lansia-di-polman-simbol-bahaya-lingkungan-at</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-27T00:00:00+07:00</news:publication_date>
-<news:title>Buaya Menyerang Lansia di Polman: Simbol Bahaya Lingkungan atau Kelalaian Pemerintah?</news:title>
+<news:title>Diskon Besar di Transmart Saat Presiden Bahas Ekonomi: Apa Hubungannya dengan Rakyat?</news:title>
 </news:news>
 </url>
 </urlset>
