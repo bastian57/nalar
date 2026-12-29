@@ -546,5 +546,24 @@
   "claims_supported": 0,
   "excerpt": "Lead Kebijakan BBM subsidi yang masih menggantung di tahun 2024 menimbulkan ketidakpastian di pasar, sementara Indonesia merayakan 100 tahun pengembangan energi…",
   "ts_wib": "2026-12-29 00:48 WIB"
+ },
+ {
+  "status": "published",
+  "category": "teknologi",
+  "title": "Ansible Galaxy Diretas: Lubang Zero‑Day Mengancam Rantai Pasok IT Global",
+  "slug_draft": "ansible-galaxy-diretas-lubang-zeroday-mengancam-rantai-pasok",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "20 juta pengguna"
+  ],
+  "title_unsupported": [],
+  "claims_total": 1,
+  "claims_supported": 0,
+  "excerpt": "Ansible Galaxy, repositori paket otomatisasi yang menjadi tulang punggung ribuan perusahaan, baru saja menjadi sasaran serangan siber melalui celah zero‑day. Ke…",
+  "ts_wib": "2026-12-29 08:53 WIB"
  }
 ]
