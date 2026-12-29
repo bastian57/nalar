@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
-<loc>https://nalar-news.pages.dev/artikel/anak-11-tahun-jadi-pemimpin-buddhis-tertinggi-mongolia-apa-m</loc>
+<loc>https://nalar-news.pages.dev/artikel/ledakan-di-bandara-aden-2020-jeritan-di-tengah-hujan-debu-ya</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-<news:title>Anak 11 Tahun Jadi Pemimpin Buddhis Tertinggi Mongolia, Apa Makna Sebenarnya?</news:title>
+<news:title>Ledakan di Bandara Aden 2020: Jeritan di Tengah Hujan Debu yang Menyayat</news:title>
 </news:news>
 </url>
 <url>
@@ -21,6 +21,39 @@
 </news:publication>
 <news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
 <news:title>Kerjasama Cilegon‑Kyotsu: Janji Teknologi atau Kedok Investasi Tersembunyi?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/anak-11-tahun-jadi-pemimpin-buddhis-tertinggi-mongolia-apa-m</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
+<news:title>Anak 11 Tahun Jadi Pemimpin Buddhis Tertinggi Mongolia, Apa Makna Sebenarnya?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/ansible-galaxy-diretas-lubang-zeroday-mengancam-rantai-pasok</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
+<news:title>Ansible Galaxy Diretas: Lubang Zero‑Day Mengancam Rantai Pasok IT Global</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/kuba-menolak-dialog-dengan-as-ancaman-baru-di-tengah-ketegan</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
+<news:title>Kuba Menolak Dialog dengan AS: Ancaman Baru di Tengah Ketegangan Militer</news:title>
 </news:news>
 </url>
 <url>
@@ -46,28 +79,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/ansible-galaxy-diretas-lubang-zeroday-mengancam-rantai-pasok</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-<news:title>Ansible Galaxy Diretas: Lubang Zero‑Day Mengancam Rantai Pasok IT Global</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/tragedi-jeju-air-2216-dari-debu-pendaratan-ke-renungan-kesel</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-<news:title>Tragedi Jeju Air 2216: Dari Debu Pendaratan ke Renungan Keselamatan Global</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nalar-news.pages.dev/artikel/menteri-pu-percepat-penanganan-banjir-limapuluh-kota-janji-p</loc>
 <news:news>
 <news:publication>
@@ -79,36 +90,14 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/kuba-menolak-dialog-dengan-as-ancaman-baru-di-tengah-ketegan</loc>
+<loc>https://nalar-news.pages.dev/artikel/tragedi-jeju-air-2216-dari-debu-pendaratan-ke-renungan-kesel</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-<news:title>Kuba Menolak Dialog dengan AS: Ancaman Baru di Tengah Ketegangan Militer</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/vietnam-melaju-indonesia-tersendat-mengapa-investasi-kita-ka</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
-<news:title>Vietnam Melaju, Indonesia Tersendat: Mengapa Investasi Kita Kandas di Era Global?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/gelombang-protes-2025-di-iran-dari-jalanan-tehran-ke-panggun</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
-<news:title>Gelombang Protes 2025 di Iran: Dari Jalanan Tehran ke Panggung Dunia</news:title>
+<news:title>Tragedi Jeju Air 2216: Dari Debu Pendaratan ke Renungan Keselamatan Global</news:title>
 </news:news>
 </url>
 <url>
@@ -131,6 +120,28 @@
 </news:publication>
 <news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
 <news:title>Senjata Mainan, Ponsel Dirampas: Kekerasan di Cimahi Menguak Lembaran Gelap Keamanan Publik</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/gelombang-protes-2025-di-iran-dari-jalanan-tehran-ke-panggun</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
+<news:title>Gelombang Protes 2025 di Iran: Dari Jalanan Tehran ke Panggung Dunia</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/vietnam-melaju-indonesia-tersendat-mengapa-investasi-kita-ka</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
+<news:title>Vietnam Melaju, Indonesia Tersendat: Mengapa Investasi Kita Kandas di Era Global?</news:title>
 </news:news>
 </url>
 </urlset>
