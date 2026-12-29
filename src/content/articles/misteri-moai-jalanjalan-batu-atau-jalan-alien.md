@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Replika eksperimen Hunt–Lipo 4,35 ton (18 orang, 100 m, 40 menit), bukan 30 ton. Teknik "berjalan" bukan sekadar belum terbukti: studi 2025 (Journal of Archaeological Science) atas 962 moai memberi bukti kuat; yang masih diperdebatkan adalah moai terberat 70–80 ton. Detail lisan "tō/pā/huri" tidak terverifikasi sumbernya. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ## 1. Klaim utama  
 > *Patung Moai yang beratnya sampai 80 ton dipindahkan ribuan meter tanpa roda atau mesin, sehingga ada yang berpendapat Rapa Nui menggunakan “jalan‑jalan” (walking) atau bahkan bantuan makhluk luar angkasa.*  
 

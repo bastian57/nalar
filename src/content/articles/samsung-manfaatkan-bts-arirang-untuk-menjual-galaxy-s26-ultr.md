@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Programnya benar (Samsung Newsroom Indonesia 18 Des 2026), tetapi artikel menulis seolah konser sudah digelar; konser BTS WORLD TOUR 'ARIRANG' di GBK dijadwalkan 26, 27, 29 Des 2026. Fitur "auto-trim video" tidak ada di rilis resmi; tuduhan metadata penonton otomatis terkirim untuk profiling iklan dan dukungan logistik/insentif pemerintah kota tidak berdasar bukti. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 Samsung kembali menggabungkan musik pop global dengan teknologi premiumnya. Pada konser BTS “ARIRANG” yang digelar di Gelora Bung Karno (GBK), perusahaan elektronik asal Korea Selatan menyiapkan serangkaian aktivitas interaktif khusus bagi penonton yang menggunakan Galaxy S26 Ultra. Dari fitur auto‑trim video hingga My FanCam yang merekam fancam secara otomatis, Samsung menjanjikan “pengalaman konser yang lebih personal”. Namun di balik kilau lampu panggung dan sorotan artis, ada agenda komersial yang lebih dalam: mengikat konsumen muda pada ekosistem Samsung lewat hype K‑pop.
 
 ### Mengapa ini penting

@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Bola api 9 Des 1965 terjadi pukul 16.43 EST, bukan malam. Ukuran/bentuk "lonceng ±4 m" bukan fakta terkonfirmasi — cerita benda di hutan menguat ~25 tahun kemudian dan pencarian resmi dilaporkan tidak menemukan apa-apa. Kosmos 96 definitif bukan penjelasannya (katalog NASA: jalur terlalu curam untuk re-entry). Lintasan bola api yang dihitung Chamberlain & Krause (1967) berakhir dekat Danau Erie, ratusan km dari Kecksburg. "Kebakaran arsip 1987", data radar militer, dan tim geologi tidak terverifikasi. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 &nbsp;
 
 ## Apa yang diklaim?  

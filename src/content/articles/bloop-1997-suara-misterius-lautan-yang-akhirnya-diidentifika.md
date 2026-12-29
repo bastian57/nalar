@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Kesimpulan benar (NOAA PMEL: icequake, gunung es besar retak/pecah). Yang keliru: "sensor hydrophone di Palau", tanggal "9 April 1997", "amplitudo 10 Pa", dan "satelit mengindikasikan pecahan es pada bulan yang sama" tidak ada di sumber NOAA; Bloop terdeteksi musim panas 1997 oleh array hydrophone Pasifik ekuator. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ## Apa itu “Bloop”?
 
 Pada tahun 1997, jaringan sensor akustik milik National Oceanic and Atmospheric Administration (NOAA) menangkap sebuah sinyal ultra‑low‑frequency dengan amplitudo sangat tinggi. Karena intensitasnya yang luar biasa—setara dengan suara yang dapat didengar dari jarak ribuan kilometer—suara ini langsung memicu spekulasi tentang makhluk raksasa atau fenomena supranatural di kedalaman laut.  

@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Poskonya benar, tanggal dan angka artikel keliru: Posko Terpadu Angkutan Nataru dibuka Menhub Dudy Purwagandhi Jumat 18 Des 2026 (bukan Sabtu 19/12), beroperasi 18 Des 2026–6 Jan 2027, potensi pergerakan 127,78 juta orang (bukan >30 juta). Klaim 26 posko PUPR Jatim, anggaran mitigasi Rp1,2 triliun, kontraktor berikatan perusahaan pertahanan, dan "banjir Musi" di Jawa Timur tidak terverifikasi. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 Posko Pusat Pantau Angkutan Natal 2026 dan Tahun Baru 2027 (Nataru) resmi dibuka di kantor Kementerian Perhubungan pada Sabtu (19/12). Di samping posko pusat, Kementerian PUPR menyiapkan 26 posko tambahan di Jawa Timur, wilayah rawan banjir dan longsor. Kedua langkah ini diklaim sebagai upaya pemerintah memperkuat kesiapsiagaan menjelang musim libur panjang. Namun, di balik tampilan “siap sedia” itu, muncul pertanyaan mendasar: siapa yang sebenarnya diuntungkan, dan apa yang disembunyikan media mainstream?
 
 ## Mengapa ini penting

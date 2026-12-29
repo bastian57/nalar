@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Klaim inti benar (Rp140/saham, total Rp21,09 triliun, recording date 6 Jan 2027, pembayaran 15 Jan 2027 — keterbukaan informasi BRI ke BEI). Yang keliru: "data publik belum mengungkapkan besaran laba bersih" — laba bersih Jan–Sep 2026 Rp47,69 triliun justru terpublikasi. "OJK mensyaratkan CAR minimal 14,5%" tidak terverifikasi sebagai syarat minimum umum. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 PT Bank Rakyat Indonesia (Persero) Tbk (BRI) mengumumkan akan menyalurkan dividen interim sebesar Rp140 per saham untuk tahun buku 2026, dengan tanggal pencairan 15 Januari 2027. Pengumuman ini disampaikan melalui portal resmi bank dan langsung dilaporkan oleh media ekonomi utama. Di balik angka yang tampak menggiurkan itu, terdapat pertanyaan-pertanyaan penting tentang kesehatan keuangan BRI, prioritas kebijakan pemegang saham, serta implikasi bagi nasabah dan perekonomian Indonesia.
 
 ## Mengapa ini penting?

@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** GP Ansor adalah Gerakan Pemuda Ansor, bukan "Gerakan Persaudaraan". Kebutuhan pertumbuhan menurut Bappenas 6–7% per tahun, bukan 5–6% cukup. Target RPJPN 2025–2045 (UU 59/2024): pendapatan per kapita USD 23.000–30.300, manufaktur 28% PDB, kemiskinan 0,5–0,8%. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 Indonesia menatap 2045 sebagai tonggak “Emas” yang dijanjikan, namun apa arti sebenarnya bagi rakyat? Pada 30 September 2023, Gerakan Persaudaraan (GP) Ansor menegaskan bahwa masa depan gemilang negara ditentukan oleh pertumbuhan ekonomi yang kuat dan sumber daya manusia (SDM) yang unggul. Pernyataan ini terdengar optimis, namun di balik retorika tersebut tersembunyi pertanyaan-pertanyaan kritis: siapa yang diuntungkan, apa yang disembunyikan, dan mengapa agenda ini penting bagi dinamika politik dan kebijakan publik Indonesia.
 
 ## Mengapa ini penting

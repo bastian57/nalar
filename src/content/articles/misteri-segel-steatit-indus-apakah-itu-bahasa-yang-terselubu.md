@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Kesimpulan benar (belum terdekode, tanpa inskripsi dwibahasa — Britannica). Yang keliru: "segel dengan 4–50 tanda" (rata-rata ±5 tanda, terpanjang belasan–±34); studi Rao yang terkenal terbit di Science 2009, bukan "Rao (2004)"; proyek "IndusAI (2022)" dengan terjemahan "gandum/keramik" tidak terverifikasi. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ---
 
 ## Apa yang Diklaim?

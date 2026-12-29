@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Artikel ini keliru fondasinya: Usman Husin adalah Anggota DPR RI Komisi IV Fraksi PKB dapil NTT II, bukan "tokoh senior menekan menteri baru"; tidak ditemukan bukti ada Menteri Pertanian yang baru dilantik Des 2026 atau seruan teknologi tropis seperti ditulis. Angka "pertanian tropis >30% PDB sektor agrikultur" dan "Smart Farming 2018–2020 gagal" tidak terverifikasi; lapisan kepentingan korporasi/politik/donor adalah spekulasi tanpa bukti. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 &nbsp;
 
 Usman Husin, tokoh senior di lingkup pertanian Indonesia, baru-baru ini menekan Menteri Pertanian yang baru dilantik untuk segera menguasai teknologi pertanian tropis, sekaligus menyoroti pulau-pulau kecil seperti Timor dan Sumba sebagai “kawasan prioritas”. Seruan ini muncul di tengah kegelisahan petani tentang ketergantungan pada impor benih, penurunan produktivitas, dan ancaman perubahan iklim yang semakin terasa di wilayah-wilayah rawan.

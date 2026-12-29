@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Programnya benar (16 Des 2026, Grand Sahid Jaya Jakarta). Yang keliru: "daftar sepuluh perusahaan tidak dipublikasikan" — namanya dipublikasikan; "tidak ada keterangan peran lembaga ilmiah/universitas" — akademisi hadir di forum; frasa "menjelang Pilpres 2024" usang untuk Des 2026. Anggaran program memang belum ditemukan angkanya. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 Kementerian Ekonomi Kreatif (Ekraf) baru‑baru ini mengumumkan kolaborasi dengan sepuluh startup teknologi untuk mengembangkan platform mitigasi dan pemulihan bencana di Sumatera. Di balik sorotan “inovasi” tersebut, terdapat pertanyaan mendasar: apakah inisiatif ini benar‑benar menjawab kebutuhan darurat atau sekadar menambah poin politik menjelang pemilu?  
 
 ## Mengapa ini penting  

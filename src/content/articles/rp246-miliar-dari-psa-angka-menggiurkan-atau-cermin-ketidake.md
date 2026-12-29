@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** PSA adalah Program Pengurangan atau Penghapusan Sanksi Administratif, bukan "Pengawasan Sektor Administrasi". Angka Rp24,6 miliar adalah capaian per 21 Desember 2026 (437 wajib pajak, 1.749 ketetapan), bukan kuartal terakhir 2023. Pokok pajak tidak dihapus; batas program 31 Des 2026, dasar PMK 71/2026. Spekulasi alokasi APBD/motif pilkada tidak berdasar. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 Direktorat Jenderal Pajak (DJP) wilayah Sulawesi Selatan, Barat, dan Tenggara (Sulselbartra) melaporkan penerimaan sebesar Rp24,6 miliar dari program Pengawasan Sektor Administrasi (PSA) pada kuartal terakhir 2023. Angka tersebut diproyeksikan sebagai bukti keberhasilan upaya penegakan pajak di daerah yang secara historis bergantung pada sektor pertambangan dan perkebunan. Namun di balik data yang tampak menggiurkan, terdapat pertanyaan mendasar tentang transparansi, alokasi dana, dan motivasi politik yang belum terjawab.
 
 ## Mengapa Ini Penting

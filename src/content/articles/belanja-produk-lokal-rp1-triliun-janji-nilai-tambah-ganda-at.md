@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Judul/angka Rp1 triliun menyesatkan: realisasi belanja produk dalam negeri Rp562,63 triliun hingga 11 Des 2026 (92,01% pengadaan pemerintah via penyedia, data INAPROC/LKPP), diumumkan 14 Des 2026. Multiplier 2,2x berasal dari kajian dampak 2022 — model, bukan hasil terukur. "Program Made in Indonesia sejak 2019" tidak terverifikasi. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ---
 
 Menperin Sarmuji baru-baru ini mengumumkan bahwa belanja pemerintah sebesar satu triliun rupiah untuk produk dalam negeri dapat menciptakan efek berganda serta nilai tambah signifikan bagi perekonomian nasional. Pernyataan ini terdengar menjanjikan, namun di balik angka-angka optimis tersebut tersembunyi pertanyaan-pertanyaan kritis: sejauh mana kebijakan ini benar‑benar dapat meningkatkan kesejahteraan rakyat, dan apa konsekuensi tersembunyi yang tidak diungkap media mainstream?

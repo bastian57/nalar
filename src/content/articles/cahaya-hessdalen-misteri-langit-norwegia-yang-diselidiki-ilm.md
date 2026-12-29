@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Yang keliru: EMBLA bukan 1998–2001 dipimpin Universitas Oslo — misi EMBLA 2000–2002, kolaborasi Norwegia (Østfold) + Italia (Istituto di Radioastronomia Bologna), stasiun otomatis AMS sejak 1998. Spektrumnya bukan "garis emisi ionisasi": laporan EMBLA menyebut plasma termal ±6.500 K, spektrum kontinu mirip Planck. Tabel instrumen artikel tidak cocok laporan EMBLA. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 &nbsp;
 
 ## Apa yang dilaporkan?

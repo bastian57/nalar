@@ -15,6 +15,8 @@ ai_generated: true
 deep_dive: true
 ---
 
+> **Koreksi (29 Desember 2026):** Angka inti benar, asal-usul Rp62 triliun perlu diluruskan: Rp62 triliun adalah tujuh MoU Indonesia–AS senilai US$3,4 miliar yang ditandatangani 13 Des 2026, sehari sebelum KTT G20 Miami 14–15 Des 2026 — bukan "oleh-oleh" sesudah KTT, dan MoU adalah janji kerja sama, bukan realisasi investasi. Kronologi kepulangan dan pidato di artikel keliru; tuduhan BUMN "pencuci uang politik" dan konsorsium di balik Rp62 triliun tidak terverifikasi. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ## Latar belakang — akar masalah dan konteks historisnya  
 Sejak era reformasi 1998, Indonesia berjuang menyeimbangkan pertumbuhan ekonomi dengan birokrasi yang kerap dianggap menghambat investasi. Kebijakan “Bureaucracy Reform” telah diluncurkan berulang kali, namun hasilnya masih terbatas: regulasi yang tumpang tindih, proses perizinan yang panjang, dan BUMN yang masih terjebak dalam praktik patronase. Pada dekade terakhir, pemerintah berulang kali mengumumkan “pemangkasan regulasi” tanpa memberikan data terperinci, menimbulkan skeptisisme di kalangan pelaku usaha dan akademisi.  
 

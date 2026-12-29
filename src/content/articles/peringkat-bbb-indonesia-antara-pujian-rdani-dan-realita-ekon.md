@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Nama lembaga salah: "RdanI" seharusnya Rating and Investment Information, Inc. (R&I), lembaga pemeringkat Jepang — afirmasi 21 Des 2026, BBB+ outlook stabil. "Bos BI santai" tidak berdasar; Gubernur BI Destry Damayanti memberi pernyataan resmi positif. Catatan R&I soal risiko subsidi BBM, kewajiban kontinjensi Danantara, dan defisit transaksi berjalan >1% PDB hilang dari artikel. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 Indonesia kembali dinobatkan dengan peringkat kredit BBB+ oleh lembaga pemeringkat RdanI, dengan outlook stabil. Pengumuman ini disambut hangat oleh publik dan media, namun di balik angka “BBB+” tersimpan dinamika yang jarang diungkap. Apa arti sebenarnya bagi perekonomian, investor, dan rakyat? Mengapa bos Bank Indonesia (BI) tampak menanggapi dengan sikap yang terkesan santai? Dan apa yang tidak diungkapkan oleh media mainstream?  
 
 ## Mengapa ini penting  

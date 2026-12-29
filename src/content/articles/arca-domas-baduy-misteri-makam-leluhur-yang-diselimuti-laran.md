@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** "Tidak ada catatan resmi nama Arca Domas" keliru — Arca Domas/Sasaka Domas terdokumentasi luas sebagai objek pemujaan paling suci Urang Kanekes. "Makam leluhur" [BELUM TERBUKTI] dan "larangan sejak kolonial" [BELUM TERBUKTI]: larangan yang terbukti adalah larangan adat, hanya Puun + orang terpilih setahun sekali bulan Kalima. Kutipan "Het Bataviaasch Tijdschrift 1895", arca ±2,5 m, dan foto wisatawan tidak terverifikasi; "Perda Banten No. 12/2021" belum terverifikasi dokumennya. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ---
 
 ## 1. Klaim Utama  

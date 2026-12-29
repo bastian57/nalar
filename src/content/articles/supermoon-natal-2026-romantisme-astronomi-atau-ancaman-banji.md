@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Yang keliru: "tinggi gelombang hingga 1,5 meter lebih tinggi dari rata-rata" tidak ada di rilis BMKG 21 Des 2026 — BMKG memperingatkan banjir rob pasang, bukan gelombang. "Kecerahan hingga 14% lebih tinggi" keliru: ±14% adalah ukuran tampak maksimum vs purnama terjauh; kecerahan bisa s.d. ±30%. Fakta benar: purnama perige 24 Des 2026, perige 356.651 km, imbauan rob BMKG. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 Supermoon yang akan menyinari langit pada malam Natal 24 Desember 2026 menjadi sorotan media sebagai fenomena langka yang “mempercantik” perayaan. Di balik kilauannya, BMKG memperingatkan potensi banjir rob di pesisir, sebuah ancaman yang jarang mendapat sorotan utama. Mengapa fenomena ini penting? Karena di satu sisi, supermoon menjadi peluang komersial dan politik, sementara di sisi lain, ribuan warga pantai menghadapi risiko kehilangan tempat tinggal dan mata pencaharian.
 
 ## Mengapa ini penting

@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Klaim "hoax abad ke-18 [TERBUKTI]" tidak berdasar: watermark kertas menunjukkan Italia utara abad ke-16 (CSMC Universitas Hamburg). "Studi radiokarbon 1990-an: usia 1650–1800" dan nama "Prof. Zoltán G. K." tidak ditemukan sumbernya. Isi bukan "sekitar 400 baris": 448 halaman, 87 ilustrasi, ±792 tanda berbeda. Király & Tokai (Cryptologia, 2018) membaca sistemnya sebagai kode kata berisi dugaan buku doa Katolik, tanggal dibaca 1593 — belum diterima universal. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ## Apa itu Rohonc Codex?
 Rohonc Codex adalah sebuah buku bergambar berukuran kecil yang pertama kali muncul di Hungaria pada awal abad ke‑19. Naskah ini berisi teks yang ditulis dengan sistem aksara yang belum dikenal, lengkap dengan ilustrasi religius dan simbol-simbol yang tampak kuno. Karena tidak ada bahasa atau tulisan yang dapat diidentifikasi, Codex ini menjadi magnet bagi peneliti, kriptografer, dan pemburu konspirasi selama lebih dari dua abad.
 

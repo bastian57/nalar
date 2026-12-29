@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Kasus kapal Kalimantan (1998), pesawat PK-B123 (2005), dan kapal ikan Mutiara (2012) tidak ditemukan catatannya. Luas "3.500 km² di Selat Makassar" tidak terverifikasi dan keliru arah: perairan Masalembu di timur Laut Jawa, utara Sumenep. Pemeriksaan BNPB/Ditjen Hubla, penelitian LIPI, statistik BMKG, dan "Mysterio.id" tidak ditemukan sumbernya. Kesimpulan arahnya benar — mitos [BELUM TERBUKTI], bahaya navigasi nyata (Tampomas II 1981, Adam Air 574, Teratai Prima) — tetapi tabel buktinya harus diganti kasus terdokumentasi. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ---
 
 ## Misteri di Balik Segitiga Masalembo  

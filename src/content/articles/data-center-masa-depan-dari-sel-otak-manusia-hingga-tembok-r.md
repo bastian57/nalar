@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Klaim inti benar dengan koreksi (20 unit CL1 hidup 16 Jul 2026, ≥200.000 neuron/unit dari sel darah yang diprogram ulang, ±30 watt/unit — NUS Medicine/Straits Times/IEEE Spectrum). Yang keliru: "mengurangi konsumsi listrik hingga 70%" tidak ada di sumber, dan selnya bukan dari "donor sel otak sukarela" melainkan sel darah/kulit yang diprogram ulang. Klaim "SpaceXSI tembok akustik Mississippi" dan upah Batam di bawah standar nasional tidak terverifikasi. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ---
 
 Singapura, Amerika Serikat, dan Batam tengah bersaing memajukan infrastruktur data center dengan cara yang semakin ekstrim: mengolah informasi lewat jutaan sel otak manusia, menutup kebisingan dengan tembok setinggi 19,5 meter, dan menjadikan pulau kecil sebagai magnet investasi teknologi. Di balik sorotan futuristik, ada pertanyaan mendasar tentang etika, dampak sosial, dan siapa yang sebenarnya diuntungkan.

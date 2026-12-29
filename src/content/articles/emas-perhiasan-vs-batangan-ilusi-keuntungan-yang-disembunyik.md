@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Inti benar (spread batangan 7–14% vs perhiasan 15–30%; ongkos bikin 10–20% hangus saat buyback). Yang tidak terverifikasi: program "Berlian Nasional" dan "Sertifikasi Emas", insentif pajak impor bahan mentah, "BI periodik menurunkan suku bunga deposito", dan praktik "gold laundering" lewat perhiasan. Frasa "nilai intrinsik turun 20–30% dari spot" mencampuradukkan spread jual-beli dengan nilai intrinsik. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 &nbsp;
 
 Emas tetap menjadi magnet bagi masyarakat Indonesia yang menganggapnya sebagai “asuransi” melawan inflasi. Namun, di balik gemerlap perhiasan dan kilau batangan, ada perbedaan signifikan dalam biaya, likuiditas, dan risiko yang jarang diungkap media mainstream. Mengapa perdebatan ini penting? Karena keputusan investasi emas tidak hanya menyangkut nilai tukar, melainkan juga menyentuh kebijakan fiskal, regulasi perbankan, dan strategi keuangan keluarga di tengah ketidakpastian ekonomi global.

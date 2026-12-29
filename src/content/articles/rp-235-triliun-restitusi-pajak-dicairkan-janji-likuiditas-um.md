@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Klaim inti benar (Rp2,35 triliun Sep–Nov 2026, 28.683 permohonan — Kemenkeu APBN KiTa via ANTARA/CNBC). Yang keliru: frasa "UMKM mempekerjakan hampir 100% tenaga kerja formal"; angka yang umum dikutip adalah ±97% dari total tenaga kerja, bukan khusus tenaga kerja formal. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 Pencairan dana restitusi pajak sebesar Rp 2,35 triliun dalam tiga bulan terakhir menjadi sorotan utama setelah Menteri Keuangan Suahasil Nazara menegaskan percepatan alokasi untuk UMKM dan industri padat karya. Di satu sisi, langkah ini tampak menjawab krisis likuiditas yang melanda pelaku usaha kecil; di sisi lain, pola distribusi dana, transparansi mekanisme, serta motivasi politik di baliknya masih menyisakan pertanyaan kritis.
 
 ## Mengapa ini penting

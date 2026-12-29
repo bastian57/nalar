@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Koreksi terpenting: artikel tidak menyebut retraksi 2024 sama sekali. Makalah Natawidjaja dkk. (Archaeological Prospection, Okt 2023) mengklaim fase awal hingga ±27.000 tahun lalu (bukan 9.000–12.000 tahun seperti ditulis), dan penerbit Wiley mencabutnya 18 Mar 2024 karena radiokarbon diterapkan pada sampel tanah yang tidak berkaitan dengan artefak/fitur buatan manusia. Arang konteks bangunan menunjuk teras ±2.000 tahun. Klaim "UNESCO, Smithsonian menilai" tanpa rujukan. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ---
 
 ## Misterinya Apa?

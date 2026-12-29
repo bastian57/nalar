@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Yang keliru: Dewa United disebut "klub yang baru saja meraih promosi" — Dewa bukan promosi baru dan justru pemuncak klasemen (33 poin/15 laga, ANTARA). Klaim klub populer dijadwalkan prime-time dan Persijap "dipaksa bermain jam larut malam" bertentangan data: 22 Des Dewa vs Bali United 15.30 WIB, Persijap vs Persija 19.00 WIB prime time. "Analisis internal BRI" dan "investor anonim jaringan properti" tanpa sumber. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 Super League kembali menggelar pekan ke‑16 dengan laga Dewa United melawan Bali United serta persaingan klasik Persija vs Persijap. Di mata banyak penggemar, pertandingan ini hanyalah rangkaian jadwal biasa. Namun bila ditelusuri, pola penjadwalan, alokasi siaran, dan sponsor yang terlibat mengungkap dinamika kekuasaan, kepentingan finansial, dan strategi politik yang jarang diungkap media mainstream.
 
 ## Mengapa Ini Penting?

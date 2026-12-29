@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Fakta kunci yang hilang: Desa Berjo, Ngargoyoso, Karanganyar, 910 mdpl; sengkala gapura 1359 Saka = 1437 M (Majapahit akhir, era Ratu Suhita); lingga 1,82 m kini di Museum Nasional; dilaporkan 1815 oleh Johnson. Klaim inspirasi Candi Cangkuang berbentuk segitiga tidak berdasar. Pemujaan Dewi Sri tetap spekulatif [BELUM TERBUKTI]. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ---
 
 ## Misterinya Apa?

@@ -14,6 +14,8 @@ model: openai/gpt-oss-120b
 ai_generated: true
 ---
 
+> **Koreksi (29 Desember 2026):** Kesimpulan perlu diluruskan: bluestone dari Preseli, Wales ±230 km (bukan ~250 km); sarsen dari West Woods ±26 km (analisis 2020), bukan dipahat di Salisbury Plain tanpa dipindahkan jauh; batu altar ditelusuri studi 2024 ke Skotlandia ±700 km. "Ruang rahasia", haplogroup spesifik I dan R1b mayoritas di Amesbury, dan eksperimen Darvill 2009 tidak terverifikasi. Kesalahan berasal dari proses redaksi kami. — Redaksi Nalar
+
 ## 1. Klaim Utama  
 - **Klaim A**: Pembuat Stonehenge adalah satu kelompok etnis yang dapat diidentifikasi lewat DNA manusia yang terkubur di sekitar situs.  
 - **Klaim B**: Batu biru (bluestone) berasal dari Pegunungan Preseli di Wales, dibawa ribuan kilometer dengan cara misterius.  
