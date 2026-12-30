@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nalar-news.pages.dev/artikel/natal-nasional-2026-panggung-politik-di-balik-perayaan-besar</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-31T00:00:00+07:00</news:publication_date>
+<news:title>Natal Nasional 2026: Panggung Politik di Balik Perayaan Besar Pemerintah</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/data-phk-beda-kebijakan-rupiah-ganda-apa-yang-disembunyikan</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-31T00:00:00+07:00</news:publication_date>
+<news:title>**Data PHK Beda, Kebijakan Rupiah Ganda: Apa yang Disembunyikan Pemerintah?**</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/ledakan-di-bandara-aden-2020-jeritan-di-tengah-hujan-debu-ya</loc>
 <news:news>
 <news:publication>
@@ -142,50 +164,6 @@
 </news:publication>
 <news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
 <news:title>Kuba Menolak Dialog dengan AS: Ancaman Baru di Tengah Ketegangan Militer</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/vietnam-melaju-indonesia-tersendat-mengapa-investasi-kita-ka</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
-<news:title>Vietnam Melaju, Indonesia Tersendat: Mengapa Investasi Kita Kandas di Era Global?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/gelombang-protes-2025-di-iran-dari-jalanan-tehran-ke-panggun</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
-<news:title>Gelombang Protes 2025 di Iran: Dari Jalanan Tehran ke Panggung Dunia</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/arca-domas-baduy-misteri-makam-leluhur-yang-diselimuti-laran</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
-<news:title>Arca Domas Baduy: Misteri Makam Leluhur yang Diselimuti Larangan Kolonial</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/senjata-mainan-ponsel-dirampas-kekerasan-di-cimahi-menguak-l</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
-<news:title>Senjata Mainan, Ponsel Dirampas: Kekerasan di Cimahi Menguak Lembaran Gelap Keamanan Publik</news:title>
 </news:news>
 </url>
 </urlset>

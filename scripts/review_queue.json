@@ -654,5 +654,44 @@
   "claims_supported": 0,
   "body": "Teknologi dan tata kelola kini menjadi slogan utama dalam agenda bisnis Indonesia, terutama setelah serangkaian konferensi dan white paper yang dikeluarkan media teknologi. Di balik himbauan “digitalisasi” dan “good governance”, terdapat dinamika kekuasaan, alokasi anggaran, serta kepentingan politik yang jarang diungkap oleh arus utama. Mengapa hal ini penting? Karena keputusan strategis pada level eksekutif tidak hanya menentukan profit, melainkan juga memengaruhi lapangan kerja, kedaulatan data, dan kontrol atas sumber daya nasional.\n\n## Menggali Fakta: Apa yang Dikatakan dan Apa yang Disembunyikan\n\n- **Data investasi**: Menurut laporan Kementerian Perindustrian, investasi di bidang teknologi informasi naik 27% pada 2023, dengan mayoritas dana mengalir ke perusahaan multinasional. Sementara itu, alokasi anggaran untuk pelatihan SDM lokal masih di bawah 5% dari total belanja teknologi.\n- **Regulasi tata kelola**: Pemerintah mengeluarkan Peraturan OJK No. 31/POJK tentang tata kelola teknologi keuangan, namun implementasinya masih bersifat rekomendatif. Banyak perusahaan besar melaporkan “compliance” tanpa audit independen.\n- **Kebijakan pajak**: Pemerintah memberikan insentif pajak 30% untuk investasi AI, namun syarat transparansi penggunaan data belum diatur secara jelas, membuka celah bagi praktik data mining komersial.\n\n## Mengapa Ini Penting\n\nTransformasi digital dijanjikan sebagai jalan keluar dari stagnasi ekonomi pasca‑pandemi. Namun, tanpa tata kelola yang kuat, teknologi dapat menjadi senjata bagi elit korporasi untuk memperkuat monopoli. Contohnya, platform e‑commerce lokal yang kini menguasai 70% pasar ritel online, memanfaatkan data konsumen tanpa regulasi yang memadai. Hal ini tidak hanya menurunkan persaingan, tetapi juga mengancam privasi warga.\n\n## Apa yang Tidak Dikatakan Media Mainstream\n\n1. **Motif politik**: Banyak pejabat yang mendukung kebijakan teknologi sekaligus memiliki saham di perusahaan start‑up yang menerima dana pemerintah. Konflik kepentingan ini jarang diangkat karena media mainstream cenderung menyoroti “keberhasilan” digitalisasi tanpa menelusuri jejak kepemilikan.\n2. **Kesenjangan regional**: Fokus pada Jakarta‑Bali menutupi fakta bahwa provinsi lain masih kekurangan infrastruktur broadband, membuat program “digitalisasi” menjadi proyek eksklusif bagi wilayah maju.\n3. **Pengaruh asing**: Investasi asing di sektor AI dan cloud computing seringkali membawa standar keamanan data yang berbeda, namun tidak ada pembahasan tentang potensi “data colonialism” yang dapat mengalirkan informasi sensitif Indonesia ke luar negeri.\n\n## Analisis Kritis\n\nSlogan “teknologi dan tata kelola” berfungsi sebagai alibi untuk menutupi kegagalan kebijakan industri tradisional. Pemerintah tampak menunggu hasil “quick win” dari proyek‑proyek teknologi, sementara masalah struktural—seperti regulasi tenaga kerja, kepemilikan lahan, dan dukungan UMKM—dibiarkan mengendap. Lebih jauh, tata kelola yang diklaim “baik” masih bergantung pada audit internal yang dapat dimanipulasi, sehingga tidak ada akuntabilitas nyata.\n\nKebijakan insentif pajak yang luas tanpa kontrol penggunaan data menimbulkan risiko keamanan nasional. Tanpa kerangka hukum yang mengikat, data sensitif seperti catatan kesehatan atau data keuangan dapat dijual ke perusahaan asing, mengorbankan kedaulatan digital Indonesia.\n\n## Penutup: Jalan ke Depan yang Realistis\n\nUntuk mengubah janji menjadi kenyataan, diperlukan tiga langkah konkret: pertama, audit independen terhadap semua proyek teknologi yang menerima dana publik; kedua, penetapan standar data nasional yang mengikat semua pemain, baik lokal maupun asing; ketiga, alokasi anggaran yang adil untuk pelatihan SDM di seluruh wilayah Indonesia. Tanpa langkah-langkah ini, “teknologi dan tata kelola” akan tetap menjadi slogan kosong yang memperkuat elit, bukan pemberdaya rakyat.",
   "ts_wib": "2026-12-30 22:08 WIB"
+ },
+ {
+  "status": "published",
+  "category": "politik",
+  "title": "Natal Nasional 2026: Panggung Politik di Balik Perayaan Besar Pemerintah",
+  "slug_draft": "natal-nasional-2026-panggung-politik-di-balik-perayaan-besar",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "2 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "Rp 1 triliun",
+   "Rp 500 miliar"
+  ],
+  "title_unsupported": [],
+  "claims_total": 3,
+  "claims_supported": 1,
+  "excerpt": "&nbsp; Natal Nasional 2026 yang dijadwalkan pada 8 Januari 2027 di Istora Senayan bukan sekadar acara keagamaan. Di balik gemerlap lampu dan orkestra, pemerinta…",
+  "ts_wib": "2026-12-31 06:43 WIB"
+ },
+ {
+  "status": "published",
+  "category": "ekonomi",
+  "title": "**Data PHK Beda, Kebijakan Rupiah Ganda: Apa yang Disembunyikan Pemerintah?**",
+  "slug_draft": "data-phk-beda-kebijakan-rupiah-ganda-apa-yang-disembunyikan",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "180 ribu pekerja"
+  ],
+  "title_unsupported": [],
+  "claims_total": 1,
+  "claims_supported": 0,
+  "excerpt": "Pemerintah mengumumkan angka pemutusan hubungan kerja (PHK) yang jauh lebih rendah dibandingkan data yang dihimpun oleh serikat buruh, sementara strategi menjag…",
+  "ts_wib": "2026-12-31 06:44 WIB"
  }
 ]
