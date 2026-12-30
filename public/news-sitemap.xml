@@ -13,17 +13,6 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/kerjasama-cilegonkyotsu-janji-teknologi-atau-kedok-investasi</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-<news:title>Kerjasama Cilegon‑Kyotsu: Janji Teknologi atau Kedok Investasi Tersembunyi?</news:title>
-</news:news>
-</url>
-<url>
 <loc>https://nalar-news.pages.dev/artikel/anak-11-tahun-jadi-pemimpin-buddhis-tertinggi-mongolia-apa-m</loc>
 <news:news>
 <news:publication>
@@ -35,25 +24,36 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/ansible-galaxy-diretas-lubang-zeroday-mengancam-rantai-pasok</loc>
+<loc>https://nalar-news.pages.dev/artikel/trump-tuding-iran-bantu-senjata-kuba-politik-pembenaran-atau</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
-<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-<news:title>Ansible Galaxy Diretas: Lubang Zero‑Day Mengancam Rantai Pasok IT Global</news:title>
+<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
+<news:title>Trump Tuding Iran Bantu Senjata Kuba: Politik Pembenaran atau Distraksi?</news:title>
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/kuba-menolak-dialog-dengan-as-ancaman-baru-di-tengah-ketegan</loc>
+<loc>https://nalar-news.pages.dev/artikel/hobbit-flores-fakta-fosil-kontroversi-ilmiah-dan-legenda-ebu</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
-<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-<news:title>Kuba Menolak Dialog dengan AS: Ancaman Baru di Tengah Ketegangan Militer</news:title>
+<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
+<news:title>Hobbit Flores: Fakta Fosil, Kontroversi Ilmiah, dan Legenda Ebu Gogo</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/kerjasama-cilegonkyotsu-janji-teknologi-atau-kedok-investasi</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
+<news:title>Kerjasama Cilegon‑Kyotsu: Janji Teknologi atau Kedok Investasi Tersembunyi?</news:title>
 </news:news>
 </url>
 <url>
@@ -79,14 +79,14 @@
 </news:news>
 </url>
 <url>
-<loc>https://nalar-news.pages.dev/artikel/menteri-pu-percepat-penanganan-banjir-limapuluh-kota-janji-p</loc>
+<loc>https://nalar-news.pages.dev/artikel/ansible-galaxy-diretas-lubang-zeroday-mengancam-rantai-pasok</loc>
 <news:news>
 <news:publication>
 <news:name>Nalar</news:name>
 <news:language>id</news:language>
 </news:publication>
 <news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
-<news:title>Menteri PU Percepat Penanganan Banjir Limapuluh Kota: Janji Politik atau Solusi Nyata?</news:title>
+<news:title>Ansible Galaxy Diretas: Lubang Zero‑Day Mengancam Rantai Pasok IT Global</news:title>
 </news:news>
 </url>
 <url>
@@ -98,6 +98,50 @@
 </news:publication>
 <news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
 <news:title>Tragedi Jeju Air 2216: Dari Debu Pendaratan ke Renungan Keselamatan Global</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/menteri-pu-percepat-penanganan-banjir-limapuluh-kota-janji-p</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
+<news:title>Menteri PU Percepat Penanganan Banjir Limapuluh Kota: Janji Politik atau Solusi Nyata?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/kuba-menolak-dialog-dengan-as-ancaman-baru-di-tengah-ketegan</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-29T00:00:00+07:00</news:publication_date>
+<news:title>Kuba Menolak Dialog dengan AS: Ancaman Baru di Tengah Ketegangan Militer</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/vietnam-melaju-indonesia-tersendat-mengapa-investasi-kita-ka</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
+<news:title>Vietnam Melaju, Indonesia Tersendat: Mengapa Investasi Kita Kandas di Era Global?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/gelombang-protes-2025-di-iran-dari-jalanan-tehran-ke-panggun</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
+<news:title>Gelombang Protes 2025 di Iran: Dari Jalanan Tehran ke Panggung Dunia</news:title>
 </news:news>
 </url>
 <url>
@@ -120,28 +164,6 @@
 </news:publication>
 <news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
 <news:title>Senjata Mainan, Ponsel Dirampas: Kekerasan di Cimahi Menguak Lembaran Gelap Keamanan Publik</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/gelombang-protes-2025-di-iran-dari-jalanan-tehran-ke-panggun</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
-<news:title>Gelombang Protes 2025 di Iran: Dari Jalanan Tehran ke Panggung Dunia</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/vietnam-melaju-indonesia-tersendat-mengapa-investasi-kita-ka</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-28T00:00:00+07:00</news:publication_date>
-<news:title>Vietnam Melaju, Indonesia Tersendat: Mengapa Investasi Kita Kandas di Era Global?</news:title>
 </news:news>
 </url>
 </urlset>
