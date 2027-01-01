@@ -693,5 +693,25 @@
   "claims_supported": 0,
   "excerpt": "Pemerintah mengumumkan angka pemutusan hubungan kerja (PHK) yang jauh lebih rendah dibandingkan data yang dihimpun oleh serikat buruh, sementara strategi menjag…",
   "ts_wib": "2026-12-31 06:44 WIB"
+ },
+ {
+  "status": "published",
+  "category": "ekonomi",
+  "title": "**PEL Siap Gawangi Tumpahan Minyak di Semua Pelabuhan Indonesia, Namun Siapa yang Menanggung Biayanya?**",
+  "slug_draft": "pel-siap-gawangi-tumpahan-minyak-di-semua-pelabuhan-indonesi",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "2 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "2,5 %",
+   "17.000"
+  ],
+  "title_unsupported": [],
+  "claims_total": 2,
+  "claims_supported": 0,
+  "excerpt": "Lead Ketika tumpahan minyak kembali mengancam ekosistem laut dan operasional pelabuhan, pemerintah mengumumkan kesiapan PEL (Pelabuhan Indonesia) untuk menanggu…",
+  "ts_wib": "2027-01-01 23:48 WIB"
  }
 ]
