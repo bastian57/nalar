@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nalar-news.pages.dev/artikel/gelombang-phk-di-417-perusahaan-teknologi-global-2026-ai-buk</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2027-01-02T00:00:00+07:00</news:publication_date>
+<news:title>Gelombang PHK di 417 Perusahaan Teknologi Global 2026: AI Bukan Sekadar Inovasi, Tapi Krisis Ketenagakerjaan</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/kerajaan-salakanagara-antara-legenda-naskah-wangsakerta-dan</loc>
 <news:news>
 <news:publication>
@@ -131,83 +142,6 @@
 </news:publication>
 <news:publication_date>2026-12-31T00:00:00+07:00</news:publication_date>
 <news:title>Menguak Misteri Linear A: Mengapa Aksara Minoa Masih Tak Terpecahkan?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/hobbit-flores-fakta-fosil-kontroversi-ilmiah-dan-legenda-ebu</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-<news:title>Hobbit Flores: Fakta Fosil, Kontroversi Ilmiah, dan Legenda Ebu Gogo</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/ledakan-di-bandara-aden-2020-jeritan-di-tengah-hujan-debu-ya</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-<news:title>Ledakan di Bandara Aden 2020: Jeritan di Tengah Hujan Debu yang Menyayat</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/anak-11-tahun-jadi-pemimpin-buddhis-tertinggi-mongolia-apa-m</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-<news:title>Anak 11 Tahun Jadi Pemimpin Buddhis Tertinggi Mongolia, Apa Makna Sebenarnya?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/lukisan-gua-marospangkep-antara-artefak-tertua-atau-mitos-pe</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-<news:title>Lukisan Gua Maros‑Pangkep: Antara Artefak Tertua atau Mitos Penanggalan</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/kerjasama-cilegonkyotsu-janji-teknologi-atau-kedok-investasi</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-<news:title>Kerjasama Cilegon‑Kyotsu: Janji Teknologi atau Kedok Investasi Tersembunyi?</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/pembantaian-kinshasa-2013-darah-di-balik-kudeta-gagal-yang-m</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-<news:title>Pembantaian Kinshasa 2013: Darah di Balik Kudeta Gagal yang Mengguncang Kongo</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/trump-tuding-iran-bantu-senjata-kuba-politik-pembenaran-atau</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-30T00:00:00+07:00</news:publication_date>
-<news:title>Trump Tuding Iran Bantu Senjata Kuba: Politik Pembenaran atau Distraksi?</news:title>
 </news:news>
 </url>
 </urlset>

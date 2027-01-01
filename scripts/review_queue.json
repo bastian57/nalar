@@ -713,5 +713,24 @@
   "claims_supported": 0,
   "excerpt": "Lead Ketika tumpahan minyak kembali mengancam ekosistem laut dan operasional pelabuhan, pemerintah mengumumkan kesiapan PEL (Pelabuhan Indonesia) untuk menanggu…",
   "ts_wib": "2027-01-01 23:48 WIB"
+ },
+ {
+  "status": "published",
+  "category": "teknologi",
+  "title": "Gelombang PHK di 417 Perusahaan Teknologi Global 2026: AI Bukan Sekadar Inovasi, Tapi Krisis Ketenagakerjaan",
+  "slug_draft": "gelombang-phk-di-417-perusahaan-teknologi-global-2026-ai-buk",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "12%"
+  ],
+  "title_unsupported": [],
+  "claims_total": 2,
+  "claims_supported": 1,
+  "excerpt": "&nbsp; Sepanjang tahun 2026, setidaknya 417 perusahaan teknologi di seluruh dunia melaporkan pemutusan hubungan kerja (PHK) secara massal, sebuah fenomena yang …",
+  "ts_wib": "2027-01-02 05:46 WIB"
  }
 ]
