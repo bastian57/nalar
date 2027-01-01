@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nalar-news.pages.dev/artikel/kerajaan-salakanagara-antara-legenda-naskah-wangsakerta-dan</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2027-01-01T00:00:00+07:00</news:publication_date>
+<news:title>Kerajaan Salakanagara: Antara Legenda Naskah Wangsakerta dan Realita Arkeologi</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/ribuan-kendaraan-meluncur-ke-luar-jakarta-sementara-keamanan</loc>
 <news:news>
 <news:publication>
@@ -32,6 +43,17 @@
 </news:publication>
 <news:publication_date>2027-01-01T00:00:00+07:00</news:publication_date>
 <news:title>Tragedi Longsor Salju di Kashmir: 31 Meninggal, Ribuan Tersisa Terlantar, Apa yang Disembunyikan?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/bulgaria-masuk-eurozone-2026-langkah-berani-di-peta-ekonomi</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2027-01-01T00:00:00+07:00</news:publication_date>
+<news:title>Bulgaria Masuk Eurozone 2026: Langkah Berani di Peta Ekonomi Eropa</news:title>
 </news:news>
 </url>
 <url>
