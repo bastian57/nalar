@@ -56,8 +56,10 @@ jobs:
       - name: Generate artikel
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          # v6: fallback bila Groq gagal total (kosong = fallback nonaktif, pipeline tetap jalan)
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          # v6: fallback bila Groq gagal total (kosong = fallback nonaktif, pipeline tetap jalan)
         run: |
           ARGS=""
           if [ -n "${{ inputs.category }}" ]; then
@@ -76,7 +78,7 @@ jobs:
           [ -f scripts/last_run_report.json ] || echo '{}' > scripts/last_run_report.json
           [ -f scripts/review_queue.json ] || echo "[]" > scripts/review_queue.json
           git add src/content/articles/ public/rss.xml public/sitemap.xml \
-            public/news-sitemap.xml \
+            public/news-sitemap.xml public/thumbs/ \
             scripts/state.json scripts/evergreen_queue.json \
             scripts/pending_posts.json scripts/last_deploy.txt \
             scripts/last_run_report.json scripts/review_queue.json
@@ -115,7 +117,7 @@ jobs:
               SKIP=" [skip ci]"
               echo "deployed=false" >> $GITHUB_OUTPUT
             fi
-            git commit -m "📰 Nalar auto v6.1: $COUNT artikel baru ($(date -u +%Y-%m-%d_%H:%M_UTC))$SKIP"
+            git commit -m "📰 Nalar auto v6.3: $COUNT artikel baru ($(date -u +%Y-%m-%d_%H:%M_UTC))$SKIP"
             git push
             echo "has_new=true" >> $GITHUB_OUTPUT
           fi

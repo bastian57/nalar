@@ -10,8 +10,10 @@ OUT = ROOT / "public" / "sitemap.xml"
 SITE = "https://nalar-news.pages.dev"
 
 STATIC = ["", "/metodologi", "/tentang", "/koreksi", "/cari",
+          "/privasi", "/kontak", "/redaksi", "/iklan",
           "/kategori/politik", "/kategori/teknologi",
-          "/kategori/ekonomi", "/kategori/olahraga", "/kategori/global"]
+          "/kategori/ekonomi", "/kategori/olahraga", "/kategori/global",
+          "/kategori/sejarah", "/kategori/konspirasi"]
 
 def parse_frontmatter(text):
     m = re.match(r"^---\s*\n(.*?)\n---\s*\n", text, re.S)

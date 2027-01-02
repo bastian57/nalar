@@ -35,9 +35,10 @@ from urllib.parse import quote, urlparse
 import feedparser
 import requests
 
-from ai_image import (AI_CREDIT, build_illustration_prompt, pollinations_url,
+from ai_image import (AI_CREDIT, CF_CREDIT, build_illustration_prompt,
+                      cloudflare_generate, pollinations_url,
                       warm_pollinations, warm_pollinations_ex)
-from claim_check import append_review, check_claims
+from claim_check import append_review, check_claims, source_link_gate
 from smart_image import fetch_smart_image
 
 try:
@@ -61,7 +62,7 @@ GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 # Groq) atau qwen-qwq-32b (dihapus dari katalog Groq) — keduanya bikin run
 # gagal total. Bisa dioverride tanpa edit kode via secret/variabel GROQ_LLM_MODEL.
 GROQ_MODELS = [os.environ.get("GROQ_LLM_MODEL", "openai/gpt-oss-120b"),
-               "openai/gpt-oss-20b"]
+               "openai/gpt-oss-20b", "qwen/qwen3.8-27b"]  # v6.2: jaring ketiga
 
 MAX_ARTICLES_PER_RUN = 3    # v5.5: catch-up, maks 3/run (cron GitHub
                             # TIDAK jalan per jam: median jeda ~9 jam,
@@ -209,7 +210,9 @@ def slugify(title, maxlen=60):
     s = title.lower()
     s = re.sub(r"[^a-z0-9\s-]", "", s)
     s = re.sub(r"[\s_-]+", "-", s).strip("-")
-    return s[:maxlen].strip("-") or "artikel"
+    if len(s) > maxlen:  # v6.3: jangan potong di tengah kata
+        s = s[:maxlen].rsplit("-", 1)[0]
+    return s.strip("-") or "artikel"
 
 
 def fetch_feed(url):
@@ -595,6 +598,9 @@ def run_deep_dive(items, existing, args):
             "- [%s] %s\n  Ringkasan: %s"
             % (b["source"], b["title"], b["summary"][:350])
             for b in [topic] + related)
+        _ok, body, _src_note = source_link_gate(
+            title, body, [b.get("link", "") for b in [topic] + related])
+        _note_attempt("gerbang sumber deep-dive: " + _src_note)
         if not claim_gate(title, body, topic["category"], bahan, model):
             return 0
         save_article(title, body, topic["category"], 1 + len(related), model,
@@ -695,7 +701,7 @@ def claim_gate(title, body, category, source_text, model):
 
 def write_article(user_prompt, category, n_sources, system_prompt,
                   existing, existing_hashes, state, args, min_wc=300,
-                  source_text=None):
+                  source_text=None, source_links=None):
     """Satu alur tulis: Groq -> parse -> dedup judul -> claim-check ->
     simpan. Return 1/0. source_text = teks sumber RSS untuk gate v6.1
     (None = kategori tanpa teks sumber, gate dilewati)."""
@@ -714,6 +720,8 @@ def write_article(user_prompt, category, n_sources, system_prompt,
         if is_near_duplicate(title, existing_hashes):
             log.warning("Judul near-duplikat (simhash), dibuang: %s", title[:50])
             return 0
+        _ok, body, _src_note = source_link_gate(title, body, source_links)
+        _note_attempt("gerbang sumber: " + _src_note)
         if not claim_gate(title, body, category, source_text, model):
             # Ditahan gate: tandai judul sebagai terlihat agar topik yang
             # sama tidak digenerate ulang run berikutnya (karantina).
@@ -767,7 +775,8 @@ def run_breaking(category, sources, existing, existing_hashes, state, args):
     )
     return write_article(task, category, 1 + len(related), SYSTEM_PROMPT,
                          existing, existing_hashes, state, args,
-                         source_text=bahan)
+                         source_text=bahan,
+                         source_links=[b.get("link", "") for b in [it] + related])
 
 
 def run_sejarah(existing, existing_hashes, state, args):
@@ -925,7 +934,7 @@ def groq_call(system_prompt, user_prompt, max_tokens=1600, min_wc=300):
                     "temperature": 0.7,
                     "max_tokens": max_tokens,
                     # reasoning model (gpt-oss): jangan habiskan token buat mikir
-                    **({"reasoning_effort": "low"} if "gpt-oss" in model else {}),
+                    **({"reasoning_effort": "low"} if ("gpt-oss" in model or "qwen" in model) else {}),
                 },
                 timeout=120,
             )
@@ -935,6 +944,7 @@ def groq_call(system_prompt, user_prompt, max_tokens=1600, min_wc=300):
                 continue
             r.raise_for_status()
             text = r.json()["choices"][0]["message"]["content"].strip()
+            text = re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()
             wc = len(text.split())
             log.info("Groq OK (%s): %d kata", model, wc)
             if wc < min_wc:
@@ -948,14 +958,16 @@ def groq_call(system_prompt, user_prompt, max_tokens=1600, min_wc=300):
     # Butuh secret GEMINI_API_KEY; bila tidak diset, lewati dan naikkan
     # error seperti sebelumnya (pipeline tetap jalan apa adanya).
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    gemini_model = os.environ.get("GEMINI_LLM_MODEL", "gemini-3-flash")
-    if gemini_key:
+    gemini_models = [m for m in [os.environ.get("GEMINI_LLM_MODEL", "").strip(),
+                                 "gemini-3-flash-preview",
+                                 "gemini-3.5-flash-lite"] if m]
+    for gemini_model in (gemini_models if gemini_key else []):
         try:
             log.info("Groq gagal semua — fallback Gemini: %s ...", gemini_model)
             r = requests.post(
                 f"{GEMINI_API_BASE}/{gemini_model}:generateContent",
-                params={"key": gemini_key},
-                headers={"Content-Type": "application/json"},
+                headers={"Content-Type": "application/json",
+                         "x-goog-api-key": gemini_key},
                 json={
                     "contents": [{"parts": [{"text": system_prompt + "\n\n" + user_prompt}]}],
                     "generationConfig": {"temperature": 0.7, "maxOutputTokens": max_tokens},
@@ -970,7 +982,7 @@ def groq_call(system_prompt, user_prompt, max_tokens=1600, min_wc=300):
                 log.warning("Artikel terlalu pendek (%d kata), tetap disimpan", wc)
             return text, "gemini/" + gemini_model
         except Exception as e:
-            log.warning("Gemini gagal juga: %s", e)
+            log.warning("Gemini %s gagal: %s", gemini_model, e)
     raise RuntimeError(f"Semua model Groq gagal. Terakhir: {last_err}")
 
 
@@ -1073,7 +1085,9 @@ def parse_output(text):
 
 
 def excerpt_of(body, n=160):
-    txt = re.sub(r"[#>*`\-]", "", body)
+    txt = re.sub(r"&nbsp;", " ", body, flags=re.I)
+    txt = re.sub(r"&(amp|quot|#0?39|apos|lt|gt);", " ", txt, flags=re.I)
+    txt = re.sub(r"[#>*`\-]", "", txt)
     txt = re.sub(r"\s+", " ", txt).strip()
     return (txt[:n] + "…") if len(txt) > n else txt
 
@@ -1097,7 +1111,9 @@ def save_article(title, body, category, n_sources, model, deep_dive=False,
     base, i = slug, 2
     while (ARTICLES_DIR / f"{slug}.md").exists():
         slug, i = f"{base}-{i}", i + 1
-    date_wib = datetime.now(WIB).strftime("%Y-%m-%d")
+    _now = datetime.now(WIB)
+    date_wib = _now.strftime("%Y-%m-%d")
+    published_at = _now.strftime("%Y-%m-%dT%H:%M:%S+07:00")
     excerpt = sanitize_frontmatter_value(excerpt_of(body), 200)
     # v5.4: Ilustrasi AI (Pollinations) jadi SUMBER UTAMA — topik selalu
     # nyambung karena prompt dibangun dari cerita itu sendiri, bukan dari
@@ -1105,10 +1121,18 @@ def save_article(title, body, category, n_sources, model, deep_dive=False,
     ai_prompt = build_illustration_prompt(title, category, image_desc, excerpt)
     ai_url = pollinations_url(ai_prompt, slug)
     thumbnail = photo_credit = photo_source = None
+    # v6.2: Cloudflare Workers AI lebih dulu bila secret terisi
+    # (1280x720 tanpa watermark); gagal/tanpa secret -> jalur lama persis.
+    try:
+        cf_rel = cloudflare_generate(ai_prompt, slug)
+        if cf_rel:
+            thumbnail, photo_credit, photo_source = cf_rel, CF_CREDIT, "ai"
+    except Exception as e:  # noqa: BLE001
+        log.warning("Cloudflare image gagal, fallback: %s", e)
     try:
         # v6.1: warming retry 3x; URL yang berhasil (bisa model turbo di
         # percobaan terakhir) yang disimpan sebagai thumbnail.
-        warmed, used_url = warm_pollinations_ex(ai_url)
+        warmed, used_url = (False, ai_url) if thumbnail else warm_pollinations_ex(ai_url)
         if warmed:
             thumbnail, photo_credit, photo_source = used_url, AI_CREDIT, "ai"
     except Exception as e:  # noqa: BLE001 — warming gagal = fallback
@@ -1138,6 +1162,7 @@ def save_article(title, body, category, n_sources, model, deep_dive=False,
         "---\n"
         f'title: "{title}"\n'
         f"date: {date_wib}\n"
+        f"published_at: {published_at}\n"
         f"category: {category}\n"
         f'excerpt: "{excerpt}"\n'
         f"slug: {slug}\n"

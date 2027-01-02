@@ -1,0 +1,5 @@
+# Nalar News — ads.txt
+# Belum ada jaringan iklan aktif. Baris di bawah adalah CONTOH format,
+# bukan publisher ID asli, dan sengaja dikomentari.
+# Saat akun iklan resmi aktif, ganti dengan baris resmi dari penyedia, mis:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

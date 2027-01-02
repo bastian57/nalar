@@ -38,10 +38,16 @@ def main():
             d = fm.get("date", "")[:10]
             if not d or d < cutoff.isoformat():
                 continue
+            # v6.3: jam publikasi asli dari published_at bila ada;
+            # artikel lama tanpa field itu tetap tengah malam (jujur:
+            # jam aslinya memang tidak tercatat).
+            pub = fm.get("published_at", "")
+            if not re.match(r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}", pub):
+                pub = f"{d}T00:00:00+07:00"
             urls.append((
                 f'{SITE}/artikel/{fm.get("slug", md.stem)}',
                 fm["title"],
-                f"{d}T00:00:00+07:00",
+                pub,
             ))
         except Exception:
             continue

@@ -293,3 +293,44 @@ def append_review(entry, path=None):
     except Exception as e:  # noqa: BLE001 — antrean gagal != pipeline mati
         log.warning("Gagal tulis review_queue: %s", e)
         return False
+
+
+_URL_RE = re.compile(r"https?://[^\s)>\]]+", re.I)
+
+
+def source_link_gate(title, body, source_links=None):
+    """Gerbang sumber v6.3: statistik wajib tautan sumber atau label.
+
+    Return (boleh_tayang, body_baru, catatan):
+    - Tidak ada klaim statistik -> lolos apa adanya.
+    - Ada statistik + body sudah memuat tautan http(s) -> lolos.
+    - Ada statistik, body tanpa tautan, tapi source_links tersedia ->
+      bagian "Sumber bacaan" ditempel di akhir artikel, lolos.
+    - Ada statistik, tanpa tautan apa pun -> TIDAK ditahan (evergreen
+      sejarah/konspirasi akan selalu kena), tapi ditempel label jujur
+      bahwa angka belum terverifikasi tautan sumber. Pembaca dan mesin
+      pencari melihat status buktinya, sesuai brand bedah klaim.
+    """
+    claims = extract_claims(f"{title}\n{body}")
+    if not claims:
+        return True, body, "tanpa klaim statistik"
+    if _URL_RE.search(body or ""):
+        return True, body, f"{len(claims)} klaim statistik, tautan sumber ada di artikel"
+    links = [l for l in (source_links or []) if l and _URL_RE.match(l)]
+    # dedup, maks 5
+    seen, uniq = set(), []
+    for l in links:
+        if l not in seen:
+            seen.add(l); uniq.append(l)
+    if uniq:
+        daftar = "\n".join(f"- {l}" for l in uniq[:5])
+        body2 = (body.rstrip() +
+                 "\n\n## Sumber bacaan\n\nAngka dan fakta dalam artikel ini "
+                 "dirangkum dari liputan berikut:\n\n" + daftar + "\n")
+        return True, body2, f"{len(claims)} klaim statistik, {min(len(uniq),5)} tautan sumber ditempel"
+    body2 = (body.rstrip() +
+             "\n\n> **Catatan sumber:** artikel ini memuat angka/statistik "
+             "yang belum terverifikasi tautan sumber langsung. Perlakukan "
+             "angka tersebut sebagai BELUM TERBUKTI sampai redaksi "
+             "menautkan sumbernya; laporan koreksi dibuka di halaman Koreksi.\n")
+    return True, body2, f"{len(claims)} klaim statistik TANPA tautan sumber — label BELUM TERBUKTI ditempel"

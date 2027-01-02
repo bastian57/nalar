@@ -25,6 +25,7 @@ Label kejujuran: photo_credit selalu "Ilustrasi AI / Pollinations" untuk
 gambar AI, dan gaya prompt adalah ILUSTRASI editorial — bukan foto palsu.
 """
 import logging
+import os
 import re
 import time
 import zlib
@@ -38,6 +39,7 @@ WIDTH = 1280
 HEIGHT = 720
 MODEL = "flux"
 AI_CREDIT = "Ilustrasi AI / Pollinations"
+CF_CREDIT = "Ilustrasi AI / FLUX.1 schnell (Cloudflare Workers AI)"
 
 _STYLE = (
     "modern digital illustration style, muted professional color palette, "
@@ -133,3 +135,51 @@ def warm_pollinations(url, timeout=WARM_TIMEOUT):
     memakai warm_pollinations_ex agar URL model fallback ikut tersimpan."""
     ok, _used_url = warm_pollinations_ex(url, timeout=timeout)
     return ok
+
+
+def cloudflare_generate(prompt, slug):
+    """v6.2: FLUX.1 schnell via Cloudflare Workers AI REST.
+
+    Aktif hanya bila CF_ACCOUNT_ID + CF_API_TOKEN terisi. Sukses ->
+    simpan JPEG ke public/thumbs/<slug>.jpg, return path relatif
+    "/thumbs/<slug>.jpg". Tanpa secret/gagal/respons bukan gambar/
+    kekecilan -> None (pemanggil fallback jalur lama).
+    """
+    account = os.environ.get("CF_ACCOUNT_ID", "").strip()
+    token = os.environ.get("CF_API_TOKEN", "").strip()
+    if not account or not token:
+        return None
+    url = (f"https://api.cloudflare.com/client/v4/accounts/{account}"
+           "/ai/run/@cf/black-forest-labs/flux-1-schnell")
+    try:
+        r = requests.post(
+            url,
+            headers={"Authorization": f"Bearer {token}",
+                     "Content-Type": "application/json"},
+            json={"prompt": prompt, "steps": 4,
+                  "seed": zlib.crc32(slug.encode()) % 100000},
+            timeout=90,
+        )
+        if r.status_code != 200:
+            log.warning("Cloudflare AI HTTP %s", r.status_code)
+            return None
+        data = r.content
+        # Workers AI bisa membalas JSON base64 untuk model gambar.
+        if data[:1] == b"{":
+            import base64
+            img_b64 = (r.json().get("result") or {}).get("image", "")
+            if not img_b64:
+                return None
+            data = base64.b64decode(img_b64)
+        if len(data) < 10000:
+            log.warning("Cloudflare AI gambar kekecilan (%d byte)", len(data))
+            return None
+        from pathlib import Path
+        out = Path(__file__).resolve().parent.parent / "public" / "thumbs" / f"{slug}.jpg"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_bytes(data)
+        log.info("Cloudflare AI OK: %s (%d byte)", out.name, len(data))
+        return f"/thumbs/{slug}.jpg"
+    except Exception as e:  # noqa: BLE001
+        log.warning("Cloudflare AI gagal: %s", e)
+        return None

@@ -9,6 +9,7 @@ import Metodologi from './pages/Metodologi.jsx'
 import Koreksi from './pages/Koreksi.jsx'
 import Tentang from './pages/Tentang.jsx'
 import Search from './pages/Search.jsx'
+import { Privasi, Kontak, Redaksi, Iklan } from './pages/InfoPages.jsx'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -47,6 +48,10 @@ export default function App() {
           <Route path="/koreksi" element={<Koreksi />} />
           <Route path="/tentang" element={<Tentang />} />
           <Route path="/cari" element={<Search />} />
+          <Route path="/privasi" element={<Privasi />} />
+          <Route path="/kontak" element={<Kontak />} />
+          <Route path="/redaksi" element={<Redaksi />} />
+          <Route path="/iklan" element={<Iklan />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </div>

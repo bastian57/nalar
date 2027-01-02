@@ -137,6 +137,8 @@ def post_one(token, chat_id, info):
         log.error("Error proses %s: %s", info.get("slug", "?"), e)
         return False
     thumbnail = info.get("thumbnail", "")
+    if thumbnail.startswith("/"):
+        thumbnail = "https://nalar-news.pages.dev" + thumbnail
     if thumbnail and thumbnail.startswith("http"):
         try:
             r = send_photo(token, chat_id, thumbnail, caption)
