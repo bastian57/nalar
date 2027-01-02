@@ -732,5 +732,24 @@
   "claims_supported": 1,
   "excerpt": "&nbsp; Sepanjang tahun 2026, setidaknya 417 perusahaan teknologi di seluruh dunia melaporkan pemutusan hubungan kerja (PHK) secara massal, sebuah fenomena yang …",
   "ts_wib": "2027-01-02 05:46 WIB"
+ },
+ {
+  "status": "published",
+  "category": "politik",
+  "title": "Gempa Papua 2026: Angka Meningkat, Media Diam, dan Kebijakan yang Terabaikan",
+  "slug_draft": "gempa-papua-2026-angka-meningkat-media-diam-dan-kebijakan-ya",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "30 Desember 2026"
+  ],
+  "title_unsupported": [],
+  "claims_total": 2,
+  "claims_supported": 1,
+  "excerpt": "Papua kembali diguncang gempa, kali ini dengan magnitudo 5,4 di Kasomaweja, Mamberamo Tengah, pada Senin (30 Desember 2026). Sementara BM BMKG mencatat total 2.…",
+  "ts_wib": "2027-01-02 18:30 WIB"
  }
 ]
