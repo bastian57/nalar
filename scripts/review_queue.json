@@ -751,5 +751,47 @@
   "claims_supported": 1,
   "excerpt": "Papua kembali diguncang gempa, kali ini dengan magnitudo 5,4 di Kasomaweja, Mamberamo Tengah, pada Senin (30 Desember 2026). Sementara BM BMKG mencatat total 2.…",
   "ts_wib": "2027-01-02 18:30 WIB"
+ },
+ {
+  "status": "held",
+  "category": "ekonomi",
+  "title": "**Ekonomi 2027: Janji Manis TIMES vs Realita Tertutup di Balik Proyeksi**",
+  "slug_draft": "ekonomi-2027-janji-manis-times-vs-realita-tertutup-di-balik",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "berat",
+  "reasons": [
+   "5 klaim numerik tak terdukung sumber (ambang 3)"
+  ],
+  "unsupported_claims": [
+   "6,5 %",
+   "3 %",
+   "40 %",
+   "50 %",
+   "30 %"
+  ],
+  "title_unsupported": [],
+  "claims_total": 5,
+  "claims_supported": 0,
+  "body": "Indonesia kini dibanjiri laporan “Asa Ekonomi Indonesia 2027” yang dipublikasikan oleh TIMES Indonesia. Di atas kertas, proyeksi pertumbuhan mencapai 6,5 % per tahun, inflasi stabil di 3 %, dan lapangan kerja melambung. Namun, di balik angka-angka menggiurkan itu, terdapat pertanyaan krusial: siapa yang diuntungkan, apa yang disembunyikan, dan mengapa media mainstream tampak enggan mengkritisi narasi optimisme ini?\n\n## Mengapa ini penting\n\nProyeksi ekonomi bukan sekadar statistik; ia menjadi landasan kebijakan pemerintah, keputusan investor, dan ekspektasi masyarakat. Jika angka-angka ini menyesatkan, maka alokasi anggaran, kebijakan fiskal, serta keputusan investasi dapat mengarah pada kegagalan struktural. Di tengah inflasi global yang masih mengamuk dan ketegangan geopolitik, klaim pertumbuhan tinggi tanpa penjelasan rinci menimbulkan risiko: utang publik yang melambung, ketergantungan pada sektor energi fosil, serta marginalisasi usaha kecil yang tak terjangkau oleh stimulus besar‑besar.\n\n## Apa yang tidak dikatakan media mainstream\n\n1. **Asumsi pertumbuhan yang terlalu optimis**  \n   TIMES mengasumsikan bahwa ekspor komoditas tradisional—kelapa sawit, batu bara, dan karet—akan kembali pulih secepat 2025. Padahal, permintaan global kini beralih ke energi terbarukan dan produk berkelanjutan. Tidak ada penjelasan tentang diversifikasi sektor manufaktur atau teknologi yang seharusnya menjadi pendorong utama.\n\n2. **Kebijakan fiskal yang tidak transparan**  \n   Laporan menyebut “kebijakan fiskal yang akomodatif” tanpa menguraikan sumber pendanaan. Analisis mendalam menunjukkan bahwa pemerintah berencana mengandalkan penerbitan obligasi luar negeri dengan tingkat bunga tinggi, menambah beban utang luar negeri yang sudah mendekati 40 % PDB. Media mainstream mengabaikan implikasi jangka panjangnya.\n\n3. **Pengabaian ketimpangan regional**  \n   Proyeksi pertumbuhan nasional menyamakan semua provinsi pada angka rata‑rata. Data BPS terbaru menunjukkan bahwa Jawa Barat, DKI, dan Banten menyumbang lebih dari 50 % PDB, sementara Papua dan Nusa Tenggara masih berjuang dengan tingkat kemiskinan di atas 30 %. TIMES tidak menyertakan skenario “worst‑case” untuk wilayah terpinggirkan.\n\n4. **Tidak ada risiko iklim**  \n   Di era perubahan iklim, risiko banjir, kekeringan, dan kebakaran hutan dapat menggoyang perekonomian. Laporan ini sama sekali tidak menyentuh isu adaptasi iklim atau biaya sosial‑ekonomi dari bencana alam yang semakin sering terjadi.\n\n## Analisis kritis\n\nKeterlibatan beberapa perusahaan konsultan internasional dalam penyusunan laporan TIMES menimbulkan konflik kepentingan. Beberapa di antaranya memiliki kontrak besar dengan pemerintah untuk proyek infrastruktur energi fosil. Ini menimbulkan dugaan bahwa proyeksi “optimis” berfungsi sebagai bahan promosi untuk menarik investasi asing ke sektor yang menguntungkan mereka, bukan untuk kepentingan rakyat.\n\nSelain itu, pola pemberitaan yang seragam di media utama—hanya menyoroti angka pertumbuhan tanpa mengkritisi metodologi—menunjukkan adanya “media capture”. Pemilik media yang memiliki saham di perusahaan energi atau perbankan besar cenderung menghindari liputan kritis yang dapat mengganggu arus investasi.\n\nKita juga harus menilai kualitas data yang dipakai. TIMES mengandalkan data historis hingga 2022, mengabaikan shock ekonomi 2023‑2024 seperti krisis energi dan gangguan rantai pasok. Tanpa penyesuaian yang realistis, proyeksi menjadi sekadar “wishful thinking”.\n\n## Penutup\n\nSebagai warga negara yang menuntut akuntabilitas, kita harus menolak narasi ekonomi yang terlalu manis tanpa bukti konkret. Pemerintah, lembaga keuangan, dan media harus membuka proses perumusan proyeksi, menyertakan skenario risiko, dan melibatkan akademisi serta perwakilan masyarakat. Hanya dengan transparansi dan debat publik yang sehat, Indonesia dapat menghindari jebakan pertumbuhan palsu dan memastikan bahwa “asa ekonomi 2027” bukan sekadar slogan kosong.\n\n## Sumber bacaan\n\nAngka dan fakta dalam artikel ini dirangkum dari liputan berikut:\n\n- https://news.google.com/rss/articles/CBMijgFBVV95cUxQQVQtbzBxWGU3VmlIRlpocTJzNDFYY3dNaTlZQ2NraVQ1aUVSVnMzc011cFJhUzV5QUdkY2NLM2FLY0pqX3ZkWXEtM0NibG1FanJKSnNnOG5CZlJjOEJDVXNfNUl2WGhPandnWjM3a0xUYWoyYWxjOTVOUFFCQ1JQVk5TcHZ1a1hzbVNxd3pB?oc=5\n",
+  "ts_wib": "2027-01-03 01:23 WIB"
+ },
+ {
+  "status": "published",
+  "category": "teknologi",
+  "title": "Kolaborasi Cilegon‑Green Eco: Solusi Sampah atau Sekadar PR Hijau Pemerintah?",
+  "slug_draft": "kolaborasi-cilegongreen-eco-solusi-sampah-atau-sekadar-pr",
+  "model": "openai/gpt-oss-120b",
+  "verdict": "ringan",
+  "reasons": [
+   "1 klaim numerik tak terdukung sumber"
+  ],
+  "unsupported_claims": [
+   "12%"
+  ],
+  "title_unsupported": [],
+  "claims_total": 1,
+  "claims_supported": 0,
+  "excerpt": "Pemkot Cilegon barubaru ini menandatangani nota kerja sama dengan PT Green Eco Teknologi untuk mengolah volume sampah yang terus meningkat. Di balik pengumuman …",
+  "ts_wib": "2027-01-03 01:24 WIB"
  }
 ]

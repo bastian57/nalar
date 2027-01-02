@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 <url>
+<loc>https://nalar-news.pages.dev/artikel/kolaborasi-cilegongreen-eco-solusi-sampah-atau-sekadar-pr</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2027-01-03T01:24:55+07:00</news:publication_date>
+<news:title>Kolaborasi Cilegon‑Green Eco: Solusi Sampah atau Sekadar PR Hijau Pemerintah?</news:title>
+</news:news>
+</url>
+<url>
+<loc>https://nalar-news.pages.dev/artikel/konflik-asisraeliran-strategi-tanpa-tujuan-atau-agenda</loc>
+<news:news>
+<news:publication>
+<news:name>Nalar</news:name>
+<news:language>id</news:language>
+</news:publication>
+<news:publication_date>2027-01-03T01:24:02+07:00</news:publication_date>
+<news:title>Konflik AS‑Israel‑Iran: Strategi Tanpa Tujuan atau Agenda Tersembunyi?</news:title>
+</news:news>
+</url>
+<url>
 <loc>https://nalar-news.pages.dev/artikel/gelombang-phk-di-417-perusahaan-teknologi-global-2026-ai-buk</loc>
 <news:news>
 <news:publication>
@@ -120,61 +142,6 @@
 </news:publication>
 <news:publication_date>2027-01-01T00:00:00+07:00</news:publication_date>
 <news:title>Bulgaria Masuk Eurozone 2026: Langkah Berani di Peta Ekonomi Eropa</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/who-resmi-beri-lampu-hijau-vaksin-covid19-pertama-diterima-d</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-31T00:00:00+07:00</news:publication_date>
-<news:title>WHO Resmi Beri Lampu Hijau: Vaksin COVID‑19 Pertama Diterima Darurat</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/big-tech-silicon-valley-bongkar-pencurian-ai-media-mainstrea</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-31T00:00:00+07:00</news:publication_date>
-<news:title>Big Tech Silicon Valley Bongkar Pencurian AI, Media Mainstream Tutup Mulut</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/natal-nasional-2026-panggung-politik-di-balik-perayaan-besar</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-31T00:00:00+07:00</news:publication_date>
-<news:title>Natal Nasional 2026: Panggung Politik di Balik Perayaan Besar Pemerintah</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/data-phk-beda-kebijakan-rupiah-ganda-apa-yang-disembunyikan</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-31T00:00:00+07:00</news:publication_date>
-<news:title>**Data PHK Beda, Kebijakan Rupiah Ganda: Apa yang Disembunyikan Pemerintah?**</news:title>
-</news:news>
-</url>
-<url>
-<loc>https://nalar-news.pages.dev/artikel/menguak-misteri-linear-a-mengapa-aksara-minoa-masih-tak-terp</loc>
-<news:news>
-<news:publication>
-<news:name>Nalar</news:name>
-<news:language>id</news:language>
-</news:publication>
-<news:publication_date>2026-12-31T00:00:00+07:00</news:publication_date>
-<news:title>Menguak Misteri Linear A: Mengapa Aksara Minoa Masih Tak Terpecahkan?</news:title>
 </news:news>
 </url>
 </urlset>
